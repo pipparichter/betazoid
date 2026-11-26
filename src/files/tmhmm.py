@@ -102,6 +102,7 @@ class TMHMMFile():
                     df.append(info)
                     
         df = pd.DataFrame(df)
+        df = df.drop_duplicates('gene_id')
         df = df.pivot(index='gene_id', columns='field', values='value')
         df.columns.name = ''
         assert np.all(df.index.value_counts() == 1), f'load_tmhmm: There should be only one metadata entry per gene.'

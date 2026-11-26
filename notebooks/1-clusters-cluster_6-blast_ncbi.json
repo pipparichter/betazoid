@@ -1,0 +1,4598 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150542",
+          "query_title": "orfm.bz_5.1_136",
+          "query_len": 228,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 46.595,
+                  "score": 109,
+                  "evalue": 0.0375099,
+                  "identity": 48,
+                  "positive": 101,
+                  "query_from": 5,
+                  "query_to": 228,
+                  "hit_from": 3,
+                  "hit_to": 202,
+                  "align_len": 227,
+                  "gaps": 30,
+                  "qseq": "FFDNMRKADLPDSSEIVKIPSKLRNDAENL---KCNSIKVRFFNQNFTKLIAESDGIVSYETAIPIVYFDKPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYGIDKNSSLKKELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEITNPVDGRKVLKIVEITQNLLRMLADVKMLQRVGKKDNSALYFCALLFFLLGGGISSLITLMIVL",
+                  "hseq": "MLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCN-VHILYSDGRFKQTI---EGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVSEDFSHSISLNI-----LNENNGIDENLAKLINDNE---------FIIPISIKQLRKHTIKIKYEDIGE---------IKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVGGLGTTMFIL",
+                  "midline": "  +++ K ++P+  E++K  SK ++   +L   KCN + + + +  F + I   +G + +   IPIV  D P+KLG ++ +D    D+   +  + V E +++ I  N      L+     D    +L + ++         + +P+ +  +    I+IK E             +++  + +  L   K+L+   +K+N  L     +  L+G  +  L T M +L"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "ref|XP_033685156.1|",
+                  "accession": "XP_033685156",
+                  "title": "transferase family protein [Trematosphaeria pertusa]",
+                  "taxid": 390896,
+                  "sciname": "Trematosphaeria pertusa"
+                }
+              ],
+              "len": 1589,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.5134,
+                  "score": 101,
+                  "evalue": 0.835702,
+                  "identity": 38,
+                  "positive": 57,
+                  "query_from": 63,
+                  "query_to": 171,
+                  "hit_from": 119,
+                  "hit_to": 225,
+                  "align_len": 113,
+                  "gaps": 10,
+                  "qseq": "TAIPIVYFDKPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG--IDKNSSLKK--ELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEITNPVDGR",
+                  "hseq": "TRIKEVY--KPGARVTIISDGITYNDLL-SISDRDT---WAYGEALRKMAAEKKFNYIDFSRMKDLLEFPLPDKLREITYVANCTNFRRLLLNKYGRPDIDIDQEIVNNPDTK",
+                  "midline": "T I  VY  KP     I+ D +TY D++ +++  D    +AYG  + K ++ KK   +D    KDL +  L  K +E+ Y  NC  +  +LLN    P I I +EI N  D +"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MEE4633363.1|",
+                  "accession": "MEE4633363",
+                  "title": "hypothetical protein [Pseudomonas alliivorans]",
+                  "taxid": 2810613,
+                  "sciname": "Pseudomonas alliivorans"
+                }
+              ],
+              "len": 207,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 1.17603,
+                  "identity": 30,
+                  "positive": 61,
+                  "query_from": 59,
+                  "query_to": 183,
+                  "hit_from": 66,
+                  "hit_to": 206,
+                  "align_len": 141,
+                  "gaps": 16,
+                  "qseq": "VSYETAIPIV-------YFDKPAKLGVIL-FDDVTYTDMIRNVTCLDVCELYAY--------GIDKNSSLKKELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEITNPVDGRKVLKIVEITQNL",
+                  "hseq": "LTFDTAVPVIVDFVCLMFLQVRCNLGVMLQLIEYCFEPMFRHPSCPDDFHRLVYMRILLTLAGVEINSAARKAIRHRLHLAMQRAERPSKPVTLEAKISFAYAVPFWAFVVPSPLASIRLEAQNPAPASAESGHTEESRNV",
+                  "midline": "++++TA+P++       +      LGV+L   +  +  M R+ +C D      Y        G++ NS+ +K +  + +  +++    SK   L  + +  Y VP     +P P+  I+ E  NP          E ++N+"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "ref|XP_076920098.1|",
+                  "accession": "XP_076920098",
+                  "title": "F-box protein CPR1-like [Bidens hawaiensis]",
+                  "taxid": 980011,
+                  "sciname": "Bidens hawaiensis"
+                }
+              ],
+              "len": 367,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 2.74643,
+                  "identity": 26,
+                  "positive": 38,
+                  "query_from": 61,
+                  "query_to": 132,
+                  "hit_from": 20,
+                  "hit_to": 89,
+                  "align_len": 73,
+                  "gaps": 4,
+                  "qseq": "YETAIPIVYF-DKPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYGIDKNSSLKKELDVQYYKDLKKKRLSSK",
+                  "hseq": "HETAEPIVSMADLPRDIQHKIFIGLRVTDLIR---CKSVCKSWSSSISDPVFIKDHLNHQYYKDHKNERFRHR",
+                  "midline": "+ETA PIV   D P  +   +F  +  TD+IR   C  VC+ ++  I     +K  L+ QYYKD K +R   +"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|KAI0399761.1|",
+                  "accession": "KAI0399761",
+                  "title": "transferase family protein [Xylaria palmicola]",
+                  "taxid": 665665,
+                  "sciname": "Xylaria palmicola"
+                }
+              ],
+              "len": 1603,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 3.7665,
+                  "identity": 31,
+                  "positive": 50,
+                  "query_from": 73,
+                  "query_to": 167,
+                  "hit_from": 126,
+                  "hit_to": 221,
+                  "align_len": 100,
+                  "gaps": 9,
+                  "qseq": "PAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG-IDKNSSLKKELDVQYY---KDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEI-TNP",
+                  "hseq": "PGAQVTIISDGITYNDLL----CISDQDTWAYGEALREMAVEKKFDFISFSRMRDLLDFPLPEKMREIIYVANCGNFRRMLLNRHGNPDLDIDHEIATNP",
+                  "midline": "P     I+ D +TY D++    C+   + +AYG   +  +++K+ D   +   +DL    L  K +E+ Y  NCG +  +LLN    P + I  EI TNP"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|MIN3072566.1|",
+                  "accession": "MIN3072566",
+                  "title": "5'-3' exonuclease H3TH domain-containing protein [Anaerolineales bacterium]",
+                  "taxid": 2073117,
+                  "sciname": "Anaerolineales bacterium"
+                }
+              ],
+              "len": 422,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 5.03177,
+                  "identity": 40,
+                  "positive": 60,
+                  "query_from": 44,
+                  "query_to": 171,
+                  "hit_from": 280,
+                  "hit_to": 419,
+                  "align_len": 140,
+                  "gaps": 12,
+                  "qseq": "FNQNFTKLIAESDGIVSYETAIPIVYFDKPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYGIDKNSSLKKELDVQYYKDLKKKRLSSKSQ-------ELYYETNCGYYVPVLL---NNIPIP--IIQIKKEITNPVDGR",
+                  "hseq": "FKTLVSKVPAISGGILSSETATPTVKTGKNKSGQMTMFAEATPPPVVTMVKPSNIEVVVVDDEEKLKSLAKELDQAQVISFDTETTGTEEMNADLVGISLSVKAGTGYYIPVGHTSGNNLPIEKIIAAIKPSMTNPKIGK",
+                  "midline": "F    +K+ A S GI+S ETA P V   K     + +F + T   ++  V   ++  +     +K  SL KELD         +   ++          L  +   GYY+PV     NN+PI   I  IK  +TNP  G+"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "ref|WP_118165424.1|",
+                  "accession": "WP_118165424",
+                  "title": "hypothetical protein [Nostoc sphaeroides]",
+                  "taxid": 446679,
+                  "sciname": "Nostoc sphaeroides"
+                }
+              ],
+              "len": 181,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 5.04002,
+                  "identity": 27,
+                  "positive": 51,
+                  "query_from": 101,
+                  "query_to": 207,
+                  "hit_from": 42,
+                  "hit_to": 148,
+                  "align_len": 111,
+                  "gaps": 8,
+                  "qseq": "LYAYGIDKNSSLKKELDVQYYKDLKKKRLSSKSQELYYETNC----GYYVPVLLNNIPIPIIQIKKEITNPVDGRKVLKIVEITQNLLRMLADVKMLQRVGKKDNSALYFC",
+                  "hseq": "FYGWGTQTQASL----DTLFKQNENYKALPAKVAQLVLKQNADAWIAYYKASFIDWDIIPTYQPNNKVKHVFSGRRVKRAWYVSKNGLKIHADVQAGYNIGRKSNPEGFDC",
+                  "midline": " Y +G    +SL    D  + ++   K L +K  +L  + N      YY    ++   IP  Q   ++ +   GR+V +   +++N L++ ADV+    +G+K N   + C"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gb|KAI0422312.1|",
+                  "accession": "KAI0422312",
+                  "title": "transferase family protein [Xylaria grammica]",
+                  "taxid": 363999,
+                  "sciname": "Xylaria grammica"
+                }
+              ],
+              "len": 1612,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 5.2653,
+                  "identity": 31,
+                  "positive": 51,
+                  "query_from": 73,
+                  "query_to": 167,
+                  "hit_from": 128,
+                  "hit_to": 223,
+                  "align_len": 100,
+                  "gaps": 9,
+                  "qseq": "PAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG-IDKNSSLKKELDVQYY---KDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEI-TNP",
+                  "hseq": "PGAQVTIISDGITYNDLL----CISDQDTWAYGEALRAMAVEKKFDCISFSRMKDLLEFPLPEEMREIIYVANCGNFRRMLLNRHGNPDLDIDHEIATNP",
+                  "midline": "P     I+ D +TY D++    C+   + +AYG   +  +++K+ D   +   KDL +  L  + +E+ Y  NCG +  +LLN    P + I  EI TNP"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|KAF2690734.1|",
+                  "accession": "KAF2690734",
+                  "title": "transferase family protein [Lentithecium fluviatile CBS 122367]",
+                  "taxid": 1168545,
+                  "sciname": "Lentithecium fluviatile CBS 122367"
+                }
+              ],
+              "len": 2166,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.54935,
+                  "identity": 34,
+                  "positive": 52,
+                  "query_from": 72,
+                  "query_to": 171,
+                  "hit_from": 122,
+                  "hit_to": 221,
+                  "align_len": 104,
+                  "gaps": 8,
+                  "qseq": "KPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG--IDKNSSLKK--ELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEITNPVDGR",
+                  "hseq": "KPGARVTIISDGITYNDLL-SISDRDT---WAYGEALRKMATQKKFNYIIFSRIKDLLDFPLPEKLREITYVANCTNFRRLLLNKYGRPDIDIDQEITNNPDTK",
+                  "midline": "KP     I+ D +TY D++ +++  D    +AYG  + K ++ KK   +     KDL    L  K +E+ Y  NC  +  +LLN    P I I +EITN  D +"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gb|MEQ8573046.1|",
+                  "accession": "MEQ8573046",
+                  "title": "hypothetical protein [Fulvivirga sp.]",
+                  "taxid": 1931237,
+                  "sciname": "Fulvivirga sp."
+                }
+              ],
+              "len": 457,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.37841,
+                  "identity": 27,
+                  "positive": 44,
+                  "query_from": 92,
+                  "query_to": 161,
+                  "hit_from": 193,
+                  "hit_to": 272,
+                  "align_len": 81,
+                  "gaps": 12,
+                  "qseq": "NVTCLDVCELYA----YGIDKNSSLKK--ELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVL-----LNNIPIPIIQIK",
+                  "hseq": "NTSSLEVANLYPTFMRYGIDIVASNKKANSIDYSFYKELRSD-LKKRARHFFYETNVGAGLPIIDTLKHLHNSSDQVTRIK",
+                  "midline": "N + L+V  LY     YGID  +S KK   +D  +YK+L+   L  +++  +YETN G  +P++     L+N    + +IK"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "ref|WP_392555063.1|",
+                  "accession": "WP_392555063",
+                  "title": "hypothetical protein [Rhodopirellula sp. JB055]",
+                  "taxid": 3342846,
+                  "sciname": "Rhodopirellula sp. JB055"
+                }
+              ],
+              "len": 163,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.2762,
+                  "score": 90,
+                  "evalue": 7.54504,
+                  "identity": 20,
+                  "positive": 29,
+                  "query_from": 149,
+                  "query_to": 197,
+                  "hit_from": 92,
+                  "hit_to": 142,
+                  "align_len": 51,
+                  "gaps": 2,
+                  "qseq": "LLNNIPIPIIQIKKEITNPVDGRKVLKIVEITQNLLRMLADV--KMLQRVG",
+                  "hseq": "LTNRFAGPIMRLRTEITNAAEGRPVTKLSFRTNDFWRDVADSFNRMAQRTG",
+                  "midline": "L N    PI++++ EITN  +GR V K+   T +  R +AD   +M QR G"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gb|KAF5847038.1|",
+                  "accession": "KAF5847038",
+                  "title": "hypothetical protein GGP41_003311 [Bipolaris sorokiniana]",
+                  "taxid": 45130,
+                  "sciname": "Bipolaris sorokiniana"
+                }
+              ],
+              "len": 1596,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.97134,
+                  "identity": 34,
+                  "positive": 51,
+                  "query_from": 72,
+                  "query_to": 167,
+                  "hit_from": 141,
+                  "hit_to": 237,
+                  "align_len": 101,
+                  "gaps": 9,
+                  "qseq": "KPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG--IDKNSSLKKELDVQY--YKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEIT-NP",
+                  "hseq": "KPGARVTIISDGITYNDLL-SISDRDT---WAYGEALREMAVEKKFTSIAFSRLRDLLDFPLPDKMREITYVANCTNFRRVLLNEFGRPDIDIDKEITVNP",
+                  "midline": "KP     I+ D +TY D++ +++  D    +AYG  + + +  KK   + +   +DL    L  K +E+ Y  NC  +  VLLN    P I I KEIT NP"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "ref|XP_007696074.1|",
+                  "accession": "XP_007696074",
+                  "title": "uncharacterized protein COCSADRAFT_196405 [Bipolaris sorokiniana ND90Pr]",
+                  "taxid": 665912,
+                  "sciname": "Bipolaris sorokiniana ND90Pr"
+                }
+              ],
+              "len": 2147,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 8.12921,
+                  "identity": 34,
+                  "positive": 51,
+                  "query_from": 72,
+                  "query_to": 167,
+                  "hit_from": 116,
+                  "hit_to": 212,
+                  "align_len": 101,
+                  "gaps": 9,
+                  "qseq": "KPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYG--IDKNSSLKKELDVQY--YKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEIT-NP",
+                  "hseq": "KPGARVTIISDGITYNDLL-SISDRDT---WAYGEALREMAVEKKFTSIAFSRLRDLLDFPLPDKMREITYVANCTNFRRVLLNEFGRPDIDIDKEITVNP",
+                  "midline": "KP     I+ D +TY D++ +++  D    +AYG  + + +  KK   + +   +DL    L  K +E+ Y  NC  +  VLLN    P I I KEIT NP"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "ref|WP_054403777.1|",
+                  "accession": "WP_054403777",
+                  "title": "amino acid ABC transporter substrate-binding protein/permease [Paenibacillus solani]",
+                  "taxid": 1705565,
+                  "sciname": "Paenibacillus solani"
+                }
+              ],
+              "len": 482,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 8.44573,
+                  "identity": 32,
+                  "positive": 53,
+                  "query_from": 32,
+                  "query_to": 143,
+                  "hit_from": 139,
+                  "hit_to": 238,
+                  "align_len": 112,
+                  "gaps": 12,
+                  "qseq": "ENLKCNSIKVRFFNQNFTKLIAESDGIVSYETAIPIVYFDKPAKLGVILFDDVTYTDMIRNVTCLDVCELYAYGIDKNSSLKKELDVQYYKDLKKKRLSSKSQELYYETNCG",
+                  "hseq": "EDLKGKKVAVKTGTEGYS--FAES---ISAEHGFTIVPFDDSAQM----YDDVKTGN---SVACFDDFPVLAYGVKQNNGLKIVTDMEPGASYGFAVSKGQNQELLQKFNAG",
+                  "midline": "E+LK   + V+   + ++   AES   +S E    IV FD  A++    +DDV   +   +V C D   + AYG+ +N+ LK   D++            ++QEL  + N G"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "ref|WP_148066405.1|",
+                  "accession": "WP_148066405",
+                  "title": "TauD/TfdA dioxygenase family protein [Parahaliea maris]",
+                  "taxid": 2716870,
+                  "sciname": "Parahaliea maris"
+                }
+              ],
+              "len": 308,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 9.78124,
+                  "identity": 33,
+                  "positive": 55,
+                  "query_from": 89,
+                  "query_to": 204,
+                  "hit_from": 123,
+                  "hit_to": 241,
+                  "align_len": 125,
+                  "gaps": 15,
+                  "qseq": "MIRNVTCLDVCELYAYGI---------DKNSSLKKELDVQYYKDLKKKRLSSKSQELYYETNCGYYVPVLLNNIPIPIIQIKKEITNPVDGRKVLKIVEITQNLLRMLADVKMLQRVGKKDNSAL",
+                  "hseq": "VLRAVVCATEGGLTGFGDLAKAYDALDDETRALVEQLEVVYTFTMQRRNMRFVDTEGYEPSPYSPRKPSQMNYPNFPEIVYPAVVTHPVTGRKVLEIVEL------MLDRFHLPQRAGLCHDEAM",
+                  "midline": "++R V C     L  +G          D+  +L ++L+V Y   ++++ +     E Y  +      P  +N    P I     +T+PV GRKVL+IVE+      ML    + QR G   + A+"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150543",
+          "query_title": "orfm.bz_7.1_170",
+          "query_len": 184,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 72.7886,
+                  "score": 177,
+                  "evalue": 1.15308e-12,
+                  "identity": 44,
+                  "positive": 69,
+                  "query_from": 1,
+                  "query_to": 117,
+                  "hit_from": 16,
+                  "hit_to": 131,
+                  "align_len": 119,
+                  "gaps": 5,
+                  "qseq": "MGILSTISKLKLPDTQKVQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKR--PNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNIPLQSSIIRL",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKN-VGKTHIPIISMTLPDNLKFFGK--YPVFNKTTNRELYILKEDSPYDSDLSKVPQDSCKIKV",
+                  "midline": "MG  ++I+K+K+PDT+K+  IP  +K  +K  ++NTVDV+Y S+D+  C    G K+ +GK   P I++  P+ L          FN +T R +YI+ E SPY   L  +P  S  I++"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "ref|WP_125344442.1|",
+                  "accession": "WP_125344442",
+                  "title": "nucleotidyltransferase family protein [Tenacibaculum singaporense]",
+                  "taxid": 2358479,
+                  "sciname": "Tenacibaculum singaporense"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 46.2098,
+                  "score": 108,
+                  "evalue": 0.0195412,
+                  "identity": 37,
+                  "positive": 53,
+                  "query_from": 1,
+                  "query_to": 108,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 112,
+                  "gaps": 20,
+                  "qseq": "MGILSTISKLKLPDTQK----VQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNI",
+                  "hseq": "LRILETVRSLHLPDCWIGAGFVRNKIWDYKHNSKRTSLNDVDVIYFD------------KSNITKARELTLE--EQLKVINS--SVNWSVKNQARMHIRNGHSPYKNCLEAI",
+                  "midline": "+ IL T+  L LPD       V+N   + K N+K   LN VDV+YF             KS I K   + +E  E+L  + S  S ++++  +  M+I N  SPY  CL  I"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "emb|CAI9614602.1|",
+                  "accession": "CAI9614602",
+                  "title": "unnamed protein product [Staurois parvus]",
+                  "taxid": 386267,
+                  "sciname": "Staurois parvus"
+                }
+              ],
+              "len": 351,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.8986,
+                  "score": 102,
+                  "evalue": 0.252443,
+                  "identity": 25,
+                  "positive": 47,
+                  "query_from": 31,
+                  "query_to": 129,
+                  "hit_from": 255,
+                  "hit_to": 351,
+                  "align_len": 100,
+                  "gaps": 4,
+                  "qseq": "NNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNIN-IESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNIPLQSSIIRLNPSHDENPNDEA",
+                  "hseq": "HQKLHTADKAYQCTECGNCF---KQKNNLVRHQRVHEVEKPFWCAECERGFTTRSNLKVHRRVHIMRRQHPCPHCSKEFPFKSRLNEHLKSHEENKTDEG",
+                  "midline": "+ +L+T D  Y   +  NCF     K+ + +   ++ +E P   +  E  +++  N+   R ++IM  + P   C +  P +S +     SH+EN  DE "
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "ref|WP_415412803.1|",
+                  "accession": "WP_415412803",
+                  "title": "nucleotidyltransferase family protein [Tenacibaculum ascidiaceicola]",
+                  "taxid": 1699411,
+                  "sciname": "Tenacibaculum ascidiaceicola"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 0.510122,
+                  "identity": 34,
+                  "positive": 52,
+                  "query_from": 1,
+                  "query_to": 108,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 112,
+                  "gaps": 20,
+                  "qseq": "MGILSTISKLKLPDTQK----VQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNI",
+                  "hseq": "LRILETVRNLHLPDCWIGAGFVRNKIWDYKHNSKRTSLNDIDVIYFD------------KSNITKARELALE--EQLKAINP--TVNWSVKNQARMHIRNGHSPYKNCLEAI",
+                  "midline": "+ IL T+  L LPD       V+N   + K N+K   LN +DV+YF             KS I K   + +E  E+L  +    + ++++  +  M+I N  SPY  CL  I"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "ref|WP_258334409.1|",
+                  "accession": "WP_258334409",
+                  "title": "ABC transporter substrate-binding protein [Bifidobacterium asteroides]",
+                  "taxid": 1684,
+                  "sciname": "Bifidobacterium asteroides"
+                }
+              ],
+              "len": 439,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.743,
+                  "score": 99,
+                  "evalue": 0.722086,
+                  "identity": 32,
+                  "positive": 52,
+                  "query_from": 68,
+                  "query_to": 170,
+                  "hit_from": 177,
+                  "hit_to": 276,
+                  "align_len": 107,
+                  "gaps": 11,
+                  "qseq": "ESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNIPLQSSIIRLNPSHDENPNDEALDIDLTQKMLST----LATVKFTDEMNEKDNSGHVVVFIMGALVG",
+                  "hseq": "EAAKKIHALGSDYY----ISYDSGAFAPLEEMMWAVGSHPFTVKDKTLGIN--FDNNPNLDRL-LDVWQKMLSEGLLDTKSVQWSDEWNHSLNNGHIASLLCGAWMG",
+                  "midline": "E+ +K+  L SDY     IS     +   E   + V      ++   + +N   D NPN + L +D+ QKMLS       +V+++DE N   N+GH+   + GA +G"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|MDA1043636.1|",
+                  "accession": "MDA1043636",
+                  "title": "efflux RND transporter permease subunit [Verrucomicrobiota bacterium]",
+                  "taxid": 2026799,
+                  "sciname": "Verrucomicrobiota bacterium"
+                }
+              ],
+              "len": 1052,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 1.26248,
+                  "identity": 32,
+                  "positive": 57,
+                  "query_from": 68,
+                  "query_to": 182,
+                  "hit_from": 783,
+                  "hit_to": 897,
+                  "align_len": 117,
+                  "gaps": 4,
+                  "qseq": "ESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNIPLQSSIIRLNPS-HDENPNDEALDIDLTQKMLSTLA-TVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLF",
+                  "hseq": "ENPERLKDLYIDTLSGQRVPLHYVANIHQATGPNAI-MRENTQRRFVVSINPTTSDLNSVVEALQREVTQKLILPEAYTIAFEGEYQAQQEAQHIIV-VMSAVILIVITFLLYSYFL",
+                  "midline": "E+PE+L  L  D  S   +       I     P  + +R    +  ++ +NP+  D N   EAL  ++TQK++   A T+ F  E   +  + H++V +M A++ +V+  LLY +  "
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "ref|WP_243610045.1|",
+                  "accession": "WP_243610045",
+                  "title": "MFS transporter [Rhodococcus sp. ARC_M5]",
+                  "taxid": 2928851,
+                  "sciname": "Rhodococcus sp. ARC_M5"
+                }
+              ],
+              "len": 520,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 1.35923,
+                  "identity": 29,
+                  "positive": 42,
+                  "query_from": 102,
+                  "query_to": 182,
+                  "hit_from": 184,
+                  "hit_to": 260,
+                  "align_len": 86,
+                  "gaps": 14,
+                  "qseq": "TVCLRNIPLQSSIIRLNP-----SHDENPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLF",
+                  "hseq": "SVFLINIPVMIALIALGPLVIPESKDPNPGR----FDLTSSALSMLAIVPMVFAVKETAAHGFDVVYLLSAVIGVIA-----GFVF",
+                  "midline": "+V L NIP+  ++I L P     S D NP       DLT   LS LA V     + E    G  VV+++ A++G++      GF+F"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gb|MEM2816145.1|",
+                  "accession": "MEM2816145",
+                  "title": "AAA family ATPase [Candidatus Bathyarchaeia archaeon]",
+                  "taxid": 3045160,
+                  "sciname": "Candidatus Bathyarchaeia archaeon"
+                }
+              ],
+              "len": 521,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 1.38543,
+                  "identity": 27,
+                  "positive": 44,
+                  "query_from": 19,
+                  "query_to": 105,
+                  "hit_from": 176,
+                  "hit_to": 262,
+                  "align_len": 88,
+                  "gaps": 2,
+                  "qseq": "QNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKL-STLESDYSSSFNISTKRNMYIMNERSPYTVCL",
+                  "hseq": "RNNPKEIVSGASNKEGNVVGVLLHALLDENPAIIEGIRNSLGASPE-ELEAIRKANAALRAKIKSELGISTGINLTLNNQKSSFPSCL",
+                  "midline": "+N PK +     N E N V VL  +    N  +I+GI++ +G  P   +E+  K  + L +   S   IST  N+ + N++S +  CL"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "ref|WP_128646014.1|",
+                  "accession": "WP_128646014",
+                  "title": "MFS transporter, partial [Rhodococcus sp. BS-15]",
+                  "taxid": 1304954,
+                  "sciname": "Rhodococcus sp. BS-15"
+                }
+              ],
+              "len": 337,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 1.69135,
+                  "identity": 30,
+                  "positive": 41,
+                  "query_from": 102,
+                  "query_to": 182,
+                  "hit_from": 1,
+                  "hit_to": 77,
+                  "align_len": 86,
+                  "gaps": 14,
+                  "qseq": "TVCLRNIPLQSSIIRLNP-----SHDENPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLF",
+                  "hseq": "SVFLINIPVMIVLIALGPLVIPESKDPNPGR----FDLTSSALSMLAIVPLVFAVKETAAHGFDVVYLLSAVVGVIA-----GFVF",
+                  "midline": "+V L NIP+   +I L P     S D NP       DLT   LS LA V     + E    G  VV+++ A+VG++      GF+F"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "gb|MIN8974935.1|",
+                  "accession": "MIN8974935",
+                  "title": "MFS transporter [Rhodococcus sp. (in: high G+C Gram-positive bacteria)]",
+                  "taxid": 1831,
+                  "sciname": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)"
+                }
+              ],
+              "len": 372,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 2.04008,
+                  "identity": 30,
+                  "positive": 41,
+                  "query_from": 102,
+                  "query_to": 182,
+                  "hit_from": 179,
+                  "hit_to": 255,
+                  "align_len": 86,
+                  "gaps": 14,
+                  "qseq": "TVCLRNIPLQSSIIRLNP-----SHDENPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLF",
+                  "hseq": "SVFLINIPVMIVLIALGPLVIPESKDPNPGR----FDLTSSALSMLAIVPVVFAVKETAAHGFDVVYLLSAVVGVIA-----GFVF",
+                  "midline": "+V L NIP+   +I L P     S D NP       DLT   LS LA V     + E    G  VV+++ A+VG++      GF+F"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "ref|WP_330487312.1|",
+                  "accession": "WP_330487312",
+                  "title": "nucleotidyltransferase family protein [Tenacibaculum sp. FZY0031]",
+                  "taxid": 3116648,
+                  "sciname": "Tenacibaculum sp. FZY0031"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 2.09089,
+                  "identity": 33,
+                  "positive": 49,
+                  "query_from": 1,
+                  "query_to": 108,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 112,
+                  "gaps": 20,
+                  "qseq": "MGILSTISKLKLPDTQK----VQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNI",
+                  "hseq": "LHILETVRNLHLPDCWIGAGFVRNKIWDYKHNNKKTSLNDVDIIYFD------------KSDITKARELALE--EHLKAINP--SVNWSVKNQARMHVRNGHSPYKNCYEAI",
+                  "midline": "+ IL T+  L LPD       V+N   + K N K   LN VD++YF             KS I K   + +E  E L  +    S ++++  +  M++ N  SPY  C   I"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "ref|WP_462098562.1|",
+                  "accession": "WP_462098562",
+                  "title": "MULTISPECIES: nucleotidyltransferase family protein [Tenacibaculum]",
+                  "taxid": 104267,
+                  "sciname": "Tenacibaculum"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 2.3926,
+                  "identity": 34,
+                  "positive": 50,
+                  "query_from": 1,
+                  "query_to": 108,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 112,
+                  "gaps": 20,
+                  "qseq": "MGILSTISKLKLPDTQK----VQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNI",
+                  "hseq": "LRILEIVRNLHLPDCWIGAGFVRNKIWDYKHNNKRTSLNDVDVIYFD------------KSDITKTRELALE--EQLKAINS--SVNWSVKNQARMHVRNGHSPYKNCYEAI",
+                  "midline": "+ IL  +  L LPD       V+N   + K N K   LN VDV+YF             KS I K   + +E  E+L  + S  S ++++  +  M++ N  SPY  C   I"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "gb|MIN9039287.1|",
+                  "accession": "MIN9039287",
+                  "title": "MFS transporter [Rhodococcus sp. (in: high G+C Gram-positive bacteria)]",
+                  "taxid": 1831,
+                  "sciname": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)"
+                }
+              ],
+              "len": 411,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 4.36288,
+                  "identity": 29,
+                  "positive": 41,
+                  "query_from": 102,
+                  "query_to": 182,
+                  "hit_from": 75,
+                  "hit_to": 151,
+                  "align_len": 86,
+                  "gaps": 14,
+                  "qseq": "TVCLRNIPLQSSIIRLNP-----SHDENPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLF",
+                  "hseq": "SVFLINIPVMIVLIALGPLVIPESKDPNPGR----FDLTSSALSMLAIVPVVFAVKETAAHGFDVVYLLSAVIGVIA-----GFVF",
+                  "midline": "+V L NIP+   +I L P     S D NP       DLT   LS LA V     + E    G  VV+++ A++G++      GF+F"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 4.83041,
+                  "identity": 44,
+                  "positive": 93,
+                  "query_from": 1,
+                  "query_to": 173,
+                  "hit_from": 1,
+                  "hit_to": 192,
+                  "align_len": 197,
+                  "gaps": 29,
+                  "qseq": "MGILSTISKLKLPDTQKVQNIPKNLKQNTKNNELNT----VDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNIPLQSSIIRLNPSHDENPNDEALDIDLTQ--------------------KMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVV",
+                  "hseq": "MSMLNSLNKLEIPNVEEV--LKSISKTKSKMNSLNINKCNVHILYSDGRFKQT--IEGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVSEDFSHSISL-NILNENNGIDENLAKLINDNEFIIPISIKQLRKHTIKIKYEDIGEIKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIV",
+                  "midline": "M +L++++KL++P+ ++V  +    K  +K N LN     V +LY    +     I+G    I + P + I++P KL  L  + +  ++++ +    +++E   +++ L NI  +++ I  N +   N N+  + I + Q                      +S+L   K  +   EK+N G ++   +G L+G++V"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "gb|MBE0447594.1|",
+                  "accession": "MBE0447594",
+                  "title": "hypothetical protein [Actinomycetota bacterium]",
+                  "taxid": 2900548,
+                  "sciname": "Actinomycetota bacterium"
+                }
+              ],
+              "len": 349,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 7.62699,
+                  "identity": 17,
+                  "positive": 24,
+                  "query_from": 148,
+                  "query_to": 183,
+                  "hit_from": 10,
+                  "hit_to": 44,
+                  "align_len": 36,
+                  "gaps": 1,
+                  "qseq": "TDEMNEKDNSGHVVVFIMGALVGMVVMTLLYGFLFG",
+                  "hseq": "TREKKQHENSSHSTVLLIGIFVGAVMLTLLFGF-FG",
+                  "midline": "T E  + +NS H  V ++G  VG V++TLL+GF FG"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "ref|WP_206489134.1|",
+                  "accession": "WP_206489134",
+                  "title": "MFS transporter [Rhodococcus sp. KRD162]",
+                  "taxid": 2729725,
+                  "sciname": "Rhodococcus sp. KRD162"
+                }
+              ],
+              "len": 518,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 7.66361,
+                  "identity": 27,
+                  "positive": 37,
+                  "query_from": 102,
+                  "query_to": 172,
+                  "hit_from": 182,
+                  "hit_to": 253,
+                  "align_len": 76,
+                  "gaps": 9,
+                  "qseq": "TVCLRNIPLQSSIIRLNP-----SHDENPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMV",
+                  "hseq": "SVFLINIPVMLALILLGPLVIPESRDPNPGR----FDLTSSALSMLAIVPLVFAVKETAAHGVDPVYVMSAVVGLI",
+                  "midline": "+V L NIP+  ++I L P     S D NP       DLT   LS LA V     + E    G   V++M A+VG++"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "ref|WP_320243344.1|",
+                  "accession": "WP_320243344",
+                  "title": "nucleotidyltransferase family protein [Tenacibaculum sp. 1B UA]",
+                  "taxid": 2922252,
+                  "sciname": "Tenacibaculum sp. 1B UA"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.891,
+                  "score": 89,
+                  "evalue": 8.01825,
+                  "identity": 32,
+                  "positive": 50,
+                  "query_from": 1,
+                  "query_to": 108,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 112,
+                  "gaps": 20,
+                  "qseq": "MGILSTISKLKLPDTQK----VQNIPKNLKQNTKNNELNTVDVLYFSHDWSNCFLIQGIKSRIGKRPNINIESPEKLSTLESDYSSSFNISTKRNMYIMNERSPYTVCLRNI",
+                  "hseq": "LNILEAVRNLHLPDCWIGAGFIRNKIWDYKHNSKRTSLNDVDVIYFD------------ESDISKARELALE--EQLKTINS--SVNWSVKNQARMHTRNNHLPYKDCYEAI",
+                  "midline": "+ IL  +  L LPD       ++N   + K N+K   LN VDV+YF             +S I K   + +E  E+L T+ S  S ++++  +  M+  N   PY  C   I"
+                }
+              ]
+            },
+            {
+              "num": 18,
+              "description": [
+                {
+                  "id": "tpg|HSF89229.1|",
+                  "accession": "HSF89229",
+                  "title": "T9SS type A sorting domain-containing protein [Saprospiraceae bacterium]",
+                  "taxid": 2202734,
+                  "sciname": "Saprospiraceae bacterium"
+                }
+              ],
+              "len": 69,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 36.965,
+                  "score": 84,
+                  "evalue": 8.42431,
+                  "identity": 18,
+                  "positive": 30,
+                  "query_from": 124,
+                  "query_to": 176,
+                  "hit_from": 6,
+                  "hit_to": 58,
+                  "align_len": 53,
+                  "gaps": 0,
+                  "qseq": "NPNDEALDIDLTQKMLSTLATVKFTDEMNEKDNSGHVVVFIMGALVGMVVMTL",
+                  "hseq": "NPVSETLYIDIPSKGICSISSIQGVQQWSRKLEAGHHQVPVTGWPKGMYVMTL",
+                  "midline": "NP  E L ID+  K + ++++++   + + K  +GH  V + G   GM VMTL"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150544",
+          "query_title": "orfm.bz_1.1_143",
+          "query_len": 213,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 56.225,
+                  "score": 134,
+                  "evalue": 9.59862e-06,
+                  "identity": 42,
+                  "positive": 102,
+                  "query_from": 1,
+                  "query_to": 204,
+                  "hit_from": 1,
+                  "hit_to": 193,
+                  "align_len": 207,
+                  "gaps": 17,
+                  "qseq": "MGFFDGIEKIKLPNIGNLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTPTKGIIYRYTNVSLVIMKIPEKLGVIIIDNTIHFNKFTKEEELDVIEGFGFTVD---LSHQPILEKELSELKTIIAKKEIKDIKNYTIPAMINKIPVPIVRVNLNQNLGTLPDYVAISQKFLYEISMVKILQKVNKQKHEGLFIVLVLGIFIGIFLG",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRFKQTIEGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVSEDFSHSISLNILNENNGIDENLAKL--------IND-NEFIIPISIKQLRKHTIKIKY-EDIGE----IKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVG",
+                  "midline": "M   + + K+++PN+  ++      K+++  ++IN  NV     D  +    +G +     + +V++  P KLG +I+++T+ ++   +  E+ V E F  ++    L+    +++ L++L        I D   + IP  I ++    +++   +++G     + +   F+  +   K+L+   ++ ++GL I L +G+ +GI +G"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.1282,
+                  "score": 100,
+                  "evalue": 0.224079,
+                  "identity": 36,
+                  "positive": 54,
+                  "query_from": 1,
+                  "query_to": 109,
+                  "hit_from": 16,
+                  "hit_to": 123,
+                  "align_len": 110,
+                  "gaps": 3,
+                  "qseq": "MGFFDGIEKIKLPNIGNLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTPTKGII-YRYTNVSLVIMKIPEKLGVIIIDNTIHFNKFTKEEELDVIEGFGFTVDLSHQP",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNLK--FFGKYPVFNKTTNRELYILKEDSPYDSDLSKVP",
+                  "midline": "MGF++ I KIK+P+   +      IKT+ KKIDIN ++V Y + D  +   T G      T++ ++ M +P+ L          FNK T  E   + E   +  DLS  P"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MHO2330951.1|",
+                  "accession": "MHO2330951",
+                  "title": "RIP metalloprotease RseP [Gemmatimonadota bacterium]",
+                  "taxid": 2026742,
+                  "sciname": "Gemmatimonadota bacterium"
+                }
+              ],
+              "len": 288,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 1.87358,
+                  "identity": 24,
+                  "positive": 47,
+                  "query_from": 11,
+                  "query_to": 107,
+                  "hit_from": 57,
+                  "hit_to": 153,
+                  "align_len": 102,
+                  "gaps": 10,
+                  "qseq": "KLPNIG----NLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTPTKGIIYRYTNVSLVIMKIPEKLGVIII-DNTIHFNKFTKEEELDVIEGFGFTVDLSH",
+                  "hseq": "RLPQVGVVGDSTAAEASGIEVGDLVISVDGEGVRYWHEMAKLVRPRAG-----EAIEVIVERDGRQMAITVTPDSTTHSNAITGDERVVGILGVGYAIDVRH",
+                  "midline": "+LP +G    +   E   I+     I ++G  VRYW++      P  G       + +++ +   ++ + +  D+T H N  T +E +  I G G+ +D+ H"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gb|MHO2287085.1|",
+                  "accession": "MHO2287085",
+                  "title": "RIP metalloprotease RseP [Gemmatimonadota bacterium]",
+                  "taxid": 2026742,
+                  "sciname": "Gemmatimonadota bacterium"
+                }
+              ],
+              "len": 455,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 2.41922,
+                  "identity": 24,
+                  "positive": 47,
+                  "query_from": 11,
+                  "query_to": 107,
+                  "hit_from": 224,
+                  "hit_to": 320,
+                  "align_len": 102,
+                  "gaps": 10,
+                  "qseq": "KLPNIG----NLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTPTKGIIYRYTNVSLVIMKIPEKLGVIII-DNTIHFNKFTKEEELDVIEGFGFTVDLSH",
+                  "hseq": "RLPQVGVVGDSTAAEASGIEVGDLVISVDGEGVRYWHEMAKLVRPRAG-----EAIEVIVERDGRQMAITVTPDSTTHSNAITGDERVVGILGVGYAIDVRH",
+                  "midline": "+LP +G    +   E   I+     I ++G  VRYW++      P  G       + +++ +   ++ + +  D+T H N  T +E +  I G G+ +D+ H"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|MHO2237695.1|",
+                  "accession": "MHO2237695",
+                  "title": "RIP metalloprotease RseP [Gemmatimonadota bacterium]",
+                  "taxid": 2026742,
+                  "sciname": "Gemmatimonadota bacterium"
+                }
+              ],
+              "len": 377,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 2.63896,
+                  "identity": 24,
+                  "positive": 47,
+                  "query_from": 11,
+                  "query_to": 107,
+                  "hit_from": 146,
+                  "hit_to": 242,
+                  "align_len": 102,
+                  "gaps": 10,
+                  "qseq": "KLPNIG----NLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTPTKGIIYRYTNVSLVIMKIPEKLGVIII-DNTIHFNKFTKEEELDVIEGFGFTVDLSH",
+                  "hseq": "RLPQVGVVGDSTAAEASGIEVGDLVISVDGEGVRYWHEMAKLVRPRAG-----EAIEVIVERDGRQMAITVTPDSTTHSNAITGDERVVGILGVGYAIDVRH",
+                  "midline": "+LP +G    +   E   I+     I ++G  VRYW++      P  G       + +++ +   ++ + +  D+T H N  T +E +  I G G+ +D+ H"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "emb|CAD2097707.1|",
+                  "accession": "CAD2097707",
+                  "title": "fam-b protein [Plasmodium vinckei lentum]",
+                  "taxid": 138297,
+                  "sciname": "Plasmodium vinckei lentum"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 4.34981,
+                  "identity": 34,
+                  "positive": 54,
+                  "query_from": 111,
+                  "query_to": 208,
+                  "hit_from": 118,
+                  "hit_to": 203,
+                  "align_len": 101,
+                  "gaps": 18,
+                  "qseq": "LEKELSELKTIIAKKEIKDIKNYTIPAMINKIPVPIVR---VNLNQNLGTLPDYVAISQKFLYEISMVKILQKVNKQKHEGLFIVLVLGIFIGIFLGSAMM",
+                  "hseq": "LQKELEEVKT-----ELDNIRNGEIPIQ------PIQEKGIIGMDENISVLHNEESISEKRRKEVNNTKILEK----EHMKLFKQLLLVVGILVIAGSGMM",
+                  "midline": "L+KEL E+KT     E+ +I+N  IP        PI     + +++N+  L +  +IS+K   E++  KIL+K    +H  LF  L+L + I +  GS MM"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gb|MBO6090352.1|",
+                  "accession": "MBO6090352",
+                  "title": "hypothetical protein [Lachnospiraceae bacterium]",
+                  "taxid": 1898203,
+                  "sciname": "Lachnospiraceae bacterium"
+                }
+              ],
+              "len": 171,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 5.61454,
+                  "identity": 17,
+                  "positive": 25,
+                  "query_from": 5,
+                  "query_to": 49,
+                  "hit_from": 79,
+                  "hit_to": 123,
+                  "align_len": 45,
+                  "gaps": 0,
+                  "qseq": "DGIEKIKLPNIGNLIHEGKDIKTQIKKIDINGINVRYWNKDCTYY",
+                  "hseq": "DLIENWDDPELGMLVENIEDTKFEVSNLDIDNTRVTYWDKDSEYY",
+                  "midline": "D IE    P +G L+   +D K ++  +DI+   V YW+KD  YY"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "gb|KAI4130243.1|",
+                  "accession": "KAI4130243",
+                  "title": "MAG: hypothetical protein LQ347_003459, partial [Umbilicaria vellea]",
+                  "taxid": 87287,
+                  "sciname": "Umbilicaria vellea"
+                }
+              ],
+              "len": 529,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 6.55125,
+                  "identity": 27,
+                  "positive": 48,
+                  "query_from": 91,
+                  "query_to": 172,
+                  "hit_from": 256,
+                  "hit_to": 333,
+                  "align_len": 86,
+                  "gaps": 12,
+                  "qseq": "EELDVIEGFGFTVD---LSHQPILEKELSELKTIIAKKEIKDIKNYTIPAMINKIPVPIVRVNLNQNL-GTLPDYVAISQKFLYEI",
+                  "hseq": "EALDPIAGFGFTTDPAIRTSNPMLEQKASEAFDALVKED--------LPAYITHIYIQVVSLSISRRITGTLPTHLQEASEGLAEV",
+                  "midline": "E LD I GFGFT D    +  P+LE++ SE    + K++        +PA I  I + +V +++++ + GTLP ++  + + L E+"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "ref|XP_066137961.1|",
+                  "accession": "XP_066137961",
+                  "title": "ionotropic receptor 40a [Euwallacea fornicatus]",
+                  "taxid": 995702,
+                  "sciname": "Euwallacea fornicatus"
+                }
+              ],
+              "len": 754,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 8.31694,
+                  "identity": 42,
+                  "positive": 61,
+                  "query_from": 15,
+                  "query_to": 154,
+                  "hit_from": 150,
+                  "hit_to": 287,
+                  "align_len": 151,
+                  "gaps": 24,
+                  "qseq": "IGNLIHEGKDIKTQIKKIDINGINVRYWNKDCTYYTP---TKGIIYRYTNVSLVIMKIPEKLGVIIIDNT------IHFNKFT--KEEELDVIEGFGFTVDLSHQPILEKELSELKTIIAKKEIKDIKNYTIPAMINKIPVPIVRVNLNQN",
+                  "hseq": "LSYIFHWKTDLNNHIKSNREQTINAYHWVTKLNYTMPREMSKQAFSRH-----FLMNIHSAMRVIVICNSRPDSFRIYYNQATSYKEHHLDMINWWDHEKGLFHHPTLPHEKSVYKDFHGKL-------LRIP-VLHKPPWHFVRYNLSDN",
+                  "midline": "+  + H   D+   IK      IN  +W     Y  P   +K    R+      +M I   + VI+I N+      I++N+ T  KE  LD+I  +     L H P L  E S  K    K          IP +++K P   VR NL+ N"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "ref|WP_015471047.1|",
+                  "accession": "WP_015471047",
+                  "title": "SGNH/GDSL hydrolase family protein [Pseudobdellovibrio exovorus]",
+                  "taxid": 453816,
+                  "sciname": "Pseudobdellovibrio exovorus"
+                }
+              ],
+              "len": 547,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 8.45557,
+                  "identity": 37,
+                  "positive": 59,
+                  "query_from": 11,
+                  "query_to": 119,
+                  "hit_from": 406,
+                  "hit_to": 539,
+                  "align_len": 134,
+                  "gaps": 25,
+                  "qseq": "KLPNIGNLIHEGKDI-KTQIKKIDINGINVRYWNKDCTYYTPTK------GIIYRYTNVSLVIMKIP----EKL--------GVIIIDNTIHFNKFTKEEELDVI------EGFGFTVDLSHQPILEKELSELK",
+                  "hseq": "KYPNNQNLIDVKSEIYKAQGKKYESEGKDIRYWKKNFLLFPPTRENYVQIAKIIEGKKIQHVAMQYPMRSIEELKTLLVDFKSIAFVDNQNNFQTAVEQKGFDAIFNDNFAEDFGHMTPLGSQILVEKLITDLQ",
+                  "midline": "K PN  NLI    +I K Q KK +  G ++RYW K+   + PT+        I     +  V M+ P    E+L         +  +DN  +F    +++  D I      E FG    L  Q ++EK +++L+"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150545",
+          "query_title": "orfm.bz_9.1_58",
+          "query_len": 177,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 211.46,
+                  "score": 537,
+                  "evalue": 3.80194e-67,
+                  "identity": 96,
+                  "positive": 116,
+                  "query_from": 1,
+                  "query_to": 120,
+                  "hit_from": 16,
+                  "hit_to": 135,
+                  "align_len": 120,
+                  "gaps": 0,
+                  "qseq": "MGFWNTLSKVKIPDTKKVSEIPSKIKTESKKIDINTVDVIYVSNDFRFCSQSVGQKIVGKTHKPIISMTLPDSLKFFGKYPIFNKTTNRELYLITEDSPYDSDLSKIPKESGKIQILNDD",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNLKFFGKYPVFNKTTNRELYILKEDSPYDSDLSKVPQDSCKIKVLNDD",
+                  "midline": "MGFWN+++K+KIPDTKK+SEIP+KIKTESKKIDINTVDVIY+SND+RFC+Q++GQK VGKTH PIISMTLPD+LKFFGKYP+FNKTTNRELY++ EDSPYDSDLSK+P++S KI++LNDD"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 56.9954,
+                  "score": 136,
+                  "evalue": 3.37184e-06,
+                  "identity": 50,
+                  "positive": 92,
+                  "query_from": 1,
+                  "query_to": 164,
+                  "hit_from": 1,
+                  "hit_to": 189,
+                  "align_len": 190,
+                  "gaps": 27,
+                  "qseq": "MGFWNTLSKVKIPDTKKVSEIPSKIKTESKKIDINTVDVIYVSNDFRFCSQSVGQKIVGKTHKPIISMTLPDSLKFF--GKYPIFNKTTNRELYLITEDSPYDSDLSKIPKESG----KIQILNDD--------KKLEDFTI------------TQSLLNELGNFKMIEDINEKGNDGFVIIFIMGLLTG",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRF-KQTIEGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVSEDFSHSISLNILNENNGIDENLAKLINDNEFIIPISIKQLRKHTIKIKYEDIGEIKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMG",
+                  "midline": "M   N+L+K++IP+ ++V +  SK K++   ++IN  +V  + +D RF  Q++   ++     PI+ +  P  L F       I++ T      L++ED  +   L+ + + +G      +++ND+        K+L   TI              S ++ LG  K++E+  EK NDG +I   +GLL G"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MCF6332220.1|",
+                  "accession": "MCF6332220",
+                  "title": "DUF2961 domain-containing protein [Draconibacterium sp.]",
+                  "taxid": 1965318,
+                  "sciname": "Draconibacterium sp."
+                }
+              ],
+              "len": 664,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 44.2838,
+                  "score": 103,
+                  "evalue": 0.183527,
+                  "identity": 36,
+                  "positive": 57,
+                  "query_from": 65,
+                  "query_to": 170,
+                  "hit_from": 530,
+                  "hit_to": 639,
+                  "align_len": 110,
+                  "gaps": 4,
+                  "qseq": "IISMTLPDSLKFFGKY-PIFNKT---TNRELYLITEDSPYDSDLSKIPKESGKIQILNDDKKLEDFTITQSLLNELGNFKMIEDINEKGNDGFVIIFIMGLLTGGLMASF",
+                  "hseq": "IESVKIPVALKRSDIYKPVVNKTGKIEGEHLEVITFDSGIVSTQSGNFGWSGESQLWWRNTKMGDELITKFILNETGKFKILAQLTKAGDYGIVQLYLNGIPVGKNLNCF",
+                  "midline": "I S+ +P +LK    Y P+ NKT       L +IT DS   S  S     SG+ Q+   + K+ D  IT+ +LNE G FK++  + + G+ G V +++ G+  G  +  F"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "emb|CAO3612973.1|",
+                  "accession": "CAO3612973",
+                  "title": "unnamed protein product [Mucor hiemalis]",
+                  "taxid": 64493,
+                  "sciname": "Mucor hiemalis"
+                }
+              ],
+              "len": 218,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 1.90436,
+                  "identity": 45,
+                  "positive": 80,
+                  "query_from": 1,
+                  "query_to": 176,
+                  "hit_from": 1,
+                  "hit_to": 177,
+                  "align_len": 187,
+                  "gaps": 21,
+                  "qseq": "MGFWNTLSKVKIPDTKKVSEIPSKIKTESKKIDINTVDVIYVSNDFRFCSQ---SVGQKIVGKTHKPIISMTLPDSLK--FFGKYPIFNKTTN------RELYLITEDSPYDSDLSKIPKESGKIQILNDDKKLEDFTITQSLLNELGNFKMIEDINEKGNDGFVIIFIMGLLTGGLMASFIMGYIL",
+                  "hseq": "MTYWKSLLQIKIPVTKD----PRFLPAWRKRLLLGLVCFIAIIPG--FCSTIYLPALEAIIDELDSPSIMVTLSNSLYMLFMGIAPIFYSSISDHWKIRRSVYFFSIIIYTVGSLAAV--FANDINVLLGMRILQAIGISSAWAIGAGSVADIYEVHERGNA--LGIYFTGQFAGPLFGPIFGGYLV",
+                  "midline": "M +W +L ++KIP TK     P  +    K++ +  V  I +     FCS       + I+ +   P I +TL +SL   F G  PIF  + +      R +Y  +        L+ +   +  I +L   + L+   I+ +     G+   I +++E+GN   + I+  G   G L      GY++"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "tpg|HEX6430326.1|",
+                  "accession": "HEX6430326",
+                  "title": "ABC transporter permease [Niastella sp.]",
+                  "taxid": 1869183,
+                  "sciname": "Niastella sp."
+                }
+              ],
+              "len": 783,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 2.16894,
+                  "identity": 41,
+                  "positive": 63,
+                  "query_from": 13,
+                  "query_to": 142,
+                  "hit_from": 82,
+                  "hit_to": 215,
+                  "align_len": 146,
+                  "gaps": 28,
+                  "qseq": "PDTKK-VSEIPSKIKTESKKIDINTVDVIYVSNDFRFCSQSVGQ--KIVGKTHKPIISMTLPDSL--------KFFGKYPIFNKT--TNRELYLIT---EDSPYDSDLSKIPKESGKIQILNDDKKLEDFTITQSLLNELGNFKMI",
+                  "hseq": "PNLKRNLPEIAEAVRIQETAVTVKWQDRLYRENDFCKSDQSIFSVFDFVFIEGSPVNALKAPNSIVVARSVARKYFGKLPALGKTLICDKEPLLITGVIEDRPSNSDLNIPALISG------------DFDKNTKWLDELGCFSFV",
+                  "midline": "P+ K+ + EI   ++ +   + +   D +Y  NDF    QS+      V     P+ ++  P+S+        K+FGK P   KT   ++E  LIT   ED P +SDL+     SG            DF      L+ELG F  +"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|MHA1311088.1|",
+                  "accession": "MHA1311088",
+                  "title": "hypothetical protein [Candidatus Helarchaeota archaeon]",
+                  "taxid": 2719382,
+                  "sciname": "Candidatus Helarchaeota archaeon"
+                }
+              ],
+              "len": 756,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 5.09163,
+                  "identity": 29,
+                  "positive": 47,
+                  "query_from": 26,
+                  "query_to": 106,
+                  "hit_from": 118,
+                  "hit_to": 204,
+                  "align_len": 88,
+                  "gaps": 8,
+                  "qseq": "KTESKKIDINTVDVIYVSNDFRFCSQSVGQKIVGKTHKPIISMT---LPDSLKFFGKYPIFNKTT---NRELYLITED-SPYDSDLSK",
+                  "hseq": "KEKSRQINYVKIECINNSNDIKECSIAVGIKFHGRRHRPILAMNGGMMQTRFKLW-KYKFENNHAIRGNKLLYLTSETPSKYWKNIHK",
+                  "midline": "K +S++I+   ++ I  SND + CS +VG K  G+ H+PI++M    +    K + KY   N      N+ LYL +E  S Y  ++ K"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gb|MHW6821066.1|",
+                  "accession": "MHW6821066",
+                  "title": "bacteriohemerythrin [Deferribacterales bacterium]",
+                  "taxid": 2478477,
+                  "sciname": "Deferribacterales bacterium"
+                }
+              ],
+              "len": 145,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.5058,
+                  "score": 88,
+                  "evalue": 6.29314,
+                  "identity": 27,
+                  "positive": 42,
+                  "query_from": 14,
+                  "query_to": 103,
+                  "hit_from": 4,
+                  "hit_to": 81,
+                  "align_len": 90,
+                  "gaps": 12,
+                  "qseq": "DTKKVSEIPSKIKTESKKIDINTVDVIYVSNDFRFCSQSVGQKIVGKTHKPIISMTLPDSLKFFGKYPIFNKTTNRELYLITEDSPYDSD",
+                  "hseq": "DKLKFAELPPQLRTDVRSIDMQHVAIITIINHLSACSQE-GQ---GKE-------QLPQIMKFLESY-VTTHFNDEEKYMKKHDYPHLKD",
+                  "midline": "D  K +E+P +++T+ + ID+  V +I + N    CSQ  GQ   GK         LP  +KF   Y +     + E Y+   D P+  D"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "emb|CEG79892.1|",
+                  "accession": "CEG79892",
+                  "title": "hypothetical protein RMATCC62417_14303 [Rhizopus microsporus]",
+                  "taxid": 58291,
+                  "sciname": "Rhizopus microsporus"
+                }
+              ],
+              "len": 182,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.891,
+                  "score": 89,
+                  "evalue": 6.60538,
+                  "identity": 23,
+                  "positive": 43,
+                  "query_from": 94,
+                  "query_to": 176,
+                  "hit_from": 84,
+                  "hit_to": 159,
+                  "align_len": 83,
+                  "gaps": 7,
+                  "qseq": "ITEDSPYDSDLSKIPKESGKIQILNDDKKLEDFTITQSLLNELGNFKMIEDINEKGNDGFVIIFIMGLLTGGLMASFIMGYIL",
+                  "hseq": "LTTHAPSTNNL--CPNKKAKVPVCNPDEKVENFVIKTSLPNVCNNQQLVQHIKNLADYTTKVLFV-----GTLFANFIFIKLL",
+                  "midline": "+T  +P  ++L   P +  K+ + N D+K+E+F I  SL N   N ++++ I    +    ++F+     G L A+FI   +L"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "ref|WP_073168615.1|",
+                  "accession": "WP_073168615",
+                  "title": "DUF8487 domain-containing protein [Tangfeifania diversioriginum]",
+                  "taxid": 1168035,
+                  "sciname": "Tangfeifania diversioriginum"
+                }
+              ],
+              "len": 961,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.2762,
+                  "score": 90,
+                  "evalue": 9.69307,
+                  "identity": 31,
+                  "positive": 54,
+                  "query_from": 62,
+                  "query_to": 163,
+                  "hit_from": 727,
+                  "hit_to": 829,
+                  "align_len": 106,
+                  "gaps": 7,
+                  "qseq": "HKPIISMTLPDSLKFFGKYPIFNKTTNRELY----LITEDSPYDSDLSKIPKESGKIQILNDDKKLEDFTITQSLLNELGNFKMIEDINEKGNDGFVIIFIMGLLT",
+                  "hseq": "QKLMLEITLPGT-DYKNSYPVWVYPENNNIEIPAGLLIADSP-DAKVVQKLKEGGKVLLFPDHEKFEEFSVGGLFTTDFWNYKMFKGISENMNKP-VSPGTMGILT",
+                  "midline": " K ++ +TLP +  +   YP++    N  +     L+  DSP D+ + +  KE GK+ +  D +K E+F++      +  N+KM + I+E  N   V    MG+LT"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150546",
+          "query_title": "orfm.bz_3.1_56",
+          "query_len": 226,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 59.3066,
+                  "score": 142,
+                  "evalue": 9.97977e-07,
+                  "identity": 62,
+                  "positive": 98,
+                  "query_from": 1,
+                  "query_to": 217,
+                  "hit_from": 1,
+                  "hit_to": 193,
+                  "align_len": 219,
+                  "gaps": 28,
+                  "qseq": "MGFFNKLSKADLPESQDIIEIPKKLKEQSDNSKLNDITVRFFNQD--FSKVIESIGKISHKTSIPIIYFDKPEKLAVIMFDDTSYIDVTRNNKLCIDVCESYPYAIDKNISIFRDDKIKYFNEKYKKSYKELEEIYKKSERKLYIPILLNNIPIPIIEIEKNYKTSMINGEWITHKKTITMNLIRQLSDIKLLERVGKKDNSALMFCALLFLLIGILTG",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRFKQTIE--GTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVT-NQIFEILVSEDFSHSISLNIL----NENNGIDENLAKLINDNEFI----------------IPISIKQLRKH--TIKIKYEDIGEIKLLP-SFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVG",
+                  "midline": "M   N L+K ++P  +++++   K K + ++  +N   V     D  F + IE  G + H   IPI+  D P KL  ++ +DT   DVT N    I V E + ++I  NI     ++    +E   K   + E I                IPI I ++ K+  T  I  E I   K +  + I  L   KLLE   +K+N  L+    + LL+GI+ G"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 48.521,
+                  "score": 114,
+                  "evalue": 0.00302212,
+                  "identity": 42,
+                  "positive": 65,
+                  "query_from": 1,
+                  "query_to": 121,
+                  "hit_from": 16,
+                  "hit_to": 134,
+                  "align_len": 124,
+                  "gaps": 8,
+                  "qseq": "MGFFNKLSKADLPESQDIIEIPKKLKEQSDNSKLNDITVRFFNQDFSKVIESIG-KISHKTSIPIIYFDKPEKLAVIMFDDTSYIDVTRNNKLCIDVCESYPYAIDKNISIFRDD--KIKYFNE",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNLK--FFGKYPVFNKTTNRELYI-LKEDSPY--DSDLSKVPQDSCKIKVLND",
+                  "midline": "MGF+N ++K  +P+++ I EIP K+K +S    +N + V + + D+    ++IG K   KT IPII    P+ L    F      + T N +L I + E  PY  D ++S    D  KIK  N+"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MBI3630330.1|",
+                  "accession": "MBI3630330",
+                  "title": "amino acid ABC transporter substrate-binding protein [Candidatus Rokuibacteriota bacterium]",
+                  "taxid": 2053607,
+                  "sciname": "Candidatus Rokuibacteriota bacterium"
+                }
+              ],
+              "len": 393,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 48.521,
+                  "score": 114,
+                  "evalue": 0.0139408,
+                  "identity": 36,
+                  "positive": 51,
+                  "query_from": 28,
+                  "query_to": 134,
+                  "hit_from": 180,
+                  "hit_to": 304,
+                  "align_len": 125,
+                  "gaps": 18,
+                  "qseq": "QSDNSKLNDITVRFFNQDFSKVIESIGKISHKTSIPIIYFDKPEKLAVIMF-DDTSY----------------IDVTRN-NKLCIDVCESYPYAIDKNISIFRDDKIKYFNEKYKKSYKELEEIY",
+                  "hseq": "QGVNGAIKDTCARLGCQVVAEEPHDLGAKNYSTQLARIRAARPDALALGTFGDDVGYVLNQARAYGLTVPVLGIDWTPNAQKIGGTAMEGYVIAVDRFDPGGGDDKTRAFVEAYKATYKETPEFY",
+                  "midline": "Q  N  + D   R   Q  ++    +G  ++ T +  I   +P+ LA+  F DD  Y                ID T N  K+     E Y  A+D+      DDK + F E YK +YKE  E Y"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "ref|WP_020603713.1|",
+                  "accession": "WP_020603713",
+                  "title": "TolC family protein [Spirosoma spitsbergense]",
+                  "taxid": 431554,
+                  "sciname": "Spirosoma spitsbergense"
+                }
+              ],
+              "len": 442,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.5134,
+                  "score": 101,
+                  "evalue": 0.636215,
+                  "identity": 42,
+                  "positive": 76,
+                  "query_from": 8,
+                  "query_to": 167,
+                  "hit_from": 68,
+                  "hit_to": 222,
+                  "align_len": 163,
+                  "gaps": 11,
+                  "qseq": "SKADLPESQDIIEIPKKLKEQSDNSKLNDITVRFFNQDFSKVIESIGKISHKTSIPIIYFDKPEKLAVIMFDDTSYIDVTRN-NKLCIDVCESYPYAIDKNISIFR--DDKIKYFNEKYKKSYKELEEIYKKSERKLYIPILLNNIPIPIIEIEKNYKTSMIN",
+                  "hseq": "ASASLAYSRYSLTGPFSLGQNSDGKPLLSISAGAFN-------ATIGGATISKEIFGGFAEKSAELSADLLAKASHLDAQRNRSELVYTVTDAY-YNIVKLLRSTRVIDQSITQFDEKEREAQNLLKEGVVTANEVLKIQLQKNNLKLSRLQVEKARQTALYN",
+                  "midline": "+ A L  S+  +  P  L + SD   L  I+   FN        +IG  +    I   + +K  +L+  +    S++D  RN ++L   V ++Y Y I K +   R  D  I  F+EK +++   L+E    +   L I +  NN+ +  +++EK  +T++ N"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "ref|XP_029902604.1|",
+                  "accession": "XP_029902604",
+                  "title": "transport and Golgi organization protein 1 homolog isoform X3 [Myripristis murdjan]",
+                  "taxid": 586833,
+                  "sciname": "Myripristis murdjan"
+                }
+              ],
+              "len": 851,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 3.48749,
+                  "identity": 24,
+                  "positive": 59,
+                  "query_from": 104,
+                  "query_to": 192,
+                  "hit_from": 216,
+                  "hit_to": 319,
+                  "align_len": 104,
+                  "gaps": 15,
+                  "qseq": "IDKNISIFRDD--KIKYFNEKYKKSYKELEE---IYKKSERKLYIPILLNNIPIPII----------EIEKNYKTSMINGEWITHKKTITMNLIRQLSDIKLLE",
+                  "hseq": "LEKDYAALKEDNKKLKATIKEWEDKHKEMSEQIKVYQKSQKELEDSVVLKDHNVEVLSELLADLDACDLQKSDNKGLANGEVVTDKKTAIKNRIKQMMDVSRVQ",
+                  "midline": "++K+ +  ++D  K+K   ++++  +KE+ E   +Y+KS+++L   ++L +  + ++          +++K+    + NGE +T KKT   N I+Q+ D+  ++"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|MBI4883538.1|",
+                  "accession": "MBI4883538",
+                  "title": "type II toxin-antitoxin system PemK/MazF family toxin [Actinomycetota bacterium]",
+                  "taxid": 2900548,
+                  "sciname": "Actinomycetota bacterium"
+                }
+              ],
+              "len": 98,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.891,
+                  "score": 89,
+                  "evalue": 3.68581,
+                  "identity": 25,
+                  "positive": 39,
+                  "query_from": 139,
+                  "query_to": 213,
+                  "hit_from": 19,
+                  "hit_to": 96,
+                  "align_len": 78,
+                  "gaps": 3,
+                  "qseq": "RKLYIPILLNNIPIPIIEIEKNYKTSMINGE--WITHKKTITMNLIRQLSDIKLLERVGKKDNSAL-MFCALLFLLIG",
+                  "hseq": "RSTFIPRLANVTVAPVVTIVRDIPTELIVGEGHGIDHRSAVSLDNILTLHRRHLLRRVGALSDAELEQVCEALALALG",
+                  "midline": "R  +IP L N    P++ I ++  T +I GE   I H+  ++++ I  L    LL RVG   ++ L   C  L L +G"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "ref|WP_461997299.1|",
+                  "accession": "WP_461997299",
+                  "title": "calcium-binding protein [Pseudomonas sp. LB3P58]",
+                  "taxid": 3682576,
+                  "sciname": "Pseudomonas sp. LB3P58"
+                }
+              ],
+              "len": 1840,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 4.70066,
+                  "identity": 20,
+                  "positive": 34,
+                  "query_from": 145,
+                  "query_to": 198,
+                  "hit_from": 559,
+                  "hit_to": 607,
+                  "align_len": 54,
+                  "gaps": 5,
+                  "qseq": "ILLNNIPIPIIEIEKNYKTSMINGEWITHKKTITMNLIRQLSDIKLLERVGKKD",
+                  "hseq": "ILINGLPIPLPK-----RSSPLSNTWITEDRTITLTLIEELTEKTLNIKYGKHD",
+                  "midline": "IL+N +PIP+ +     ++S ++  WIT  +TIT+ LI +L++  L  + GK D"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "emb|CAQ6389081.1|",
+                  "accession": "CAQ6389081",
+                  "title": "hypothetical protein HMCMC_JMHCJP_00417 [Methanobrevibacter oralis]",
+                  "taxid": 66851,
+                  "sciname": "Methanobrevibacter oralis"
+                }
+              ],
+              "len": 325,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 6.79142,
+                  "identity": 42,
+                  "positive": 65,
+                  "query_from": 31,
+                  "query_to": 149,
+                  "hit_from": 89,
+                  "hit_to": 229,
+                  "align_len": 148,
+                  "gaps": 36,
+                  "qseq": "NSKLNDITVRFFNQDFSKVIESIGKISHKTSIP--------IIYFDKPEKLAVIMFDDTSYIDVTRN-NKLCIDVC---ESYP----------------YAIDKNI-SIFRDDKIKYFNEKYKKSYKELEEIYKKSERKLYIPILLNN",
+                  "hseq": "NCQLHTTRFGIFSQIFKKIF---GHMPPETGVPFSRIYDQIMKYLQKNEKSLVIALDDVNYLFQSKNANKIFYDILRAYEEYPTVKTSIFAILSDLEFKYAFDKNVNTVFIPQEITF----PPYSYSEVEDILKKRADVGFFPTVLNQ",
+                  "midline": "N +L+      F+Q F K+    G +  +T +P        + Y  K EK  VI  DD +Y+  ++N NK+  D+    E YP                YA DKN+ ++F   +I +       SY E+E+I KK     + P +LN "
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|MIE6891634.1|",
+                  "accession": "MIE6891634",
+                  "title": "hypothetical protein [Drosophila nepalensis]",
+                  "taxid": 658227,
+                  "sciname": "Drosophila nepalensis"
+                }
+              ],
+              "len": 943,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 7.05039,
+                  "identity": 24,
+                  "positive": 34,
+                  "query_from": 71,
+                  "query_to": 140,
+                  "hit_from": 680,
+                  "hit_to": 739,
+                  "align_len": 70,
+                  "gaps": 10,
+                  "qseq": "EKLAVIMFDDTSYIDVTRNNKLCIDVCESYPYAIDKNISIFRDDKIKYFNEKYKKSYKELEEIYKKSERK",
+                  "hseq": "EKWDCKTFDATNYTDIVWNQKVMVDDCSSYLVDIDK----------EYFTEEQKLEVTEIVQELRKSLRR",
+                  "midline": "EK     FD T+Y D+  N K+ +D C SY   IDK          +YF E+ K    E+ +  +KS R+"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "ref|XP_029902603.1|",
+                  "accession": "XP_029902603",
+                  "title": "transport and Golgi organization protein 1 homolog isoform X2 [Myripristis murdjan]",
+                  "taxid": 586833,
+                  "sciname": "Myripristis murdjan"
+                }
+              ],
+              "len": 1248,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.97659,
+                  "identity": 24,
+                  "positive": 59,
+                  "query_from": 104,
+                  "query_to": 192,
+                  "hit_from": 636,
+                  "hit_to": 739,
+                  "align_len": 104,
+                  "gaps": 15,
+                  "qseq": "IDKNISIFRDD--KIKYFNEKYKKSYKELEE---IYKKSERKLYIPILLNNIPIPII----------EIEKNYKTSMINGEWITHKKTITMNLIRQLSDIKLLE",
+                  "hseq": "LEKDYAALKEDNKKLKATIKEWEDKHKEMSEQIKVYQKSQKELEDSVVLKDHNVEVLSELLADLDACDLQKSDNKGLANGEVVTDKKTAIKNRIKQMMDVSRVQ",
+                  "midline": "++K+ +  ++D  K+K   ++++  +KE+ E   +Y+KS+++L   ++L +  + ++          +++K+    + NGE +T KKT   N I+Q+ D+  ++"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "emb|CAQ6310057.1|",
+                  "accession": "CAQ6310057",
+                  "title": "hypothetical protein HMCMC_DAJECE_00824 [Methanobrevibacter oralis]",
+                  "taxid": 66851,
+                  "sciname": "Methanobrevibacter oralis"
+                }
+              ],
+              "len": 323,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 8.50697,
+                  "identity": 43,
+                  "positive": 66,
+                  "query_from": 31,
+                  "query_to": 148,
+                  "hit_from": 43,
+                  "hit_to": 182,
+                  "align_len": 147,
+                  "gaps": 36,
+                  "qseq": "NSKLNDITVRFFNQDFSKVIESIGKISHKTSIP--------IIYFDKPEKLAVIMFDDTSYIDVTRN-NKLCIDVC---ESYP----------------YAIDKNI-SIFRDDKIKYFNEKYKKSYKELEEIYKKSERKLYIPILLN",
+                  "hseq": "NCQLHTTRFGIFSQIFKKIF---GHMPPETGVPFSRIYDQIMKYLQKNEKSLVIALDDVNYLFQSKNANKIFYDILRAYEEYPTVKTSIFAILSDLEFKYAFDKNVNTVFIPQEITF--PPY--SYSEVEDILKKRADVGFFPTVLN",
+                  "midline": "N +L+      F+Q F K+    G +  +T +P        + Y  K EK  VI  DD +Y+  ++N NK+  D+    E YP                YA DKN+ ++F   +I +    Y  SY E+E+I KK     + P +LN"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gb|MBT6691427.1|",
+                  "accession": "MBT6691427",
+                  "title": "hypothetical protein [Candidatus Parcubacteria bacterium]",
+                  "taxid": 2762014,
+                  "sciname": "Candidatus Parcubacteria bacterium"
+                }
+              ],
+              "len": 160,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.891,
+                  "score": 89,
+                  "evalue": 9.5909,
+                  "identity": 37,
+                  "positive": 60,
+                  "query_from": 33,
+                  "query_to": 150,
+                  "hit_from": 19,
+                  "hit_to": 136,
+                  "align_len": 123,
+                  "gaps": 10,
+                  "qseq": "KLNDITVRFFNQDFSKVIESIGKISHKTSIPIIYFDKP--EKLAVIMFDDTSYIDVTRNNKLCIDVCESYPYAIDKNISIFRDDKI---KYFNEKYKKSYKELEEIYKKSERKLYIPILLNNI",
+                  "hseq": "KRGDIQISFAGGDTEEQRRSIESI-HKMYNPLATSDNPIYKEKAVVICDKP--IDQKAESKL-EEFKKGYPYLVENN-QLFELEATSLEEYYPEEWKKTYAESRELGKKGEKTTYAEEVASQI",
+                  "midline": "K  DI + F   D  +   SI  I HK   P+   D P  ++ AV++ D    ID    +KL  +  + YPY ++ N  +F  +     +Y+ E++KK+Y E  E+ KK E+  Y   + + I"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150547",
+          "query_title": "orfm.bz_8.1_202",
+          "query_len": 226,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 65.4698,
+                  "score": 158,
+                  "evalue": 5.69061e-09,
+                  "identity": 62,
+                  "positive": 107,
+                  "query_from": 1,
+                  "query_to": 223,
+                  "hit_from": 1,
+                  "hit_to": 202,
+                  "align_len": 231,
+                  "gaps": 37,
+                  "qseq": "MSLFNWIRKTDVPDSSEIIAIPGKIKNETENQKINQ--VKVKYFDRFFKKCFTVNGIKEHKTSIPIVYFDKPDKLAVILFDDCTYIDENG--FECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYCLPVMLNRIPREIIRIDSKQKLNVIDDVYVKHKIEITQYLIRQLSKVKMLERVGKKDNSAII----IGVILGMFVGSVLTFAFVF",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRFKQ--TIEGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEIL-VSEDF----SHSISLNILNE-----NNGIDENLAKLI-------NDNEFIIPISIKQLRKHTIKIKY-------EDI---GEIKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVGGLGTTMFIL",
+                  "midline": "MS+ N + K ++P+  E++    K K++  +  IN+  V + Y D  FK+  T+ G   H   IPIV  D P KL  ++ +D    D     FE + V ED+    + S    ILN+      N   EN    I       N   + +P+ + ++ +  I+I         +D+    +I++    I  L + K+LE   +K+N  +I    IG+++G+ VG + T  F+ "
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 45.0542,
+                  "score": 105,
+                  "evalue": 0.0461609,
+                  "identity": 29,
+                  "positive": 38,
+                  "query_from": 1,
+                  "query_to": 73,
+                  "hit_from": 16,
+                  "hit_to": 89,
+                  "align_len": 74,
+                  "gaps": 1,
+                  "qseq": "MSLFNWIRKTDVPDSSEIIAIPGKIKNETENQKINQVKVKYFDRFFKKCFTVNGIKE-HKTSIPIVYFDKPDKL",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNL",
+                  "midline": "M  +N I K  +PD+ +I  IP KIK E++   IN V V Y    ++ C    G K   KT IPI+    PD L"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "ref|XP_065905470.1|",
+                  "accession": "XP_065905470",
+                  "title": "sacsin-like [Dysidea avara]",
+                  "taxid": 196820,
+                  "sciname": "Dysidea avara"
+                }
+              ],
+              "len": 2168,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.8986,
+                  "score": 102,
+                  "evalue": 0.73969,
+                  "identity": 47,
+                  "positive": 77,
+                  "query_from": 2,
+                  "query_to": 154,
+                  "hit_from": 1223,
+                  "hit_to": 1380,
+                  "align_len": 164,
+                  "gaps": 17,
+                  "qseq": "SLFNWIRKTDVPDSSEIIAIPGKIKNETENQKINQVKVKYFDRFFKKC--FTVNGIKE--HKTSIPIVYFDK------PDKLAVILFDDCTYIDENGFECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEM-FEKNGCAYCLPVMLNRIPRE",
+                  "hseq": "SLFCYVGAKDKVTVSDVLLIPETMSSSSNHNISFQQQFEVVNKVLKWLCNFTEHEIKRVYDKTSVPISTGDKNKLVLKPAKQVAFLDSDLNWVGDDSDDLGDVLEDY-FLVHSSISYDMCCRLQLKPLNTVIAN-----SEEICFEQGGQTEPLTTRLNRILRE",
+                  "midline": "SLF ++   D    S+++ IP  + + + +    Q + +  ++  K    FT + IK    KTS+PI   DK      P K    L  D  ++ ++  +  DV+EDY F ++ S  Y +   L+++  N    N     S+E+ FE+ G    L   LNRI RE"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "ref|XP_076988462.1|",
+                  "accession": "XP_076988462",
+                  "title": "lon protease homolog 2, peroxisomal isoform X1 [Tamandua tetradactyla]",
+                  "taxid": 48850,
+                  "sciname": "Tamandua tetradactyla"
+                }
+              ],
+              "len": 862,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.743,
+                  "score": 99,
+                  "evalue": 1.62946,
+                  "identity": 38,
+                  "positive": 66,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFP---NTCTTREELGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPRETLPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRIIAI",
+                  "midline": "E +D +E++P   N  T    L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   II +"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "ref|XP_036202323.1|",
+                  "accession": "XP_036202323",
+                  "title": "lon protease homolog 2, peroxisomal isoform X2 [Myotis myotis]",
+                  "taxid": 51298,
+                  "sciname": "Myotis myotis"
+                }
+              ],
+              "len": 714,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 1.90768,
+                  "identity": 37,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPSALQTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKATIPLLVRQIEGLKLLQKTRKHKQDDEKRVIAI",
+                  "midline": "E +D +E++P  L    E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + + T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "ref|XP_023604384.1|",
+                  "accession": "XP_023604384",
+                  "title": "lon protease homolog 2, peroxisomal [Myotis lucifugus]",
+                  "taxid": 59463,
+                  "sciname": "Myotis lucifugus"
+                }
+              ],
+              "len": 732,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 1.91692,
+                  "identity": 37,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 48,
+                  "hit_to": 168,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPSALQTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKATIPLLVRQIEGLKLLQKTRKHKQDDEKRVIAI",
+                  "midline": "E +D +E++P  L    E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + + T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gb|MDX9747282.1|",
+                  "accession": "MDX9747282",
+                  "title": "right-handed parallel beta-helix repeat-containing protein [Paludibacter sp.]",
+                  "taxid": 1898105,
+                  "sciname": "Paludibacter sp."
+                }
+              ],
+              "len": 700,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 3.96716,
+                  "identity": 26,
+                  "positive": 45,
+                  "query_from": 38,
+                  "query_to": 113,
+                  "hit_from": 577,
+                  "hit_to": 648,
+                  "align_len": 76,
+                  "gaps": 4,
+                  "qseq": "KVKYFDRFFKKCFTVNGIKEHKTSIPIVYFDKPDKLAVILFDDCTYIDENGFECVDVVEDYPFGLNQSTEYLILND",
+                  "hseq": "KMRYSD-YFKKLWTTNYGKAN--SIPEIYLTQYPELHQLMTEDKVYVNTNTFEN-NIIGNFGFPLNHSGFYLVKGD",
+                  "midline": "K++Y D +FKK +T N  K +  SIP +Y  +  +L  ++ +D  Y++ N FE  +++ ++ F LN S  YL+  D"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "tpg|DAI48860.1|",
+                  "accession": "DAI48860",
+                  "title": "MAG TPA: hypothetical protein [Caudoviricetes sp.]",
+                  "taxid": 2832643,
+                  "sciname": "Caudoviricetes sp."
+                }
+              ],
+              "len": 192,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 4.26698,
+                  "identity": 28,
+                  "positive": 42,
+                  "query_from": 32,
+                  "query_to": 115,
+                  "hit_from": 48,
+                  "hit_to": 128,
+                  "align_len": 85,
+                  "gaps": 5,
+                  "qseq": "QKINQVKVKYFDRFFKKCF-TVNGIKEHKTSIPIVYFDKPDKLAVILFDDCTYIDENGFECVDVVEDYPFGLNQSTEYLILNDLK",
+                  "hseq": "KKIEQTKVKTFDKFMDKLHKAAERVNLYDTEMTQEQRDKLNTLCVTLFMACDVIDSAVVDMKDILQDVDCGL----EFLMFDDIK",
+                  "midline": "+KI Q KVK FD+F  K       +  + T +     DK + L V LF  C  ID    +  D+++D   GL    E+L+ +D+K"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|MDQ5962978.1|",
+                  "accession": "MDQ5962978",
+                  "title": "rRNA (guanosine2251-2-O)-methyltransferase [Patescibacteria group bacterium]",
+                  "taxid": 2052139,
+                  "sciname": "Patescibacteria group bacterium"
+                }
+              ],
+              "len": 161,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 4.56099,
+                  "identity": 19,
+                  "positive": 35,
+                  "query_from": 48,
+                  "query_to": 105,
+                  "hit_from": 85,
+                  "hit_to": 143,
+                  "align_len": 59,
+                  "gaps": 1,
+                  "qseq": "KCFTVNGIKEHKTSIPIVYFDKPDKLAVILFDDCTYIDENGFECVDVVEDYP-FGLNQS",
+                  "hseq": "KNYTIVGLEQAATSVPLNTLEPPDKVALLIGREVEGIDEALLTACDVIAEIPQFGSKES",
+                  "midline": "K +T+ G+++  TS+P+   + PDK+A+++  +   IDE      DV+ + P FG  +S"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "ref|XP_063801648.1|",
+                  "accession": "XP_063801648",
+                  "title": "lon protease homolog 2, peroxisomal [Pseudophryne corroboree]",
+                  "taxid": 495146,
+                  "sciname": "Pseudophryne corroboree"
+                }
+              ],
+              "len": 855,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 4.7078,
+                  "identity": 33,
+                  "positive": 65,
+                  "query_from": 89,
+                  "query_to": 194,
+                  "hit_from": 108,
+                  "hit_to": 230,
+                  "align_len": 134,
+                  "gaps": 39,
+                  "qseq": "FECVDVVEDYPF------------GLNQSTEYL-ILNDLKMQYYN------DFAENKLGTISKEMFEKNGCAYCLPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLER",
+                  "hseq": "FQILDILKERPYPIADVEQLDRLEQLSGKTEFKEALGELSEQFYNYAVQLVDMLDNSVPAVAK-----------LKRLLNNLPRELLPDVLTSIIRTTNQEKLQILDAVGMEERFKVTIPLLLRQIEGLKLLHK",
+                  "midline": "F+ +D++++ P+             L+  TE+   L +L  Q+YN      D  +N +  ++K           L  +LN +PRE        IIR  +++KL ++D V ++ + ++T   L+RQ+  +K+L +"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "ref|XP_083019862.1|",
+                  "accession": "XP_083019862",
+                  "title": "lon protease homolog 2, peroxisomal [Crinia signifera]",
+                  "taxid": 326986,
+                  "sciname": "Crinia signifera"
+                }
+              ],
+              "len": 1181,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 5.18384,
+                  "identity": 35,
+                  "positive": 61,
+                  "query_from": 102,
+                  "query_to": 207,
+                  "hit_from": 133,
+                  "hit_to": 245,
+                  "align_len": 124,
+                  "gaps": 29,
+                  "qseq": "LNQSTEYL-ILNDLKMQYYN------DFAENKLGTISKEMFEKNGCAYCLPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "LSGKTEFKEALGDLSEQFYNHAVQLVDMLDNSVPAVAK-----------LKRLLNNLPRELLPDILTSIIRTTNEEKLQILDAVGLEERFKVTIPLLLRQIEGLKLLHKTRNPKIDDDKRVIAI",
+                  "midline": "L+  TE+   L DL  Q+YN      D  +N +  ++K           L  +LN +PRE        IIR  +++KL ++D V ++ + ++T   L+RQ+  +K+L   R  K D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "ref|XP_015420179.1|",
+                  "accession": "XP_015420179",
+                  "title": "PREDICTED: lon protease homolog 2, peroxisomal [Myotis davidii]",
+                  "taxid": 225400,
+                  "sciname": "Myotis davidii"
+                }
+              ],
+              "len": 924,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 5.70859,
+                  "identity": 34,
+                  "positive": 59,
+                  "query_from": 90,
+                  "query_to": 197,
+                  "hit_from": 163,
+                  "hit_to": 271,
+                  "align_len": 118,
+                  "gaps": 19,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLERVGK",
+                  "hseq": "EQLDRLEEFPSALQAREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKATIPLLVRQIEGLKLLQKTRK",
+                  "midline": "E +D +E++P  L    E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + + T   L+RQ+  +K+L++  K"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "gb|MHS7234100.1|",
+                  "accession": "MHS7234100",
+                  "title": "response regulator [Magnetovibrionaceae bacterium]",
+                  "taxid": 3107470,
+                  "sciname": "Magnetovibrionaceae bacterium"
+                }
+              ],
+              "len": 356,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 5.76139,
+                  "identity": 24,
+                  "positive": 38,
+                  "query_from": 1,
+                  "query_to": 70,
+                  "hit_from": 79,
+                  "hit_to": 149,
+                  "align_len": 75,
+                  "gaps": 9,
+                  "qseq": "MSLFNWIRKT-DVPDSSEIIAIPGKIKNETENQKINQVKVKYFDRFFKKCFTVNGIKEHKTSI----PIVYFDKP",
+                  "hseq": "MMLMNWLRRSIDSPDRFMRAAI---MSGALDMEKVEQARACGVNAVFSKPFTIGGLRKHITSVLDANP-AYFKTP",
+                  "midline": "M L NW+R++ D PD     AI   +    + +K+ Q +    +  F K FT+ G+++H TS+    P  YF  P"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "emb|CAO2610747.1|",
+                  "accession": "CAO2610747",
+                  "title": "Lon protease homolog 2, peroxisomal [Lemmus lemmus]",
+                  "taxid": 79949,
+                  "sciname": "Lemmus lemmus"
+                }
+              ],
+              "len": 813,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 5.85793,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEDFPNTCKTREE---LGELSEQFY------RYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVIAI",
+                  "midline": "E +D +ED+P       E   L +L  Q+Y      +      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "emb|CAL8771920.1|",
+                  "accession": "CAL8771920",
+                  "title": "unnamed protein product [Noccaea brachypetala]",
+                  "taxid": 1520948,
+                  "sciname": "Noccaea brachypetala"
+                }
+              ],
+              "len": 3935,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.61842,
+                  "identity": 33,
+                  "positive": 59,
+                  "query_from": 24,
+                  "query_to": 128,
+                  "hit_from": 1739,
+                  "hit_to": 1827,
+                  "align_len": 108,
+                  "gaps": 22,
+                  "qseq": "KIKNETENQKINQVKVKYFDRFFKKCFTVNGIKEHKTSIPIVYFDKPDKLAVILFD---DCTYIDENGFECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLG",
+                  "hseq": "RLQNE---QELNLVQVKE-SKWLVKCF-LNYLRHEKSEMNILF----DVLSIFLFHSRIDYTFLKE--FYIIEVVEDYPPNLKRA--------LVLHFLNLFHSKQLG",
+                  "midline": "+++NE   Q++N V+VK   ++  KCF +N ++  K+ + I++    D L++ LF    D T++ E  F  ++VVEDYP  L ++        L + + N F   +LG"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "ref|XP_012510466.1|",
+                  "accession": "XP_012510466",
+                  "title": "PREDICTED: lon protease homolog 2, peroxisomal [Propithecus coquereli]",
+                  "taxid": 379532,
+                  "sciname": "Propithecus coquereli"
+                }
+              ],
+              "len": 817,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.71609,
+                  "identity": 36,
+                  "positive": 67,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 246,
+                  "align_len": 130,
+                  "gaps": 20,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPNDTCKTREEL--GELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKPKQDDDKRVIAI",
+                  "midline": "E +D +E++P    ++ E L   +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "gb|EPQ16473.1|",
+                  "accession": "EPQ16473",
+                  "title": "Lon protease like protein 2, peroxisomal [Myotis brandtii]",
+                  "taxid": 109478,
+                  "sciname": "Myotis brandtii"
+                }
+              ],
+              "len": 846,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.87684,
+                  "identity": 34,
+                  "positive": 59,
+                  "query_from": 90,
+                  "query_to": 197,
+                  "hit_from": 76,
+                  "hit_to": 184,
+                  "align_len": 118,
+                  "gaps": 19,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLERVGK",
+                  "hseq": "EQLDRLEEFPGALQTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKATIPLLVRQIEGLKLLQKTRK",
+                  "midline": "E +D +E++P  L    E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + + T   L+RQ+  +K+L++  K"
+                }
+              ]
+            },
+            {
+              "num": 18,
+              "description": [
+                {
+                  "id": "ref|XP_014383894.1|",
+                  "accession": "XP_014383894",
+                  "title": "PREDICTED: lon protease homolog 2, peroxisomal [Myotis brandtii]",
+                  "taxid": 109478,
+                  "sciname": "Myotis brandtii"
+                }
+              ],
+              "len": 856,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.88933,
+                  "identity": 34,
+                  "positive": 59,
+                  "query_from": 90,
+                  "query_to": 197,
+                  "hit_from": 92,
+                  "hit_to": 200,
+                  "align_len": 118,
+                  "gaps": 19,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLERVGK",
+                  "hseq": "EQLDRLEEFPGALQTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEDRFKATIPLLVRQIEGLKLLQKTRK",
+                  "midline": "E +D +E++P  L    E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + + T   L+RQ+  +K+L++  K"
+                }
+              ]
+            },
+            {
+              "num": 19,
+              "description": [
+                {
+                  "id": "gb|MFG6392841.1|",
+                  "accession": "MFG6392841",
+                  "title": "ribonuclease H-like domain-containing protein [Lachnospiraceae bacterium]",
+                  "taxid": 1898203,
+                  "sciname": "Lachnospiraceae bacterium"
+                }
+              ],
+              "len": 379,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.17602,
+                  "identity": 21,
+                  "positive": 40,
+                  "query_from": 134,
+                  "query_to": 199,
+                  "hit_from": 86,
+                  "hit_to": 149,
+                  "align_len": 66,
+                  "gaps": 2,
+                  "qseq": "MFEKNGCAYCLPVMLNRIPREIIRIDSKQKLNVIDDVYVKHKIEITQYLIRQLSKVKMLERVGKKD",
+                  "hseq": "LYHFNGRTFDIPYILNKCEKHNIKPDS-HCLSILNDMYYKHSIDLLA-LIRPLKKLLSIPKAGQAD",
+                  "midline": "++  NG  + +P +LN+  +  I+ DS   L++++D+Y KH I++   LIR L K+  + + G+ D"
+                }
+              ]
+            },
+            {
+              "num": 20,
+              "description": [
+                {
+                  "id": "ref|NP_001029895.1|",
+                  "accession": "NP_001029895",
+                  "title": "lon protease homolog 2, peroxisomal [Bos taurus]",
+                  "taxid": 9913,
+                  "sciname": "Bos taurus"
+                }
+              ],
+              "len": 852,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.81484,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPNTCKTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVIAI",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 21,
+              "description": [
+                {
+                  "id": "gb|KAB0350328.1|",
+                  "accession": "KAB0350328",
+                  "title": "hypothetical protein FD754_015185 [Muntiacus muntjak]",
+                  "taxid": 9888,
+                  "sciname": "Muntiacus muntjak"
+                }
+              ],
+              "len": 876,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.84774,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 210,
+                  "hit_to": 330,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPNTCKTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVIAI",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 22,
+              "description": [
+                {
+                  "id": "ref|XP_025870265.2|",
+                  "accession": "XP_025870265",
+                  "title": "lon protease homolog 2, peroxisomal [Vulpes vulpes]",
+                  "taxid": 9627,
+                  "sciname": "Vulpes vulpes"
+                }
+              ],
+              "len": 964,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.95436,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 237,
+                  "hit_to": 357,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPNTCKTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVIAI",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 23,
+              "description": [
+                {
+                  "id": "ref|WP_190602428.1|",
+                  "accession": "WP_190602428",
+                  "title": "DUF429 domain-containing protein [Richelia sinica]",
+                  "taxid": 1357545,
+                  "sciname": "Richelia sinica"
+                }
+              ],
+              "len": 242,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 8.29353,
+                  "identity": 18,
+                  "positive": 29,
+                  "query_from": 3,
+                  "query_to": 53,
+                  "hit_from": 41,
+                  "hit_to": 93,
+                  "align_len": 53,
+                  "gaps": 2,
+                  "qseq": "LFNWIRKTDVPDSSEIIAI--PGKIKNETENQKINQVKVKYFDRFFKKCFTVN",
+                  "hseq": "ILNWIDRTVKPEEPAIIAVDAPTLIPNATGSRLPDQLSHKYFGKYHAGCYPAN",
+                  "midline": "+ NWI +T  P+   IIA+  P  I N T ++  +Q+  KYF ++   C+  N"
+                }
+              ]
+            },
+            {
+              "num": 24,
+              "description": [
+                {
+                  "id": "ref|XP_033274776.1|",
+                  "accession": "XP_033274776",
+                  "title": "lon protease homolog 2, peroxisomal isoform X2 [Orcinus orca]",
+                  "taxid": 9733,
+                  "sciname": "Orcinus orca"
+                }
+              ],
+              "len": 734,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 8.49705,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDWLEEFPNTCKTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVIAI",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 25,
+              "description": [
+                {
+                  "id": "ref|NP_001089948.1|",
+                  "accession": "NP_001089948",
+                  "title": "lon protease homolog 2, peroxisomal [Xenopus laevis]",
+                  "taxid": 8355,
+                  "sciname": "Xenopus laevis"
+                }
+              ],
+              "len": 856,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 9.2879,
+                  "identity": 32,
+                  "positive": 64,
+                  "query_from": 111,
+                  "query_to": 221,
+                  "hit_from": 143,
+                  "hit_to": 259,
+                  "align_len": 128,
+                  "gaps": 28,
+                  "qseq": "LNDLKMQYYN------DFAENKLGTISKEMFEKNGCAYCLPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGVILGMFVGSVLTFAF",
+                  "hseq": "LGDLSEQFYKYAVQLVDMLDNSVPAVAK-----------LKRLLNNLPKELLPDVLTSIIRTTNEEKLQILDAVSLEERFKVTIPLLLRQIEGLKLLQKTRNPKQDDDKRIVAIRPPRKLGNISSKSF",
+                  "midline": "L DL  Q+Y       D  +N +  ++K           L  +LN +P+E        IIR  +++KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   I+ +     +G++ + +F"
+                }
+              ]
+            },
+            {
+              "num": 26,
+              "description": [
+                {
+                  "id": "ref|XP_072871454.1|",
+                  "accession": "XP_072871454",
+                  "title": "lon protease homolog 2, peroxisomal isoform X3 [Chlorocebus sabaeus]",
+                  "taxid": 60711,
+                  "sciname": "Chlorocebus sabaeus"
+                }
+              ],
+              "len": 689,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.36015,
+                  "identity": 36,
+                  "positive": 65,
+                  "query_from": 90,
+                  "query_to": 207,
+                  "hit_from": 125,
+                  "hit_to": 245,
+                  "align_len": 130,
+                  "gaps": 21,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLE--RVGKKDNSAIIIGV",
+                  "hseq": "EQLDRLEEFPSTCKMREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKPKQDDDKRVIAI",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L+  R  K+D+   +I +"
+                }
+              ]
+            },
+            {
+              "num": 27,
+              "description": [
+                {
+                  "id": "ref|XP_081664015.1|",
+                  "accession": "XP_081664015",
+                  "title": "lon protease homolog 2, peroxisomal [Leptonychotes weddellii]",
+                  "taxid": 9713,
+                  "sciname": "Leptonychotes weddellii"
+                }
+              ],
+              "len": 681,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.68321,
+                  "identity": 37,
+                  "positive": 68,
+                  "query_from": 90,
+                  "query_to": 215,
+                  "hit_from": 125,
+                  "hit_to": 254,
+                  "align_len": 139,
+                  "gaps": 22,
+                  "qseq": "ECVDVVEDYPFGLNQSTEYLILNDLKMQYYNDFAENKLGTISKEMFEKNGCAYC-LPVMLNRIPRE--------IIRIDSKQKLNVIDDVYVKHKIEIT-QYLIRQLSKVKMLERVGK---KDNSAIIIGVILGMFVGS",
+                  "hseq": "EQLDRLEEFPNTCKTREE---LGELSEQFY------KYAVQLVEMLDMSVPAVAKLRRLLDSLPREALPDILTSIIRTSNKEKLQILDAVSLEERFKMTIPLLVRQIEGLKLLQKTRKHKQDDDKRVDISFNLLLYISS",
+                  "midline": "E +D +E++P       E   L +L  Q+Y      K      EM + +  A   L  +L+ +PRE        IIR  +K+KL ++D V ++ + ++T   L+RQ+  +K+L++  K    D+  + I   L +++ S"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150548",
+          "query_title": "orfm.bz_2.1_38",
+          "query_len": 253,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 55.4546,
+                  "score": 132,
+                  "evalue": 3.59434e-05,
+                  "identity": 56,
+                  "positive": 109,
+                  "query_from": 1,
+                  "query_to": 251,
+                  "hit_from": 1,
+                  "hit_to": 200,
+                  "align_len": 253,
+                  "gaps": 55,
+                  "qseq": "MSFSSTLKSIKFPDTKEALETPSRIREETDKTNLN--HITVMYFTRKFAKCIRVKGVISHETSVPIIYFNKPENLGIIDFDNTSFYDETLKELCIIVSEDYLFSLDMNSEYKLIHNLKIQYYNDTIRYKAKSKDIKKIGNRGKLLFEKTNCAYMLPIFLNNIPREVIKINIENNVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALMFIPLGLIMGIFITLFF",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRFKQTI--EGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVSEDFSHSISLN----------ILNENNGIDE-----------NLAKLI---NDNEFIIPISIKQLRKHTIKIKYE-----------DIGE----------------IKLLPSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVGGLGTTMF",
+                  "midline": "MS  ++L  ++ P+ +E L++ S+ + + +  N+N  ++ ++Y   +F + I  +G + H   +PI+  + P  LG +  ++T  YD T +   I+VSED+  S+ +N          I   N+ I             N  KL+    +  +++PI +  + +  IKI  E           D+ E                I++    +      K+L N  + NN  +I    + + +G+I+G   T  F"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 51.6026,
+                  "score": 122,
+                  "evalue": 0.000315173,
+                  "identity": 31,
+                  "positive": 57,
+                  "query_from": 1,
+                  "query_to": 106,
+                  "hit_from": 16,
+                  "hit_to": 120,
+                  "align_len": 107,
+                  "gaps": 3,
+                  "qseq": "MSFSSTLKSIKFPDTKEALETPSRIREETDKTNLNHITVMYFTRKFAKCIRVKGVIS-HETSVPIIYFNKPENLGIIDFDNTSFYDETLKELCIIVSEDYLFSLDMN",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNLKF--FGKYPVFNKTTNRELYILKEDSPYDSDLS",
+                  "midline": "M F +++  IK PDTK+  E P++I+ E+ K ++N + V+Y +  +  C +  G  +  +T +PII    P+NL    F     +++T      I+ ED  +  D++"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "ref|WP_217897581.1|",
+                  "accession": "WP_217897581",
+                  "title": "Na+/H+ antiporter NhaC family protein, partial [Fibrobacter sp. UWH1]",
+                  "taxid": 1964354,
+                  "sciname": "Fibrobacter sp. UWH1"
+                }
+              ],
+              "len": 188,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 2.89008,
+                  "identity": 20,
+                  "positive": 37,
+                  "query_from": 177,
+                  "query_to": 243,
+                  "hit_from": 107,
+                  "hit_to": 173,
+                  "align_len": 67,
+                  "gaps": 0,
+                  "qseq": "TIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALMFIPLGLIM",
+                  "hseq": "TIILTNQMTENLGAKNQALNLYDTAVTVIALVPWSVATVIVLNAVQAPNSAVLCACFLYLVPVCRVM",
+                  "midline": "TI  ++   +N   + + LN YD  + V   +    ATV +L+ +Q PN++++ AC L  +P+  +M"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gb|MDQ3141359.1|",
+                  "accession": "MDQ3141359",
+                  "title": "cohesin domain-containing protein [Bacteroidota bacterium]",
+                  "taxid": 1898104,
+                  "sciname": "Bacteroidota bacterium"
+                }
+              ],
+              "len": 1358,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 3.06618,
+                  "identity": 41,
+                  "positive": 75,
+                  "query_from": 41,
+                  "query_to": 188,
+                  "hit_from": 718,
+                  "hit_to": 878,
+                  "align_len": 166,
+                  "gaps": 23,
+                  "qseq": "YFTRKFAKCIRVKGVISHETSVPIIYFNKPENLGIIDFDNTSFYDETLKEL----CIIVSE---DYLFSLDMNSEYKLIHNLKIQYYNDTIRYKAKSKDIK-----KIGNRGKL--LFEKTNCAYMLPIFLNNIPREVIKINIENN-VLDN---TIQDSDVEEKNT",
+                  "hseq": "FHTVEFTQVIKVHNVVK-----PVVTTNPTQDTTFCTFDSCTSGLATLTAIGIDDCTPASELFWEYLIDLDSDGDFDIIRNGIGNVINATGRYKLGVHRIKYVFEDRCGNKTAVERGFTIVNCKAPTPYCLNGVAIDLMPMDLNNDGIIDTAMITVWASDLDHGST",
+                  "midline": "+ T +F + I+V  V+      P++  N  ++     FD+ +    TL  +    C   SE   +YL  LD + ++ +I N      N T RYK     IK     + GN+  +   F   NC    P  LN +  +++ +++ N+ ++D    T+  SD++  +T"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|MCQ2105695.1|",
+                  "accession": "MCQ2105695",
+                  "title": "hypothetical protein [Fibrobacter sp.]",
+                  "taxid": 35828,
+                  "sciname": "Fibrobacter sp."
+                }
+              ],
+              "len": 436,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 3.84515,
+                  "identity": 18,
+                  "positive": 31,
+                  "query_from": 191,
+                  "query_to": 246,
+                  "hit_from": 378,
+                  "hit_to": 433,
+                  "align_len": 56,
+                  "gaps": 0,
+                  "qseq": "EEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALMFIPLGLIMGIF",
+                  "hseq": "DQHALNIYDSAVTVIALVPWSVATAIVLAATQAPNSAVLCACFLYLLPLCRVLNIF",
+                  "midline": "++  LN YD  + V   +    AT  +L+  Q PN++++ AC L  +PL  ++ IF"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "ref|WP_163683131.1|",
+                  "accession": "WP_163683131",
+                  "title": "hypothetical protein [Magnetospirillum aberrantis]",
+                  "taxid": 1105283,
+                  "sciname": "Magnetospirillum aberrantis"
+                }
+              ],
+              "len": 363,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 4.27822,
+                  "identity": 26,
+                  "positive": 49,
+                  "query_from": 110,
+                  "query_to": 200,
+                  "hit_from": 167,
+                  "hit_to": 258,
+                  "align_len": 93,
+                  "gaps": 3,
+                  "qseq": "KLIHNLKIQYYNDTIRYKAKSKDIKKIGNRGKLLFEKTNCAYML--PIFLNNIPREVIKINIENNVLDNTIQDSDVEEKNTQIEEKILNDYDK",
+                  "hseq": "KLLDHPRLAFMNDGIRREAEALGLKVPAQRGVYLLDNLQF-YVVRAPSFVANLLTGTKPVNDEQTYLGRGHQDAEEWDKDTRILAQRLSGYDR",
+                  "midline": "KL+ + ++ + ND IR +A++  +K    RG  L +     Y++  P F+ N+      +N E   L    QD++  +K+T+I  + L+ YD+"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "ref|WP_073286740.1|",
+                  "accession": "WP_073286740",
+                  "title": "MULTISPECIES: Na+/H+ antiporter NhaC family protein [unclassified Fibrobacter]",
+                  "taxid": 2634177,
+                  "sciname": "unclassified Fibrobacter"
+                }
+              ],
+              "len": 452,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 5.84752,
+                  "identity": 20,
+                  "positive": 37,
+                  "query_from": 177,
+                  "query_to": 243,
+                  "hit_from": 371,
+                  "hit_to": 437,
+                  "align_len": 67,
+                  "gaps": 0,
+                  "qseq": "TIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALMFIPLGLIM",
+                  "hseq": "TIILTNQMTENLGAKNQALNLYDTAVTVIALVPWSVATVIVLNAVQAPNSAVLCACFLYLVPVCRVM",
+                  "midline": "TI  ++   +N   + + LN YD  + V   +    ATV +L+ +Q PN++++ AC L  +P+  +M"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "ref|WP_276512673.1|",
+                  "accession": "WP_276512673",
+                  "title": "flagellin N-terminal helical domain-containing protein [Desulfolutivibrio sulfoxidireducens]",
+                  "taxid": 2773299,
+                  "sciname": "Desulfolutivibrio sulfoxidireducens"
+                }
+              ],
+              "len": 381,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.46107,
+                  "identity": 22,
+                  "positive": 45,
+                  "query_from": 160,
+                  "query_to": 235,
+                  "hit_from": 303,
+                  "hit_to": 380,
+                  "align_len": 78,
+                  "gaps": 2,
+                  "qseq": "IPREVIKINIE--NNVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALM",
+                  "hseq": "VSKDIIRANLGALQNRLENTISNLEIQAENLQAAESQISDVDVATEMTEFVRRQILTQAAVAMLSQANSLPQMALQLM",
+                  "midline": "+ +++I+ N+    N L+NTI + +++ +N Q  E  ++D D   E+T+++ RQ  T   ++ L + N+   +A  LM"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "ref|WP_256128249.1|",
+                  "accession": "WP_256128249",
+                  "title": "flagellin N-terminal helical domain-containing protein [Desulfolutivibrio sulfoxidireducens]",
+                  "taxid": 2773299,
+                  "sciname": "Desulfolutivibrio sulfoxidireducens"
+                }
+              ],
+              "len": 382,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 7.20888,
+                  "identity": 25,
+                  "positive": 48,
+                  "query_from": 155,
+                  "query_to": 235,
+                  "hit_from": 297,
+                  "hit_to": 381,
+                  "align_len": 85,
+                  "gaps": 4,
+                  "qseq": "IFLNN--IPREVIKINIE--NNVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALM",
+                  "hseq": "ITVNNAIVSKDIIRANLGALQNRLENTISNLQIQAENLQAAESQISDVDVATEMTEFVRRQILTQAAVAMLSQANSLPQMALQLM",
+                  "midline": "I +NN  + +++I+ N+    N L+NTI +  ++ +N Q  E  ++D D   E+T+++ RQ  T   ++ L + N+   +A  LM"
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "ref|WP_276512674.1|",
+                  "accession": "WP_276512674",
+                  "title": "flagellin N-terminal helical domain-containing protein [Desulfolutivibrio sulfoxidireducens]",
+                  "taxid": 2773299,
+                  "sciname": "Desulfolutivibrio sulfoxidireducens"
+                }
+              ],
+              "len": 396,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 9.34677,
+                  "identity": 24,
+                  "positive": 48,
+                  "query_from": 155,
+                  "query_to": 235,
+                  "hit_from": 311,
+                  "hit_to": 395,
+                  "align_len": 85,
+                  "gaps": 4,
+                  "qseq": "IFLNN--IPREVIKINIE--NNVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALM",
+                  "hseq": "VTINNAIVSKDIIRANLGALQNRLENTISNLQIQAENLQAAESQISDVDVATEMTEFVRRQILTQAAVAMLSQANSLPQMALQLM",
+                  "midline": "+ +NN  + +++I+ N+    N L+NTI +  ++ +N Q  E  ++D D   E+T+++ RQ  T   ++ L + N+   +A  LM"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gb|MBN2141461.1|",
+                  "accession": "MBN2141461",
+                  "title": "flagellin [Desulfovibrionaceae bacterium]",
+                  "taxid": 2049043,
+                  "sciname": "Desulfovibrionaceae bacterium"
+                }
+              ],
+              "len": 305,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.83114,
+                  "identity": 21,
+                  "positive": 38,
+                  "query_from": 172,
+                  "query_to": 235,
+                  "hit_from": 241,
+                  "hit_to": 304,
+                  "align_len": 64,
+                  "gaps": 0,
+                  "qseq": "NVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALM",
+                  "hseq": "NRLENTITTLEIQAENTQAAESQISDVDVALEMTEFVRRQILTQSAVAMLAQANSLPQMALQLM",
+                  "midline": "N L+NTI   +++ +NTQ  E  ++D D  +E+T+++ RQ  T   ++ L + N+   +A  LM"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "ref|WP_256128248.1|",
+                  "accession": "WP_256128248",
+                  "title": "flagellin N-terminal helical domain-containing protein [Desulfolutivibrio sulfoxidireducens]",
+                  "taxid": 2773299,
+                  "sciname": "Desulfolutivibrio sulfoxidireducens"
+                }
+              ],
+              "len": 380,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.86106,
+                  "identity": 25,
+                  "positive": 48,
+                  "query_from": 155,
+                  "query_to": 235,
+                  "hit_from": 295,
+                  "hit_to": 379,
+                  "align_len": 85,
+                  "gaps": 4,
+                  "qseq": "IFLNN--IPREVIKINIE--NNVLDNTIQDSDVEEKNTQIEEKILNDYDKKIEVTQYIVRQFATVKMLSNLQKPNNSIIIACALM",
+                  "hseq": "ITVNNAIVSKDIIRANLGALQNRLENTISNLQIQAENLQAAESQISDVDVATEMTEFVRRQILTQAAVAMLSQANSLPQMALQLM",
+                  "midline": "I +NN  + +++I+ N+    N L+NTI +  ++ +N Q  E  ++D D   E+T+++ RQ  T   ++ L + N+   +A  LM"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150549",
+          "query_title": "orfm.bz_10.1_27",
+          "query_len": 227,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 50.0618,
+                  "score": 118,
+                  "evalue": 0.00200439,
+                  "identity": 56,
+                  "positive": 94,
+                  "query_from": 1,
+                  "query_to": 218,
+                  "hit_from": 1,
+                  "hit_to": 193,
+                  "align_len": 221,
+                  "gaps": 31,
+                  "qseq": "MGIFNKLSKADFPDVSEIGNIPVTMREGFKRGELNRVTVRYFNSD--FSEVIESVGKIDYTTSIPMIYFEIPFKGGIILLDKTIYSDKARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVPVLLNSIPIPIIKL-KQDISLKVIDIKQVTLLTEVTQRVIRQLADNKLLSRTGKGDNTVLVYVSVLFTLIGVVLG",
+                  "hseq": "MSMLNSLNKLEIPNVEEVLKSISKTKSKMNSLNINKCNVHILYSDGRFKQTIE--GTLLHIAEIPIVLIDAPSKLGFLILEDTLIYD----------VTNQIFEILVSEDFSHSISLNILNE--NNGIDENLAKLINDNEFI----------IPISIKQLRKHTIKIKYEDIGEIKLL----PSFISSLGRAKLLENTTEKNNDGLIITLFIGLLMGIIVG",
+                  "midline": "M + N L+K + P+V E+       +       +N+  V    SD  F + IE  G + +   IP++  + P K G ++L+ T+  D          V   IF +    D    +     N+  N  ID+ +A+ + +   I          IPI I +L K  I +K  DI ++ LL       I  L   KLL  T + +N  L+    +  L+G+++G"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MBR0466170.1|",
+                  "accession": "MBR0466170",
+                  "title": "oligosaccharide flippase family protein [Clostridia bacterium]",
+                  "taxid": 2044939,
+                  "sciname": "Clostridia bacterium"
+                }
+              ],
+              "len": 497,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 45.0542,
+                  "score": 105,
+                  "evalue": 0.245113,
+                  "identity": 46,
+                  "positive": 81,
+                  "query_from": 23,
+                  "query_to": 211,
+                  "hit_from": 248,
+                  "hit_to": 419,
+                  "align_len": 189,
+                  "gaps": 17,
+                  "qseq": "VTMREGFKRGELNRVTVRYFNSDFSEVIESVGKIDYTTSIPMIYFEIPFKGGIILLDKTIYSDKARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVPVLLNSIPIPIIKLKQDISLKVIDIKQVTLLTEVTQRVIRQLADNKLLSRTGKGDNTVLVYVSVLFT",
+                  "hseq": "ITVPRGLKKSGIN----------YSSALETFGNIK-AMALPVLLFPSSFFSAVSSLVVPEISSAAAARHTL-VVKGITENIIKLTSIVSVIFAATFAFCG-----KEIGELLYKSTGVGILLCVLAPLVPLMFIDVVSDGLIKGLDCQRFSFWCSVSDSAIRLLAVIFLLPAYGIFGYLLIMYFSNFYT",
+                  "midline": "+T+  G K+  +N          +S  +E+ G I    ++P++ F   F   +  L     S  A     + +V+G    + K   IV  +    +  CG     KEI E L + +G+G  + VL   +P+  I +  D  +K +D ++ +    V+   IR LA   LL   G     +++Y S  +T"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MDO9352337.1|",
+                  "accession": "MDO9352337",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 135,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 0.604091,
+                  "identity": 25,
+                  "positive": 46,
+                  "query_from": 1,
+                  "query_to": 81,
+                  "hit_from": 16,
+                  "hit_to": 101,
+                  "align_len": 86,
+                  "gaps": 5,
+                  "qseq": "MGIFNKLSKADFPDVSEIGNIPVTMREGFKRGELNRVTVRYFNSDFSEVIESVGKIDY-TTSIPMIYFEIP----FKGGIILLDKT",
+                  "hseq": "MGFWNSITKIKIPDTKKISEIPTKIKTESKKIDINTVDVIYISNDYRFCNQTIGQKNVGKTHIPIISMTLPDNLKFFGKYPVFNKT",
+                  "midline": "MG +N ++K   PD  +I  IP  ++   K+ ++N V V Y ++D+    +++G+ +   T IP+I   +P    F G   + +KT"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "gb|KAL8969080.1|",
+                  "accession": "KAL8969080",
+                  "title": "MAG: hypothetical protein Q9197_004528, partial [Variospora fuerteventurae]",
+                  "taxid": 3058865,
+                  "sciname": "Variospora fuerteventurae"
+                }
+              ],
+              "len": 353,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.743,
+                  "score": 99,
+                  "evalue": 1.23641,
+                  "identity": 27,
+                  "positive": 47,
+                  "query_from": 75,
+                  "query_to": 172,
+                  "hit_from": 20,
+                  "hit_to": 115,
+                  "align_len": 103,
+                  "gaps": 12,
+                  "qseq": "IILLDKTIYSDKARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVP-----VLLNSIPIPIIKLKQDISLKVIDIKQV",
+                  "hseq": "VIPFGRWCNAHAARVQNSQDDLQGRIKAYDKQSDAVQKLRSQYFNKCRQ-------VEDLEEENKLAFQSPDKNEGFSTKGIPTPTIKLPEKDNLEDVELLEI",
+                  "midline": "+I   +   +  AR     D ++G I   DK+ D V++L  QY+N C          E L EE+ + +  P          IP P IKL +  +L+ +++ ++"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|MBQ4176843.1|",
+                  "accession": "MBQ4176843",
+                  "title": "DHH family phosphoesterase [Lachnospiraceae bacterium]",
+                  "taxid": 1898203,
+                  "sciname": "Lachnospiraceae bacterium"
+                }
+              ],
+              "len": 685,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.743,
+                  "score": 99,
+                  "evalue": 1.30639,
+                  "identity": 27,
+                  "positive": 38,
+                  "query_from": 1,
+                  "query_to": 67,
+                  "hit_from": 124,
+                  "hit_to": 188,
+                  "align_len": 67,
+                  "gaps": 2,
+                  "qseq": "MGIFNKLSKADFPDVSEIGNIPVTMREGFKRGELNRVTVRYFNSDFSEVIESVGKIDYTTSIPMIYF",
+                  "hseq": "MTIFPYLSKAVFPDADEFKNIDLTYEDRQLRAHLQRIPLDNLIAD-SELIETVDR-ENGSEVYMIYF",
+                  "midline": "M IF  LSKA FPD  E  NI +T  +   R  L R+ +    +D SE+IE+V + +  + + MIYF"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "gb|MHY8131219.1|",
+                  "accession": "MHY8131219",
+                  "title": "hypothetical protein [Methanolacinia sp.]",
+                  "taxid": 3101458,
+                  "sciname": "Methanolacinia sp."
+                }
+              ],
+              "len": 105,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 2.2122,
+                  "identity": 22,
+                  "positive": 35,
+                  "query_from": 75,
+                  "query_to": 136,
+                  "hit_from": 35,
+                  "hit_to": 97,
+                  "align_len": 63,
+                  "gaps": 1,
+                  "qseq": "IILLDKTIYSDKARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDC-GNGKIDKEIAEKLRE",
+                  "hseq": "ITFLDKDEFNGKGGCRQGPVTSDGKIFGDRGKIDMMRELASSILKQCEGKGEFDDEISEQVRQ",
+                  "midline": "I  LDK  ++ K  C +     +G IFG   K+D++R+L       C G G+ D EI+E++R+"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "gb|NQT37215.1|",
+                  "accession": "NQT37215",
+                  "title": "hypothetical protein [Planctomycetota bacterium]",
+                  "taxid": 2026780,
+                  "sciname": "Planctomycetota bacterium"
+                }
+              ],
+              "len": 492,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.9726,
+                  "score": 97,
+                  "evalue": 2.50866,
+                  "identity": 37,
+                  "positive": 70,
+                  "query_from": 94,
+                  "query_to": 227,
+                  "hit_from": 290,
+                  "hit_to": 438,
+                  "align_len": 155,
+                  "gaps": 27,
+                  "qseq": "DIVEGYIFGLDKKVDIVRQLEGQYYND-CGNGKIDK---EIAEKLREESGIGYYVPVLLNSIPIPIIKLKQDISLKVIDIKQVTLLTEVTQRVIR----QLADNKLLSRTGKGDNTVLVY-------VSVLFTLIGVVLG------MIFLGLVAF",
+                  "hseq": "DRIPHYAFQSDQERERIRQLASQRKRDGTPQSELDKVFLEIAEERIRENPVGYYA-----TLPA-IRSITQWLDMQCVAHAQTDYVGRFSPQSFRTDSQQYGRTRAMKRLAKAGWSTLVFGVHIAYTLTLLFLALGAIVGKRSVGVAILLGVIAY",
+                  "midline": "D +  Y F  D++ + +RQL  Q   D     ++DK   EIAE+   E+ +GYY      ++P  I  + Q + ++ +   Q   +   + +  R    Q    + + R  K   + LV+       +++LF  +G ++G       I LG++A+"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "ref|XP_003850584.1|",
+                  "accession": "XP_003850584",
+                  "title": "uncharacterized protein MYCGRDRAFT_60505, partial [Zymoseptoria tritici IPO323]",
+                  "taxid": 336722,
+                  "sciname": "Zymoseptoria tritici IPO323"
+                }
+              ],
+              "len": 791,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 4.53487,
+                  "identity": 30,
+                  "positive": 49,
+                  "query_from": 94,
+                  "query_to": 195,
+                  "hit_from": 123,
+                  "hit_to": 225,
+                  "align_len": 110,
+                  "gaps": 15,
+                  "qseq": "DIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVP--VLLNSIP------IPIIKLKQDISLKVIDIKQVTLLTEVTQRVIRQLADNKLLSRT",
+                  "hseq": "DDLQGRIKAHDRQAETVRQYRSQYYNKCRR-------VEDLDEEEKLAFQAPDAVALTGSPKPSPISVPSIKVEEDNDPEPVEIGDETYQPEQVKKMLTHALNNVPLGET",
+                  "midline": "D ++G I   D++ + VRQ   QYYN C          E L EE  + +  P  V L   P      +P IK+++D   + ++I   T   E  ++++    +N  L  T"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|MFR1241295.1|",
+                  "accession": "MFR1241295",
+                  "title": "CinA family protein [Butyricimonas faecihominis]",
+                  "taxid": 1472416,
+                  "sciname": "Butyricimonas faecihominis"
+                }
+              ],
+              "len": 149,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 4.54409,
+                  "identity": 28,
+                  "positive": 52,
+                  "query_from": 100,
+                  "query_to": 189,
+                  "hit_from": 6,
+                  "hit_to": 113,
+                  "align_len": 108,
+                  "gaps": 18,
+                  "qseq": "IFGLDKKVDIVRQ-LEGQYYNDCGNGKIDKEIAEKL--------REESGIGYYVPVLLNSIP-------IPIIKLKQDISLKVIDIKQVTL--LTEVTQRVIRQLADN",
+                  "hseq": "VFNLDARYDSLKETLEGQHYTEGENGGTERELGELLMLKGKTIATAESCTGGNIAAQLTSIAGSSAYFRGSVVAYANDVKERVLGVRPESLEQFGAVSEPVVRQMAEG",
+                  "midline": "+F LD + D +++ LEGQ+Y +  NG  ++E+ E L          ES  G  +   L SI          ++    D+  +V+ ++  +L     V++ V+RQ+A+ "
+                }
+              ]
+            },
+            {
+              "num": 10,
+              "description": [
+                {
+                  "id": "emb|SMQ52184.1|",
+                  "accession": "SMQ52184",
+                  "title": "unnamed protein product [Zymoseptoria tritici ST99CH_3D7]",
+                  "taxid": 1276538,
+                  "sciname": "Zymoseptoria tritici ST99CH_3D7"
+                }
+              ],
+              "len": 946,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 4.66182,
+                  "identity": 30,
+                  "positive": 49,
+                  "query_from": 94,
+                  "query_to": 195,
+                  "hit_from": 123,
+                  "hit_to": 225,
+                  "align_len": 110,
+                  "gaps": 15,
+                  "qseq": "DIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVP--VLLNSIP------IPIIKLKQDISLKVIDIKQVTLLTEVTQRVIRQLADNKLLSRT",
+                  "hseq": "DDLQGRIKAHDRQAETVRQYRSQYYNKCRR-------VEDLDEEEKLAFQAPDAVALTGSPKPSPISVPSIKVEEDNDPEPVEIGDETYQPEQVKKMLTHALNNVPLGET",
+                  "midline": "D ++G I   D++ + VRQ   QYYN C          E L EE  + +  P  V L   P      +P IK+++D   + ++I   T   E  ++++    +N  L  T"
+                }
+              ]
+            },
+            {
+              "num": 11,
+              "description": [
+                {
+                  "id": "gb|KAF2098547.1|",
+                  "accession": "KAF2098547",
+                  "title": "hypothetical protein NA57DRAFT_39141 [Rhizodiscina lignyota]",
+                  "taxid": 1504668,
+                  "sciname": "Rhizodiscina lignyota"
+                }
+              ],
+              "len": 850,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 5.02386,
+                  "identity": 21,
+                  "positive": 30,
+                  "query_from": 87,
+                  "query_to": 145,
+                  "hit_from": 116,
+                  "hit_to": 167,
+                  "align_len": 59,
+                  "gaps": 7,
+                  "qseq": "ARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVP",
+                  "hseq": "ARIQNSQDALQNRIKQLDKQADVVRKLRSQYYNKC-------RLVEDMEEEDKLGFQDP",
+                  "midline": "AR     D ++  I  LDK+ D+VR+L  QYYN C        + E + EE  +G+  P"
+                }
+              ]
+            },
+            {
+              "num": 12,
+              "description": [
+                {
+                  "id": "gb|MFH1008337.1|",
+                  "accession": "MFH1008337",
+                  "title": "NAD(P)/FAD-dependent oxidoreductase [Candidatus Latescibacterota bacterium]",
+                  "taxid": 2053570,
+                  "sciname": "Candidatus Latescibacterota bacterium"
+                }
+              ],
+              "len": 433,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 5.7084,
+                  "identity": 33,
+                  "positive": 58,
+                  "query_from": 79,
+                  "query_to": 196,
+                  "hit_from": 187,
+                  "hit_to": 306,
+                  "align_len": 124,
+                  "gaps": 10,
+                  "qseq": "DKTIYSDKARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYND------CGNGKIDKEIAEKLREESGIGYYVPVLLNSIPIPIIKLKQDISLKVIDIKQVTLLTEVTQRVIRQLADNKLLSRTG",
+                  "hseq": "DGAGYSLAARLGHTITPLSPSLVPIDTKGDTAKRLEGLSLKNARASVWCNNKKVEERFGEMVFTHSGVSGPIILSLSKTVVQLIDANQAVSLS-IDLKPALDAQVLDQRLLREIAEH---SRQG",
+                  "midline": "D   YS  AR    I  +   +  +D K D  ++LEG    +      C N K+++   E +   SG+   + + L+   + +I   Q +SL  ID+K       + QR++R++A++   SR G"
+                }
+              ]
+            },
+            {
+              "num": 13,
+              "description": [
+                {
+                  "id": "gb|NJK86118.1|",
+                  "accession": "NJK86118",
+                  "title": "DUF362 domain-containing protein [Bacteroidales bacterium]",
+                  "taxid": 2030927,
+                  "sciname": "Bacteroidales bacterium"
+                }
+              ],
+              "len": 166,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 5.74369,
+                  "identity": 27,
+                  "positive": 49,
+                  "query_from": 4,
+                  "query_to": 91,
+                  "hit_from": 69,
+                  "hit_to": 157,
+                  "align_len": 94,
+                  "gaps": 11,
+                  "qseq": "FNKLSKADFPDVSEIGNIPVTMREGFKRGELNRV------TVRYFNSDFSEVIESVGKIDYTTSIPMIYFEIPFKGGIILLDKTIYSDKARCIK",
+                  "hseq": "YNKWS-AEFPDIHYMTREPMTGREVFTKNESKKINYSDKKSVISYDSD--EIVDQIANADYLINIPAL--KAHRWAGVTFLLKIIWLARKRKLK",
+                  "midline": "+NK S A+FPD+  +   P+T RE F + E  ++      +V  ++SD  E+++ +   DY  +IP +  +     G+  L K I+  + R +K"
+                }
+              ]
+            },
+            {
+              "num": 14,
+              "description": [
+                {
+                  "id": "gb|KAI4288868.1|",
+                  "accession": "KAI4288868",
+                  "title": "MAG: hypothetical protein L6R35_001870 [Caloplaca aegaea]",
+                  "taxid": 520571,
+                  "sciname": "Caloplaca aegaea"
+                }
+              ],
+              "len": 892,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 6.28949,
+                  "identity": 31,
+                  "positive": 53,
+                  "query_from": 87,
+                  "query_to": 195,
+                  "hit_from": 116,
+                  "hit_to": 225,
+                  "align_len": 117,
+                  "gaps": 15,
+                  "qseq": "ARCIKCIDIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVP-----VLLNSIPIPIIKLKQDISL---KVIDIKQVTLLTEVTQRVIRQLADNKLLSRT",
+                  "hseq": "ARVQNSQDDLQGRIKAYDKQSDAVQKLRSQYFNKCRQ-------VEDLEEENKLAFQSPDKNEGFSTKGIPTPTIKLPEKDNLEDAELLEIGDESYNQEQVKKILVHMLNNIGLRET",
+                  "midline": "AR     D ++G I   DK+ D V++L  QY+N C          E L EE+ + +  P          IP P IKL +  +L   ++++I   +   E  ++++  + +N  L  T"
+                }
+              ]
+            },
+            {
+              "num": 15,
+              "description": [
+                {
+                  "id": "gb|KAI9674505.1|",
+                  "accession": "KAI9674505",
+                  "title": "MAG: hypothetical protein M1817_001843 [Caeruleum heppii]",
+                  "taxid": 2939410,
+                  "sciname": "Caeruleum heppii"
+                }
+              ],
+              "len": 911,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.56051,
+                  "identity": 22,
+                  "positive": 37,
+                  "query_from": 94,
+                  "query_to": 161,
+                  "hit_from": 123,
+                  "hit_to": 186,
+                  "align_len": 71,
+                  "gaps": 10,
+                  "qseq": "DIVEGYIFGLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIGYYVPVLLNS---IPIPIIKLKQD",
+                  "hseq": "DDLQGRIKAHDRQADVVKKLRSQYFNKC-------RLVEDLEEENKFAFQDPQSENSPKRVDVPEVKLPED",
+                  "midline": "D ++G I   D++ D+V++L  QY+N C        + E L EE+   +  P   NS   + +P +KL +D"
+                }
+              ]
+            },
+            {
+              "num": 16,
+              "description": [
+                {
+                  "id": "gb|MIN4977164.1|",
+                  "accession": "MIN4977164",
+                  "title": "type IX secretion system periplasmic lipoprotein PorW/SprE [Sediminibacterium sp.]",
+                  "taxid": 1917865,
+                  "sciname": "Sediminibacterium sp."
+                }
+              ],
+              "len": 970,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.90722,
+                  "identity": 26,
+                  "positive": 41,
+                  "query_from": 102,
+                  "query_to": 175,
+                  "hit_from": 682,
+                  "hit_to": 756,
+                  "align_len": 76,
+                  "gaps": 3,
+                  "qseq": "GLDKKVDIVRQLEGQYYNDCGNGKIDKEIAEKLREESGIG--YYVPVLLNSIPIPIIKLKQDISLKVIDIKQVTLL",
+                  "hseq": "GIDNKSNTVNQIYTDIYNQFIEGKFEDAIANKKKADAQLGNAYWTPQLLYIESVYYIKQRQD-SLAKIKLKEISAL",
+                  "midline": "G+D K + V Q+    YN    GK +  IA K + ++ +G  Y+ P LL    +  IK +QD SL  I +K+++ L"
+                }
+              ]
+            },
+            {
+              "num": 17,
+              "description": [
+                {
+                  "id": "tpg|HEC61693.1|",
+                  "accession": "HEC61693",
+                  "title": "hypothetical protein [bacterium]",
+                  "taxid": 1869227,
+                  "sciname": "bacterium"
+                }
+              ],
+              "len": 75,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 37.3502,
+                  "score": 85,
+                  "evalue": 9.22638,
+                  "identity": 26,
+                  "positive": 36,
+                  "query_from": 52,
+                  "query_to": 119,
+                  "hit_from": 2,
+                  "hit_to": 73,
+                  "align_len": 73,
+                  "gaps": 6,
+                  "qseq": "SVGKIDYTTSIPMIYFEIPFKGGIILLDKTIYSDKARCIKC-----IDIVEGYIFGLDKKVDIVRQLEGQYYN",
+                  "hseq": "SVGRIIHNKIVDGLLAEIDFAGG-VLPKKAFDRSWAICTQCEHFAHIHLPNGYITGLKKAIQIVHELLGETDN",
+                  "midline": "SVG+I +   +  +  EI F GG +L  K      A C +C     I +  GYI GL K + IV +L G+  N"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150550",
+          "query_title": "orfm.bz_4.1_159",
+          "query_len": 226,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MFP4177363.1|",
+                  "accession": "MFP4177363",
+                  "title": "sensor domain-containing diguanylate cyclase [Acholeplasmataceae bacterium]",
+                  "taxid": 1898209,
+                  "sciname": "Acholeplasmataceae bacterium"
+                }
+              ],
+              "len": 344,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 43.1282,
+                  "score": 100,
+                  "evalue": 0.769807,
+                  "identity": 24,
+                  "positive": 39,
+                  "query_from": 37,
+                  "query_to": 99,
+                  "hit_from": 100,
+                  "hit_to": 161,
+                  "align_len": 63,
+                  "gaps": 1,
+                  "qseq": "MIRYFLDLNFRESQDIQGEIISYLGYPIIIFDRPFKGAVLFLEDCTYRNTSKDNELTMDLVKD",
+                  "hseq": "VINALEDENWRDNPDVSLNMISYLGLPIRWKDGAFFGTICFLDDRS-RMYSKENVMMLELIRD",
+                  "midline": "+I    D N+R++ D+   +ISYLG PI   D  F G + FL+D + R  SK+N + ++L++D"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MHE8196427.1|",
+                  "accession": "MHE8196427",
+                  "title": "hypothetical protein [Polyangiales bacterium]",
+                  "taxid": 3034171,
+                  "sciname": "Polyangiales bacterium"
+                }
+              ],
+              "len": 202,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 0.907234,
+                  "identity": 51,
+                  "positive": 89,
+                  "query_from": 23,
+                  "query_to": 218,
+                  "hit_from": 26,
+                  "hit_to": 192,
+                  "align_len": 199,
+                  "gaps": 35,
+                  "qseq": "KVKSDAYNVNANKIMIRYFLDLNFRESQDIQGEIISYLGYPIIIFDRPFKGAVLFLEDC-TYRNTSKDNELTMDLVKDYPFGIDHRSDLFKDTGIEWANSGYELTILDKSQKEYYNKTYKFYVPMMLNKTPIPIIKLDYADRILKPVDKAEVKRLSNISQTFLRTFTRIKLLEKTGTKQDNINGFVVIFF--LMMGALI",
+                  "hseq": "KSKMNSLNINKCNVHILYS---DGRFKQTIEGTLLHIAEIPIVLIDAPSKLGFLILEDTLIYDVTNQIFEILVS--EDFSHSI--------SLNILNENNG-----IDENLAKLINDN-EFIIPISIKQLRKHTIKIKYEDI-------GEIKLLP----SFISSLGRAKLLENTTEKNN--DGLIITLFIGLLMGIIV",
+                  "midline": "K K ++ N+N   + I Y    + R  Q I+G ++     PI++ D P K   L LED   Y  T++  E+ +   +D+   I           I   N+G     +D++  +  N   +F +P+ + +     IK+ Y D         E+K L     +F+ +  R KLLE T  K +  +G ++  F  L+MG ++"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "ref|WP_331023162.1|",
+                  "accession": "WP_331023162",
+                  "title": "ATP-binding protein [Longimicrobium sp.]",
+                  "taxid": 2029185,
+                  "sciname": "Longimicrobium sp."
+                }
+              ],
+              "len": 550,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.743,
+                  "score": 99,
+                  "evalue": 1.21338,
+                  "identity": 32,
+                  "positive": 50,
+                  "query_from": 47,
+                  "query_to": 166,
+                  "hit_from": 109,
+                  "hit_to": 211,
+                  "align_len": 120,
+                  "gaps": 17,
+                  "qseq": "RESQDIQGEIISYLGYPIIIFDRPFKGAVLFLEDCTYRNTSKDNELTMDLVKDYPFGIDHRSDLFKDTGIEWANSGYELTILDKSQKEYYNKTYKFYVPMMLNKTPIPIIKLDYADRILK",
+                  "hseq": "RHPAVIRGEIGSYLGIPLITRDGHAIGSLCVLDAVAREWTARDVALLSDLASSAASEIDLRRELLK-----------------RSRYEAALELERACLEQLFTSAPDGLVLLDPHDRVLR",
+                  "midline": "R    I+GEI SYLG P+I  D    G++  L+      T++D  L  DL       ID R +L K                 +S+ E   +  +  +  +    P  ++ LD  DR+L+"
+                }
+              ]
+            },
+            {
+              "num": 4,
+              "description": [
+                {
+                  "id": "ref|WP_010412813.1|",
+                  "accession": "WP_010412813",
+                  "title": "hypothetical protein [Leptospira inadai]",
+                  "taxid": 29506,
+                  "sciname": "Leptospira inadai"
+                }
+              ],
+              "len": 816,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 3.55952,
+                  "identity": 26,
+                  "positive": 39,
+                  "query_from": 13,
+                  "query_to": 101,
+                  "hit_from": 477,
+                  "hit_to": 567,
+                  "align_len": 92,
+                  "gaps": 4,
+                  "qseq": "DIKDLTGLPQKVKSDAYNVNANKIMIRYFLDLNFRESQDIQGEII---SYLGYPIIIFDRPFKGAVLFLEDCTYRNTSKDNELTMDLVKDYP",
+                  "hseq": "DTKETKGLPLQHSESQERENAGSVMKKYLFSTKFSEGMHVDGDDTFSDKYITYYTKKYHAPFPGSSLSATDFTNYTASEDGE-TTDAIRTFP",
+                  "midline": "D K+  GLP +        NA  +M +Y     F E   + G+      Y+ Y    +  PF G+ L   D T    S+D E T D ++ +P"
+                }
+              ]
+            },
+            {
+              "num": 5,
+              "description": [
+                {
+                  "id": "gb|MHY2306464.1|",
+                  "accession": "MHY2306464",
+                  "title": "ATP phosphoribosyltransferase regulatory subunit [Hyphomicrobiales bacterium]",
+                  "taxid": 1909294,
+                  "sciname": "Hyphomicrobiales bacterium"
+                }
+              ],
+              "len": 168,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 4.12554,
+                  "identity": 30,
+                  "positive": 50,
+                  "query_from": 16,
+                  "query_to": 121,
+                  "hit_from": 1,
+                  "hit_to": 98,
+                  "align_len": 107,
+                  "gaps": 10,
+                  "qseq": "DLTGL-PQKVKSDAYNVNANKIMIRYFLDLNFRESQDIQGEIISYLGYPIIIFDRPFKGAVLFLEDCTYRNTSKDNELTMDLVKDYPFGIDHRSDLFKDTGIEWANS",
+                  "hseq": "DIAGVEPGAGRSLAGGRSAEEIAERFVEQSALARAQDLTPQIITTIGKYLAINDTPRAAAKRL------GALAKDNHLKMSAALD---GFNHRLDLIENQGVDLAHA",
+                  "midline": "D+ G+ P   +S A   +A +I  R+        +QD+  +II+ +G  + I D P   A            +KDN L M    D   G +HR DL ++ G++ A++"
+                }
+              ]
+            },
+            {
+              "num": 6,
+              "description": [
+                {
+                  "id": "emb|CAK0743918.1|",
+                  "accession": "CAK0743918",
+                  "title": "two-component system, sensor histidine kinase and response regulator [Gammaproteobacteria bacterium]",
+                  "taxid": 1913989,
+                  "sciname": "Gammaproteobacteria bacterium"
+                }
+              ],
+              "len": 1134,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.89631,
+                  "identity": 42,
+                  "positive": 59,
+                  "query_from": 74,
+                  "query_to": 193,
+                  "hit_from": 64,
+                  "hit_to": 179,
+                  "align_len": 122,
+                  "gaps": 8,
+                  "qseq": "AVLFLEDCTYRNTSKDNELTMDLVKDYPFGIDHRSDLFKDTGIEWANSGYELTILDKSQK-EYYNKTYKFYVPMMLNKTPIPIIKLDYADRILKPV-DKAEVKRLSNISQTFLRTFTRIKLL",
+                  "hseq": "AVLSTEDINARNAEMDILASEILITIDP-ATDQR--MFEGIVIELADGK---KIIDKSPKSEFYGLTSQALLISKTNYNPIGILRLYYSDRFLKKVLESAKINFLSLVLMGFFVLVIFLKLL",
+                  "midline": "AVL  ED   RN   D   +  L+   P   D R  +F+   IE A+      I+DKS K E+Y  T +  +    N  PI I++L Y+DR LK V + A++  LS +   F      +KLL"
+                }
+              ]
+            },
+            {
+              "num": 7,
+              "description": [
+                {
+                  "id": "tpg|HEY40645.1|",
+                  "accession": "HEY40645",
+                  "title": "class I SAM-dependent methyltransferase [Dehalococcoidia bacterium]",
+                  "taxid": 2026734,
+                  "sciname": "Dehalococcoidia bacterium"
+                }
+              ],
+              "len": 265,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 9.01631,
+                  "identity": 21,
+                  "positive": 31,
+                  "query_from": 83,
+                  "query_to": 132,
+                  "hit_from": 22,
+                  "hit_to": 74,
+                  "align_len": 53,
+                  "gaps": 3,
+                  "qseq": "YRNTSKDNELTMDLVKDYPFGIDHRSDLFKDTG---IEWANSGYELTILDKSQ",
+                  "hseq": "YRDYAKECQFAHDLIQKYYPGAKHVLDIACGTGGHAIEMAQRGYDVTAIDKSQ",
+                  "midline": "YR+ +K+ +   DL++ Y  G  H  D+   TG   IE A  GY++T +DKSQ"
+                }
+              ]
+            },
+            {
+              "num": 8,
+              "description": [
+                {
+                  "id": "tpg|HWA06843.1|",
+                  "accession": "HWA06843",
+                  "title": "ATP-binding protein [Ignavibacteria bacterium]",
+                  "taxid": 2053306,
+                  "sciname": "Ignavibacteria bacterium"
+                }
+              ],
+              "len": 591,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.47626,
+                  "identity": 18,
+                  "positive": 36,
+                  "query_from": 122,
+                  "query_to": 179,
+                  "hit_from": 290,
+                  "hit_to": 347,
+                  "align_len": 58,
+                  "gaps": 0,
+                  "qseq": "GYELTILDKSQKEYYNKTYKFYVPMMLNKTPIPIIKLDYADRILKPVDKAEVKRLSNI",
+                  "hseq": "AYEITGDYRKKAEAYGKLYEYHIEYLENQSKLKIKQLNTQHQIEKARDEAEIERLKNV",
+                  "midline": " YE+T   + + E Y K Y++++  + N++ + I +L+   +I K  D+AE++RL N+"
+                }
+              ]
+            },
+            {
+              "num": 9,
+              "description": [
+                {
+                  "id": "gb|MIN4347525.1|",
+                  "accession": "MIN4347525",
+                  "title": "fatty acid desaturase [Leptolyngbyaceae cyanobacterium]",
+                  "taxid": 3088178,
+                  "sciname": "Leptolyngbyaceae cyanobacterium"
+                }
+              ],
+              "len": 359,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 9.55331,
+                  "identity": 36,
+                  "positive": 62,
+                  "query_from": 17,
+                  "query_to": 147,
+                  "hit_from": 24,
+                  "hit_to": 166,
+                  "align_len": 143,
+                  "gaps": 12,
+                  "qseq": "LTGLPQKVKSDAYNVNANKIMIRYFLDLNF-RESQDIQGEIISYLGYPIIIFDRPFKGAVLFL--EDCTYRNTSKDNEL---------TMDLVKDYPFGIDHRSDLFKDTGIEWANSGYELTILDKSQKEYYNKTYKFYVPMM",
+                  "hseq": "LQDLRNAIPSYCFEPSVSKSLAYFFLDLGLIAGTYAIAATLNSWLFFPIFWLIQGTLFWALFVVGHDCGHGSFSKHKWLNNLVGHLSHTPILVPYHGWRISHRTHHANTGNIDTDESWYPVSESKYNQMPWYEKLFRFYVPLL",
+                  "midline": "L  L   + S  +  + +K +  +FLDL     +  I   + S+L +PI    +      LF+   DC + + SK   L         T  LV  + + I HR+       I+   S Y ++    +Q  +Y K ++FYVP++"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 10,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_9150551",
+          "query_title": "orfm.bz_0.1_169",
+          "query_len": 227,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MBO5221841.1|",
+                  "accession": "MBO5221841",
+                  "title": "galactose ABC transporter substrate-binding protein [Clostridia bacterium]",
+                  "taxid": 2044939,
+                  "sciname": "Clostridia bacterium"
+                }
+              ],
+              "len": 360,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 1.51324,
+                  "identity": 31,
+                  "positive": 49,
+                  "query_from": 57,
+                  "query_to": 146,
+                  "hit_from": 107,
+                  "hit_to": 212,
+                  "align_len": 106,
+                  "gaps": 16,
+                  "qseq": "LVHNKGLPIVIFERPFSGAILFS-ESCVY--RNHTKDGELTMDLVKDYPFGIDHKSDLFKYNGIEYT-------NNQ------YEIRITDKSLEQYYSKKYKFYIP",
+                  "hseq": "LARSAGIPVIFFNREVSDGVVNSYENCIYVGTNATEAGELQGDMIGDFLVRNFEKTDLNKDGKISYVMFMGEKGNNEAIYRTRYSVENANKVLSENGKPPLEFYDP",
+                  "midline": "L  + G+P++ F R  S  ++ S E+C+Y   N T+ GEL  D++ D+      K+DL K   I Y        NN+      Y +   +K L +      +FY P"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MBO5214087.1|",
+                  "accession": "MBO5214087",
+                  "title": "galactose ABC transporter substrate-binding protein [Clostridia bacterium]",
+                  "taxid": 2044939,
+                  "sciname": "Clostridia bacterium"
+                }
+              ],
+              "len": 358,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 6.81633,
+                  "identity": 23,
+                  "positive": 35,
+                  "query_from": 57,
+                  "query_to": 119,
+                  "hit_from": 107,
+                  "hit_to": 172,
+                  "align_len": 66,
+                  "gaps": 3,
+                  "qseq": "LVHNKGLPIVIFERPFSGAILFS-ESCVY--RNHTKDGELTMDLVKDYPFGIDHKSDLFKYNGIEY",
+                  "hseq": "LARSSGIPVIFFNREVSDSVVNSYEKCIYVGTNATEAGELQGDMIGDYLVKNYEKTDLNGDGKISY",
+                  "midline": "L  + G+P++ F R  S +++ S E C+Y   N T+ GEL  D++ DY      K+DL     I Y"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MBP3300058.1|",
+                  "accession": "MBP3300058",
+                  "title": "galactose ABC transporter substrate-binding protein [Clostridia bacterium]",
+                  "taxid": 2044939,
+                  "sciname": "Clostridia bacterium"
+                }
+              ],
+              "len": 355,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 7.10645,
+                  "identity": 30,
+                  "positive": 47,
+                  "query_from": 57,
+                  "query_to": 146,
+                  "hit_from": 107,
+                  "hit_to": 212,
+                  "align_len": 106,
+                  "gaps": 16,
+                  "qseq": "LVHNKGLPIVIFERPFSGAILFS-ESCVY--RNHTKDGELTMDLVKDYPFGIDHKSDLFKYNGIEYT-------------NNQYEIRITDKSLEQYYSKKYKFYIP",
+                  "hseq": "LAKNAGIPVIFFNREVSDAVVKSYEKCMFVGTDATEAGKLQGDMIGDYLLKNYEKTDLNKDGVISYLLFMGEKGNSEAIYRTRYSVENANAKLQQGGKPPLKFYDP",
+                  "midline": "L  N G+P++ F R  S A++ S E C++   + T+ G+L  D++ DY      K+DL K   I Y                +Y +   +  L+Q      KFY P"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 553887810,
+            "db_len": 176004812262,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+]
+}
+

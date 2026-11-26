@@ -1,0 +1,891 @@
+{
+"BlastOutput2": [
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619647",
+          "query_title": "orfm.bz_0.1_162",
+          "query_len": 102,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|KDO41690.1|",
+                  "accession": "KDO41690",
+                  "title": "hypothetical protein CISIN_1g043825mg, partial [Citrus sinensis]",
+                  "taxid": 2711,
+                  "sciname": "Citrus sinensis"
+                }
+              ],
+              "len": 235,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 0.308182,
+                  "identity": 26,
+                  "positive": 45,
+                  "query_from": 11,
+                  "query_to": 102,
+                  "hit_from": 25,
+                  "hit_to": 119,
+                  "align_len": 100,
+                  "gaps": 13,
+                  "qseq": "SNRNHGIGEQIYNFGIDKNGRPDNIELDIKKSLEDMNRKGLIDINKLHRMLDYDSGSMSVSNIRENIKPSIINLSDNLEFI--------KEKIKGDKRYC",
+                  "hseq": "TNQRQISTRQLYQLWIAEGFIPDNSEATAEKYLEQLINRGFVEVKKRRA-----GGTIKTCSIRSRCWPSLLVVALNAEFVFSPTLAPKGESRKNVKRFC",
+                  "midline": "+N+      Q+Y   I +   PDN E   +K LE +  +G +++ K         G++   +IR    PS++ ++ N EF+         E  K  KR+C"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|KDO37194.1|",
+                  "accession": "KDO37194",
+                  "title": "hypothetical protein CISIN_1g045113mg, partial [Citrus sinensis]",
+                  "taxid": 2711,
+                  "sciname": "Citrus sinensis"
+                }
+              ],
+              "len": 821,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.2022,
+                  "score": 95,
+                  "evalue": 0.406461,
+                  "identity": 24,
+                  "positive": 42,
+                  "query_from": 20,
+                  "query_to": 100,
+                  "hit_from": 389,
+                  "hit_to": 467,
+                  "align_len": 84,
+                  "gaps": 8,
+                  "qseq": "QIYNFGIDKNGRPDNIELDIKKSLEDMNRKGLIDINKLHRMLDYDSGSMSVSNIRENIKPSIINLSDNLEFIKEKI---KGDKR",
+                  "hseq": "QLYQLWIAEGFIPDNSEATAEKYLEQLINRGFVEVKKRRA-----GGTINTCSIRSRCWPSLLVVTLNAEFVFSPILDPKGESR",
+                  "midline": "Q+Y   I +   PDN E   +K LE +  +G +++ K         G+++  +IR    PS++ ++ N EF+   I   KG+ R"
+                }
+              ]
+            },
+            {
+              "num": 3,
+              "description": [
+                {
+                  "id": "gb|MET0622706.1|",
+                  "accession": "MET0622706",
+                  "title": "transposase [Pyrinomonadaceae bacterium]",
+                  "taxid": 2283092,
+                  "sciname": "Pyrinomonadaceae bacterium"
+                }
+              ],
+              "len": 136,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 39.6614,
+                  "score": 91,
+                  "evalue": 0.511682,
+                  "identity": 24,
+                  "positive": 31,
+                  "query_from": 8,
+                  "query_to": 61,
+                  "hit_from": 72,
+                  "hit_to": 128,
+                  "align_len": 57,
+                  "gaps": 3,
+                  "qseq": "IFDSNRNHGIGEQIYNFGIDKNGRPDNIELDIKKSLEDMNRK---GLIDINKLHRML",
+                  "hseq": "VADACRAHGISEQTYHRWKAKYGGPDVNEARRLKSLEDENRRLKAAVADLTLDNRML",
+                  "midline": "+ D+ R HGI EQ Y+    K G PD  E    KSLED NR+    + D+   +RML"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619648",
+          "query_title": "orfm.bz_1.1_132",
+          "query_len": 88,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MBK6905228.1|",
+                  "accession": "MBK6905228",
+                  "title": "leucine--tRNA ligase [Saprospirales bacterium]",
+                  "taxid": 2026790,
+                  "sciname": "Saprospirales bacterium"
+                }
+              ],
+              "len": 952,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 0.604261,
+                  "identity": 21,
+                  "positive": 30,
+                  "query_from": 34,
+                  "query_to": 75,
+                  "hit_from": 594,
+                  "hit_to": 635,
+                  "align_len": 43,
+                  "gaps": 2,
+                  "qseq": "RFINKLSYDKGMID-YEYFKKLVNKNIGIGEIIEFLSVEKNRI",
+                  "hseq": "RFWNKFLYDKGLVSVVEPFKKLVNQGM-IQGVIEYLCLEKEKV",
+                  "midline": "RF NK  YDKG++   E FKKLVN+ + I  +IE+L +EK ++"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619649",
+          "query_title": "orfm.bz_10.1_33",
+          "query_len": 81,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352336.1|",
+                  "accession": "MDO9352336",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 88,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 51.9878,
+                  "score": 123,
+                  "evalue": 2.35179e-06,
+                  "identity": 31,
+                  "positive": 49,
+                  "query_from": 1,
+                  "query_to": 76,
+                  "hit_from": 2,
+                  "hit_to": 76,
+                  "align_len": 77,
+                  "gaps": 3,
+                  "qseq": "MRRSFVIYEDGKKIFRYDTKEFNGNDNIELQIFNMLVDLEKHKNCINLKKLFNLFRV-YFGISLTAIVDIIKNKDEW",
+                  "hseq": "IHRSIIITENQKQIIRNDSN-INGYDNFEKELFNFIMMLDK-KNMLNSKKLMNMLKIKHNDIGILTIPEIIKNPENW",
+                  "midline": "+ RS +I E+ K+I R D+   NG DN E ++FN ++ L+K KN +N KKL N+ ++ +  I +  I +IIKN + W"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619650",
+          "query_title": "orfm.bz_11.1_49",
+          "query_len": 96,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MBR3067163.1|",
+                  "accession": "MBR3067163",
+                  "title": "hypothetical protein [Prevotella sp.]",
+                  "taxid": 59823,
+                  "sciname": "Prevotella sp."
+                }
+              ],
+              "len": 717,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 41.5874,
+                  "score": 96,
+                  "evalue": 0.188204,
+                  "identity": 23,
+                  "positive": 40,
+                  "query_from": 7,
+                  "query_to": 76,
+                  "hit_from": 533,
+                  "hit_to": 613,
+                  "align_len": 81,
+                  "gaps": 11,
+                  "qseq": "ITIHETNGSFNGSEQIYSFGIDKNGNPDSLELDILNSLKNMDKKGLI-------NIKKFHR----LLDYETSISLNNISIN",
+                  "hseq": "MAMHDLNGLFTWSDDLYTFGTCSQSNPNYLEIDNFNSFNGLTKTQELAAGDCASNAHHEHRAAKAALEYQKQLKMSAITMN",
+                  "midline": "+ +H+ NG F  S+ +Y+FG     NP+ LE+D  NS   + K   +       N    HR     L+Y+  + ++ I++N"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619651",
+          "query_title": "orfm.bz_2.1_46",
+          "query_len": 89,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352336.1|",
+                  "accession": "MDO9352336",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 88,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 50.8322,
+                  "score": 120,
+                  "evalue": 7.38602e-06,
+                  "identity": 28,
+                  "positive": 41,
+                  "query_from": 1,
+                  "query_to": 55,
+                  "hit_from": 2,
+                  "hit_to": 55,
+                  "align_len": 55,
+                  "gaps": 1,
+                  "qseq": "MHRSIILSENGKIIFRHDSINNGKDNIEKDIFNFIVRLHESKNMISIKSMSELIK",
+                  "hseq": "IHRSIIITENQKQIIRNDSNINGYDNFEKELFNFIMML-DKKNMLNSKKLMNMLK",
+                  "midline": "+HRSII++EN K I R+DS  NG DN EK++FNFI+ L + KNM++ K +  ++K"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619652",
+          "query_title": "orfm.bz_3.1_60",
+          "query_len": 97,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352336.1|",
+                  "accession": "MDO9352336",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 88,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 46.9802,
+                  "score": 110,
+                  "evalue": 0.000380471,
+                  "identity": 36,
+                  "positive": 52,
+                  "query_from": 1,
+                  "query_to": 88,
+                  "hit_from": 1,
+                  "hit_to": 83,
+                  "align_len": 88,
+                  "gaps": 5,
+                  "qseq": "MIHKRSILLIENEQIIFRNDNNKVNGNDIIERDIFKALLGLEKCKMINLKKLFNIFKAYFGLNIFDYIDITKEMINNTGEWKIITNNE",
+                  "hseq": "MIH-RSIIITENQKQIIRNDSN-INGYDNFEKELFNFIMMLDKKNMLNSKKLMNMLKIKH--NDIGILTIP-EIIKNPENWMINANTE",
+                  "midline": "MIH RSI++ EN++ I RND+N +NG D  E+++F  ++ L+K  M+N KKL N+ K     N    + I  E+I N   W I  N E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619653",
+          "query_title": "orfm.bz_4.1_156",
+          "query_len": 97,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MEM9361261.1|",
+                  "accession": "MEM9361261",
+                  "title": "DUF2807 domain-containing protein [Bacteroidota bacterium]",
+                  "taxid": 1898104,
+                  "sciname": "Bacteroidota bacterium"
+                }
+              ],
+              "len": 274,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.817,
+                  "score": 94,
+                  "evalue": 0.424578,
+                  "identity": 22,
+                  "positive": 43,
+                  "query_from": 14,
+                  "query_to": 92,
+                  "hit_from": 194,
+                  "hit_to": 273,
+                  "align_len": 80,
+                  "gaps": 1,
+                  "qseq": "SFGGKHELYNFCIVNNGKCDHETLLVNMLKD-MDNKGFINLNKYKDLFIFNFGSSIKNIFRNIKPVIMNITDNTEIIKKT",
+                  "hseq": "TFEGTADRMQLEVIDNAKFKGEKMEAGSVKAKLENSANVRLNSYRDLELSSKGSSRTQLYGNPQITILEFLDSSQLIKKT",
+                  "midline": "+F G  +     +++N K   E +    +K  ++N   + LN Y+DL + + GSS   ++ N +  I+   D++++IKKT"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619654",
+          "query_title": "orfm.bz_5.1_128",
+          "query_len": 100,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352336.1|",
+                  "accession": "MDO9352336",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 88,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 44.669,
+                  "score": 104,
+                  "evalue": 0.00259004,
+                  "identity": 34,
+                  "positive": 51,
+                  "query_from": 5,
+                  "query_to": 85,
+                  "hit_from": 4,
+                  "hit_to": 78,
+                  "align_len": 82,
+                  "gaps": 8,
+                  "qseq": "RSLLLTENGSILERHDNNNINGNDFPELDLFKFICVLSEHKRISIKKLVNMLKVKFGTNLIDDLVILA-ESLKKNPNPDWCI",
+                  "hseq": "RSIIITENQKQIIRNDSN-INGYDNFEKELFNFIMMLDKKNMLNSKKLMNMLKIKH-----NDIGILTIPEIIKNP-ENWMI",
+                  "midline": "RS+++TEN   + R+D+N ING D  E +LF FI +L +   ++ KKL+NMLK+K      +D+ IL    + KNP  +W I"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|KAK6937099.1|",
+                  "accession": "KAK6937099",
+                  "title": "GPI transamidase component Gaa1 [Dillenia turbinata]",
+                  "taxid": 194707,
+                  "sciname": "Dillenia turbinata"
+                }
+              ],
+              "len": 713,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.4318,
+                  "score": 93,
+                  "evalue": 0.574038,
+                  "identity": 31,
+                  "positive": 56,
+                  "query_from": 1,
+                  "query_to": 93,
+                  "hit_from": 254,
+                  "hit_to": 368,
+                  "align_len": 116,
+                  "gaps": 24,
+                  "qseq": "MINKRSL--LLTENGS--------ILERHDNNN---------INGNDFPELDLFKFICVLSEHK---RISIKKLVNMLKVKFGTNLIDDLVILAESLKKNPNPDWCI-IPKEEYEE",
+                  "hseq": "MVSNRNISNIFTRSGTMAAALVIKVVDRHDEADKDTLSIFAEASNGQMPNLDLINIVNYLAVHRQGLRVKVEKFFSLLDSKF-LNLVGETVELLGKVAKSLNPNWRFGIPVAEYVE",
+                  "midline": "M++ R++  + T +G+        +++RHD  +          +    P LDL   +  L+ H+   R+ ++K  ++L  KF  NL+ + V L   + K+ NP+W   IP  EY E"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619655",
+          "query_title": "orfm.bz_7.1_149",
+          "query_len": 85,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MBS4070674.1|",
+                  "accession": "MBS4070674",
+                  "title": "hypothetical protein [Algoriphagus sp.]",
+                  "taxid": 1872435,
+                  "sciname": "Algoriphagus sp."
+                }
+              ],
+              "len": 212,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 42.3578,
+                  "score": 98,
+                  "evalue": 0.0626168,
+                  "identity": 27,
+                  "positive": 41,
+                  "query_from": 2,
+                  "query_to": 68,
+                  "hit_from": 43,
+                  "hit_to": 105,
+                  "align_len": 70,
+                  "gaps": 10,
+                  "qseq": "IKNMTNGTYSYKE---FGTEIIRRDFPNTRKNDEKNLANFCKSLIEKKNLSFQDFINILIETTNETNKVF",
+                  "hseq": "IKNLKSPTFEYLERLNFGYDLITEDWEAIRKNDERLLVNF-KSIIEARNQTFS------LDQVSQTNPDF",
+                  "midline": "IKN+ + T+ Y E   FG ++I  D+   RKNDE+ L NF KS+IE +N +F       ++  ++TN  F"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619656",
+          "query_title": "orfm.bz_8.1_193",
+          "query_len": 67,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MES2618176.1|",
+                  "accession": "MES2618176",
+                  "title": "mannose-1-phosphate guanylyltransferase [Bacteroidota bacterium]",
+                  "taxid": 1898104,
+                  "sciname": "Bacteroidota bacterium"
+                }
+              ],
+              "len": 364,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 38.5058,
+                  "score": 88,
+                  "evalue": 0.892505,
+                  "identity": 18,
+                  "positive": 33,
+                  "query_from": 6,
+                  "query_to": 61,
+                  "hit_from": 136,
+                  "hit_to": 188,
+                  "align_len": 56,
+                  "gaps": 3,
+                  "qseq": "EYSETGCKIVTMGFNINKTSSEQSLLNFINSLSEKGIINIKKFSEILKESVHEIVI",
+                  "hseq": "EHTSTHKELVTLGIKPNRPDTGYGYIQFINDSSEKGVMPVKTFTE---KPSHELAV",
+                  "midline": "E++ T  ++VT+G   N+  +    + FIN  SEKG++ +K F+E   +  HE+ +"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+,
+{
+    "report": {
+      "program": "blastp",
+      "version": "BLASTP 2.17.0+",
+      "reference": "Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), \"Gapped BLAST and PSI-BLAST: a new generation of protein database search programs\", Nucleic Acids Res. 25:3389-3402.",
+      "search_target": {
+        "db": "clustered_nr"
+      },
+      "params": {
+        "matrix": "BLOSUM62",
+        "expect": 1,
+        "gap_open": 11,
+        "gap_extend": 1,
+        "filter": "F",
+        "cbs": 2
+      },
+      "results": {
+        "search": {
+          "query_id": "Query_4619657",
+          "query_title": "orfm.bz_9.1_61",
+          "query_len": 89,
+          "hits": [
+            {
+              "num": 1,
+              "description": [
+                {
+                  "id": "gb|MDO9352336.1|",
+                  "accession": "MDO9352336",
+                  "title": "hypothetical protein [Solirubrobacteraceae bacterium]",
+                  "taxid": 2586742,
+                  "sciname": "Solirubrobacteraceae bacterium"
+                }
+              ],
+              "len": 88,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 122.094,
+                  "score": 305,
+                  "evalue": 5.7035e-34,
+                  "identity": 59,
+                  "positive": 76,
+                  "query_from": 1,
+                  "query_to": 88,
+                  "hit_from": 1,
+                  "hit_to": 88,
+                  "align_len": 88,
+                  "gaps": 0,
+                  "qseq": "MIHRCIIISENGKEIIRNDKNINGYDNLEKEIYDFLTVLEAKSMINSKKLMNMLKIKNNDVGLLTIPEIIIKPKNWMINEITKNTLEV",
+                  "hseq": "MIHRSIIITENQKQIIRNDSNINGYDNFEKELFNFIMMLDKKNMLNSKKLMNMLKIKHNDIGILTIPEIIKNPENWMINANTEKPMEL",
+                  "midline": "MIHR III+EN K+IIRND NINGYDN EKE+++F+ +L+ K+M+NSKKLMNMLKIK+ND+G+LTIPEII  P+NWMIN  T+  +E+"
+                }
+              ]
+            },
+            {
+              "num": 2,
+              "description": [
+                {
+                  "id": "gb|MHH6633476.1|",
+                  "accession": "MHH6633476",
+                  "title": "[protein-PII] uridylyltransferase family protein [Bryobacteraceae bacterium]",
+                  "taxid": 2212468,
+                  "sciname": "Bryobacteraceae bacterium"
+                }
+              ],
+              "len": 836,
+              "hsps": [
+                {
+                  "num": 1,
+                  "bit_score": 40.0466,
+                  "score": 92,
+                  "evalue": 0.516692,
+                  "identity": 20,
+                  "positive": 31,
+                  "query_from": 16,
+                  "query_to": 77,
+                  "hit_from": 211,
+                  "hit_to": 272,
+                  "align_len": 62,
+                  "gaps": 0,
+                  "qseq": "IRNDKNINGYDNLEKEIYDFLTVLEAKSMINSKKLMNMLKIKNNDVGLLTIPEIIIKPKNWM",
+                  "hseq": "LRGKRNESGAASLEDSAQDFLFALRCFLHVKSKRDMNLLTFDMQDEAARVLPERPMQPEGWM",
+                  "midline": "+R  +N +G  +LE    DFL  L     + SK+ MN+L     D     +PE  ++P+ WM"
+                }
+              ]
+            }
+          ],
+          "stat": {
+            "db_num": 557987846,
+            "db_len": 1243104130,
+            "hsp_len": 0,
+            "eff_space": 0,
+            "kappa": 0.041,
+            "lambda": 0.267,
+            "entropy": 0.14
+          }
+        }
+      }
+    }
+  }
+]
+}
+

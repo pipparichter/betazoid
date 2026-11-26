@@ -14,6 +14,7 @@ class DSSPFile():
     code_map[' '] = 'none'
     code_map['T'] = 'turn'
     code_map['S'] = 'bend'
+    code_map['P'] = 'polyproline helix'
     
     def __init__(self):
         pass 

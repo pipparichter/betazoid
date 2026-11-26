@@ -11,13 +11,21 @@ class GenBankFile():
     
     @staticmethod
     def _parse_metadata(metadata:str):
+
+        info = dict()
+        if 'BioProject' in metadata:
+            info['bioproject_id'] = re.search(r'BioProject: ([^\s]+)', metadata).group(1)
+        if 'BioSample' in metadata:
+            info['biosample_id'] = re.search(r'BioSample: ([^\s]+)', metadata).group(1)
+
         metadata = re.split(r'^(?=\w)', metadata.strip(), flags=re.MULTILINE)
         metadata = [re.sub(r'\n|\s{2,}', ' ', entry.strip()) for entry in metadata]
 
-        info = dict()
         for entry in metadata: # Split metadata into lines that don't start with an indent. 
             if entry.startswith('KEYWORDS'):
                 info['keywords'] = entry.replace('KEYWORDS ', '')
+            if entry.startswith('DEFINITION'):
+                info['definition'] = entry.replace('DEFINITION ', '')
             if entry.startswith('DBSOURCE'):
                 info['dbsource'] = entry.replace('DBSOURCE ', '')
             if entry.startswith('SOURCE'):
@@ -76,8 +84,10 @@ class GenBankFile():
         df = list()
 
         for locus, locus_id in zip(loci, locus_ids):
-            metadata, features, origin = re.split(r'^ORIGIN|FEATURES.+', locus, flags=re.MULTILINE)
-            origins[locus_id] = re.sub(r'[^a-zA-Z]', '', origin)
+            # Sometimes, there is no ORIGIN, and CONTIG looks like join(AAKK02000153.1:1..3020,gap(unk100),AAKK02000038.1:1..37419, gap(unk100),AAKK02000053.1:1..30053)
+            metadata, features, origin = re.split(r'^CONTIG|^ORIGIN|^FEATURES.+', locus, flags=re.MULTILINE)
+            origins[locus_id] = re.sub(r'[^a-zA-Z]', '', origin) if ('join' not in origin) else ''
+
             if not load_origins_only:
                 metadata = GenBankFile._parse_metadata(metadata)
                 metadata.update({'locus_id':locus_id})
@@ -90,15 +100,21 @@ class GenBankFile():
         return obj
 
 
-    def to_df(self):
+    def to_df(self, add_origin:bool=False):
+        '''Convert a GenBankFile object to a pandas DataFrame.
+        
+        :param add_origins: Whether or not to add the origin sequences to the DataFrame. If the GenBank file contains an entire genome, 
+            this will use way too much memory (the constructed DataFrame will store the entire sequence in each row). However, if the GenBank
+            file stores a single protein, then this option will ensure that the amino acid sequence is returned in the DataFrame.
+        '''
         df = self.df.copy()
         df = df[df.feature_type != 'source'].copy() # Source is not really important.
         for field in df.columns:
             if np.all(df[field].isnull()):
                 df = df.drop(columns=[field]) 
-        # df['strand'] = ['-' if ('comp' in coordinate) else '+' for coordinate in  df.coordinate]
-        # df['stop'] = [int(re.search(r'\.\.[<>]*(\d+)', coordinate).group(1)) for coordinate in df.coordinate]
-        # df['start'] = [int(re.search(r'(\d+)[<>]*\.\.', coordinate).group(1)) for coordinate in df.coordinate]
+        if add_origin:
+            df['origin'] = df.locus_id.map(self.origins)
+
         return df
 
 

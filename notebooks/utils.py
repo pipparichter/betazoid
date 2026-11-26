@@ -11,7 +11,10 @@ from files.dssp import DSSPFile
 from files.alphafold import AlphaFoldInputFile, AlphaFoldOutput, AlphaFoldServerOutput
 from files.colabfold import ColabFoldOutput
 from files.blast import BLASTFile
+from files.gff import GFFFile 
+from files.bed import BEDFile
 from files.structure import StructureFile, cif_to_pdb, sph_to_pdb, ATOMS
+from ppi import PPI
 import orjson
 import ast
 
@@ -19,17 +22,24 @@ import os
 import re 
 import pandas as pd 
 import io 
-from Bio import SeqIO
 import glob
 import numpy as np 
 import seaborn as sns 
 from scipy.stats import gmean 
 from tqdm import tqdm
+
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 from matplotlib.colors import LinearSegmentedColormap, to_hex
+
+from Bio import SeqIO
 from Bio.Seq import Seq
 from Bio.Align import PairwiseAligner 
+from Bio.SeqUtils.ProtParam import ProteinAnalysis
+import Bio.Entrez as Entrez
+from Bio import Phylo
+Entrez.email = 'prichter@berkeley.edu'
+
 import itertools 
 import subprocess
 import json
@@ -78,7 +88,7 @@ FOLDSEEK_SEARCH_FIELDS = 'query,target,evalue,gapopen,pident,fident,nident,qstar
 # FOLDSEEK_SEARCH_FIELDS = 'query target evalue gapopen pident fident nident qstart qend qlen tstart tend tlen alnlen bits cigar qseq tseq qheader theader qaln taln mismatch qcov tcov taxid taxname taxlineage lddt lddtfull qtmscore ttmscore alntmscore rmsd prob'
 FOLDSEEK_SEARCH_FIELDS = [FOLDSEEK_FIELD_MAP.get(field) for field in FOLDSEEK_SEARCH_FIELDS.split(',')]
 
-SIGNALP_FIELDS = ['gene_id', 'prediction', 'other', 'sp_sec_spi', 'lipo_sec_spii', 'tat_tat_spi', 'tatlipo_tat_spii', 'pilin_sec_spiii', 'cleavage_site_position']
+SIGNALP_FIELDS = ['gene_id', 'prediction', 'other', 'sp_sec_spi', 'lipo_sec_spii', 'tat_tat_spi', 'tatlipo_tat_spii', 'pilin_sec_spiii', 'cleavage_site']
 
 INTERPROSCAN_FIELDS = ['gene_id', 'checksum', 'length', 'analysis', 'accession', 'description', 'start','stop', 'e_value', 'status', 'date', 'interpro_accession', 'interpro_description', 'go_terms', 'pathways']
 
@@ -90,7 +100,7 @@ REVERSE_READS_PATHS = pd.read_csv('reads_paths.csv', index_col=0).reverse_reads_
 colors = ['#8A5E3B', '#A0704F', '#B38A5A', '#9AA45A', '#7FA65E', '#62A46A', '#4F9D78', '#4F9A8C', '#5A93A0', '#6A89B0', '#7A7FB8']
 GENOME_ID_COLORS = dict(zip(['bz_0', 'bz_1', 'bz_2', 'bz_3', 'bz_4', 'bz_5', 'bz_7', 'bz_8', 'bz_9', 'bz_10', 'bz_11'], colors))
 
-plt.rcParams['axes.prop_cycle'] = cycler(color=colors)
+plt.rcParams['axes.prop_cycle'] = cycler(color=['#262626', '#525252', '#737373', '#969696', '#BDBDBD', '#D9D9D9', '#F0F0F0'])
 
 START_CODONS = ['ATG', 'GTG', 'TTG']
 STOP_CODONS = ['TAA', 'TAG', 'TGA']
@@ -106,6 +116,308 @@ get_codons = lambda nt_seq : [nt_seq[i:i + 3] for i in range(0, len(nt_seq), 3)]
 REDUCED_ALPHABET = {'A':'A', 'V':'A', 'L':'A', 'I':'A', 'M':'A', 'F':'R', 'W':'R','Y':'R','K':'+','R':'+','H':'+','D':'-','E':'-','S':'P','T':'P','N':'P','Q':'P','G':'G','P':'P','C':'C', '.':'.'}
 HYDROPHOBICITY_SCALE = {'I': 4.5, 'V': 4.2, 'L': 3.8, 'F': 2.8, 'C': 2.5,'M': 1.9, 'A': 1.8, 'G': -0.4, 'T': -0.7, 'S': -0.8,'W': -0.9, 'Y': -1.3, 'P': -1.6, 'H': -3.2, 'E': -3.5,'Q': -3.5, 'D': -3.5, 'N': -3.5, 'K': -3.9, 'R': -4.5}
 CHARGE_SCALE = {'D': -1, 'E': -1, 'K': 1, 'R': 1, 'H': 0, 'A': 0, 'C': 0, 'F': 0, 'G': 0, 'I': 0, 'L': 0, 'M': 0, 'N': 0, 'P': 0, 'Q': 0, 'S': 0, 'T': 0, 'V': 0, 'W': 0, 'Y': 0}
+
+
+contig_ids = dict()
+contig_ids['bz_0'] = ['SR-VP_05_06_2024_coassembly_scaffold_41898']
+contig_ids['bz_1'] = ['Landfill_SRR22315504_scaffold_40513', 'Landfill_SRR22315504_scaffold_124901']
+contig_ids['bz_2'] = ['Dalian_Groundwater_SRR22387926_scaffold_5929']
+contig_ids['bz_3'] = ['Mangrove_60-80cm_incl_SRR17658263_scaffold_5020']
+contig_ids['bz_4'] = ['Nantong_Groundwater_SRR22387873_scaffold_1350']
+contig_ids['bz_5'] = ['Nantong_Groundwater_SRR22387873_scaffold_2044']
+contig_ids['bz_7'] = ['RifSed_csp1_16ft_4_scaffold_2135']
+contig_ids['bz_8'] = ['Shanghai_Industrial_Park_soil_SRR23875558_scaffold_1066']
+contig_ids['bz_9'] = ['SRR17498766_aquifer_sediment_scaffold_1816', 'SRR17498766_aquifer_sediment_scaffold_47226', 'SRR17498766_aquifer_sediment_scaffold_61411']
+contig_ids['bz_10'] = ['SRR17498766_aquifer_sediment_scaffold_6555', 'SRR17498766_aquifer_sediment_scaffold_7403', 'SRR17498766_aquifer_sediment_scaffold_93350']
+contig_ids['bz_11'] = ['SR-VP_9_9_2021_56_4A_0_95m_scaffold_3886', 'SR-VP_9_9_2021_31_2B_1_5m_scaffold_14874', 'SR-VP_9_9_2021_72_4B_1_05m_2_scaffold_578826', 'SR-VP_9_9_2021_56_4A_0_95m_scaffold_5485', 'SR-VP_9_9_2021_72_4B_1_05m_2_METASPADES_scaffold_91666']
+contig_ids['bz_12'] = ['Bodega_Bay_wetland_SRR22808026_scaffold_1073'] # Had to manually add this to the seed contigs FASTA file. 
+
+contig_id_to_genome_id_map = {contig_id:genome_id for genome_id, contig_ids_ in contig_ids.items() for contig_id in contig_ids_}
+
+alphafold_dir = f'../data/genes/alphafold/af_output/genes_prodigal-custom_msa/'
+
+
+def get_ncbi_protein_data(ids:list, entrez_dir='../data/genes/entrez'):
+    '''Use Entrez to download the GenBank files for proteins specified by the input accessions.'''
+    for id_ in tqdm(ids, 'get_ncbi_protein_data: Downloading protein information from NCBI...'):
+        output_path = os.path.join(entrez_dir, f'{id_}.gbk')
+        if os.path.exists(output_path):
+            continue
+        try:
+            with Entrez.efetch(db='protein', id=id_, rettype='gp', retmode="text") as handle:
+                record = handle.read()
+
+            with open(output_path, 'w') as f:
+                f.write(record)
+        except Exception as err:
+            print(f'get_ncbi_protein_data: Failed on {id_}: {err}')
+
+
+def get_ncbi_contig_data(ids:list, entrez_dir='../data/genes/entrez'):
+    '''Use Entrez to download the GenBank files for contig specified by the input accessions.'''
+    for id_ in tqdm(ids, 'get_ncbi_protein_data: Downloading protein information from NCBI...'):
+        output_path = os.path.join(entrez_dir, f'{id_}.gbk')
+        if os.path.exists(output_path):
+            continue
+        try:
+            with Entrez.efetch(db='nuccore', id=id_, rettype='gb', retmode="text") as handle:
+                record = handle.read()
+            with open(output_path, 'w') as f:
+                f.write(record)
+        except Exception as err:
+            print(f'get_ncbi_contig_data: Failed on {id_}: {err}')
+
+
+
+def get_ncbi_sample_data(ids:list, entrez_dir='../data/genes/entrez'):
+    '''Download BioSample XML records from NCBI.'''
+    os.makedirs(entrez_dir, exist_ok=True)
+
+    for id_ in ids:
+        output_path = os.path.join(entrez_dir, f'{id_}.xml')
+        if os.path.exists(output_path):
+            continue
+        with Entrez.efetch( db='biosample', id=id_,retmode='xml') as handle:
+            data = handle.read()
+        with open(output_path, 'wb') as f:
+            f.write(data)
+
+
+
+def dereplicate(path, output_dir='../data/genes/mmseqs/', filter_mode:int=0, clean_up:bool=True, gene_ids:list=None, min_seq_identity:float=0.9, min_coverage=0.9, coverage_mode:int=0, tmp_dir:str='../data/genes/mmseqs/tmp'):
+    '''
+
+    :param path: The path to a FASTA file containing the sequences to dereplicate. 
+    :param output_dir: The directory where all MMseqs output files will be written. 
+    :param query_gene_ids: The IDs of sequences which will be input to AlphaFold, and therefore require an af3 MSA where they are the 
+        reference sequence (i.e. in the first line of the file). These genes must be included in the dereplicated dataset.
+    :param min_seq_identity: The minimum sequence identity for MMseqs clustering. 
+    :param min_coverage: The minimum coverage mode for MMseqs clustering. 
+    :param coverage_mode: The coverage mode, which specifies how coverage will be computed.
+    '''
+
+    name, extension = os.path.basename(path).split('.')
+    output_path = os.path.join(output_dir, name) # The file root name; this does not have a file extension. 
+
+    cmd = f'mmseqs easy-cluster {path} {output_path} {tmp_dir} --cov-mode {coverage_mode} -c {min_coverage} --min-seq-id {min_seq_identity}'
+    print('dereplicate:', cmd)
+    subprocess.run(cmd, shell=True, check=True, stdout=subprocess.DEVNULL)
+
+    # Load the mmseqs clusters and select representatives, ensuring the MSA queries are included in the final set. 
+    cluster_df = pd.read_csv(output_path + '_cluster.tsv', names=['rep_gene_id', 'gene_id'], sep='\t')
+
+    cluster_df['include'] = cluster_df.gene_id.isin(gene_ids) if (gene_ids is not None) else False
+    cluster_df['cluster_size'] = cluster_df.groupby('rep_gene_id').transform('size')
+    cluster_df = cluster_df.sort_values(['include', 'cluster_size'], ascending=[False, False])    
+    cluster_df['cluster_id'] = pd.factorize(cluster_df.rep_gene_id)[0] # Assign cluster IDs, with larger clusters having lower cluster IDs.
+    # If two queries end up in the same cluster, this can cause problems, because one will be dropped despite the sorting step.
+    # Therefore, we take the union of the query IDs and de-replicated sequences to ensure all query gene IDs are included. 
+
+    if filter_mode == 0:
+        cluster_df = cluster_df[~cluster_df.rep_gene_id.duplicated(keep='first') | cluster_df.include].copy()
+    else:
+        cluster_df = cluster_df[~cluster_df.rep_gene_id.duplicated(keep='first')].copy()
+
+    # assert np.all(np.isin(gene_ids, cluster_df.gene_id.unique())), f'msa_dereplicate: Some query IDs are missing from the set of dereplicated sequences.'
+
+    print(f'dereplicate: {len(cluster_df)} sequences remaining after dereplication.')
+
+    reps_df = FASTAFile.from_file(path).to_df() # Load the input sequences. 
+    reps_df = reps_df.loc[cluster_df.gene_id.unique()].copy() # Get the representative sequences. 
+    reps_df = reps_df[~reps_df.index.duplicated(keep='first')].copy() # Ensure there are no duplicates (happening sometimes, not sure why).
+    reps_df['cluster_id'] = cluster_df.set_index('gene_id').cluster_id
+
+    print(f"dereplicate: Writing dereplicated sequences to {os.path.join(output_dir, f'{name}_reps.{extension}')}")
+    FASTAFile.from_df(reps_df).write(os.path.join(output_dir, f'{name}_reps.{extension}'))
+
+    # Clean up the output files. 
+    for extension_ in ['_rep_seq.fasta', '_all_seqs.fasta']:
+        os.remove(output_path + extension_)
+
+    return reps_df, output_path + f'_reps.{extension}'
+
+
+
+def get_alphafold_metadata_table(gene_ids:list, alphafold_metadata_path:str='./0-structures-alphafold_metadata.csv', show:bool=True):
+
+    table_df = pd.read_csv(alphafold_metadata_path)
+    table_df = table_df[table_df.name.isin(gene_ids)].copy()
+    table_df['mean_plddts_best_model'] = table_df.plddts_best_model.apply(ast.literal_eval).apply(np.mean)
+    table_df = table_df.set_index('name')
+    table_df.index.name = ''
+
+    columns = ['mean_plddts_best_model', 'ptm_best_model', 'msa_num_seqs']
+    column_map = {'mean_plddts_best_model':'pLDDT', 'ptm_best_model':'pTM', 'msa_num_seqs':'MSA length'}
+
+    table_df = table_df[columns].copy()
+    table_df = table_df.rename(columns=column_map)
+
+    if show:
+        print(table_df.to_string())
+    return table_df
+
+
+
+def get_foldseek_search(paths:list=glob.glob('../data/genes/foldseek/genes_prodigal-custom_msa*'), target_metadata_path:str='0-structures-bfvd-target_metadata.tsv', alphafold_metadata_path:str='0-structures-alphafold_metadata.csv'):
+    '''Load the Foldseek search results and incorporate additional target metadata stored at atarget_metadata_path.
+    Also incorporate information about the query structure prediction quality.
+    
+    :param target_metadata_path: The path to the CSV file storing the target metadata. 
+    :param alphafold_metadata_path: The path to the CSV file storing the AlphaFold prediction metadata.
+    '''
+
+    alphafold_metadata_df = pd.read_csv(alphafold_metadata_path)
+    target_metadata = pd.read_csv(target_metadata_path, usecols=['uniprotDescription', 'uniprotAccession']).set_index('uniprotAccession')['uniprotDescription'].to_dict()
+
+    foldseek_search_df = pd.concat([pd.read_csv(path, sep='\t', names=FOLDSEEK_SEARCH_FIELDS).assign(path=path) for path in paths]).reset_index(drop=True)
+    foldseek_search_df['query_mean_plddt'] = foldseek_search_df.query_id.map(alphafold_metadata_df.set_index('name').mean_plddt_best_model)
+    foldseek_search_df['query_ptm'] = foldseek_search_df.query_id.map(alphafold_metadata_df.set_index('name').ptm_best_model)
+    foldseek_search_df['genome_id'] = foldseek_search_df.query_id.apply(get_genome_id)
+
+    foldseek_search_df['target_header'] = np.where(foldseek_search_df.path.str.contains('bfvd'), foldseek_search_df.target_header.map(target_metadata), foldseek_search_df.target_header)
+    foldseek_search_df['target_header'] = foldseek_search_df.target_header.fillna('uncharacterized')
+
+    return foldseek_search_df.reset_index(drop=True)
+
+
+def plot_tree(tree, label_colors:dict=None, label_func=None):
+    '''Plot a specific clade of a Bio.Phylo tree object.
+    
+    :param tree: The tree or clade to plot.
+    :param label_colors: A dictionary mapping node names to colors. 
+    :param label_func: A function which takes a node name as input, and returns the label to show on the plot.
+    '''
+    # tree = Phylo.BaseTree.Tree(root=clade, rooted=True)
+    # tree.root_at_midpoint()
+    fig, ax = plt.subplots(figsize=(20, len(tree.get_terminals()) / 5))
+
+    for clade in tree.find_clades():
+        if clade.confidence is not None:
+            if clade.confidence < 70:
+                clade.color = 'gray'
+                clade.width = 0.6
+            else:
+                clade.color = 'black'
+                clade.width = 1.2
+
+    for text in ax.texts:
+        text.set_fontsize(8)
+
+    Phylo.draw(tree, axes=ax, do_show=False, branch_labels=None, show_confidence=True, label_colors=label_colors, label_func=label_func)
+    ax.set_axis_off()
+    plt.show()
+
+
+def chimerax(name:str, dir_=alphafold_dir, path:str=None):
+    '''Use ChimeraX to open a structure file.'''
+    if path is None:
+        path = os.path.join(dir_, f'{name}/{name}_model.cif')
+    assert os.path.exists(path), f'chimerax: {path} does not exist.'
+    cmd = f'chimerax --cmd "open {path}; set bgColor white; color byattribute bfactor palette alphafold"'
+    subprocess.run(cmd, shell=True, check=True)
+
+
+def save_table(table_df:pd.DataFrame, path:str, dpi:int=500, format='png', column_width:float=1.2, show:bool=True):
+    '''Save a pandas DataFrame as a table in PNG format.'''
+    fig, ax = plt.subplots(figsize=(12, len(table_df) * 0.4 + 1))
+
+    ax.axis('off')
+    ax.axis('tight')
+
+    table = ax.table(cellText=table_df.values, colLabels=table_df.columns, cellLoc='center', loc='center')
+
+    table.auto_set_font_size(False)
+    table.set_fontsize(10)
+    table.scale(column_width, 1.8) # Increase cell width and height.
+
+    for (row, col), cell in table.get_celld().items():
+        if row == 0:
+            cell.set_text_props(fontweight='bold')
+
+    # Add padding inside cells
+    for cell in table.get_celld().values():
+        cell.PAD = 0.15
+
+    plt.savefig(path, dpi=dpi, bbox_inches='tight', format=format)
+    if show:
+        plt.show()
+    else:
+        plt.close()
+
+
+
+def get_msas(gene_ids:list, dir_:str='../data/genes/custom_msa'):
+    '''Load the unpaired MSAs for the specified gene IDs.
+    
+    :param gene_ids: The IDs of the genes to construct paired MSAs for. These should all be from the same genome.   
+    :param dir_: The path to the directory where the MSAs are stored. This function assumes the a3m files have names matching 
+        the gene ID of the query sequence. 
+    '''
+    paths = {gene_id:os.path.join(dir_, f'{gene_id}.a3m') for gene_id in gene_ids}
+    paths = {gene_id:path for gene_id, path in paths.items() if os.path.exists(path)}
+    if len(paths) == 0:
+        return dict()
+    return {gene_id:str(FASTAFile.from_file(path)) for gene_id, path in paths.items()}
+
+
+def get_cleaved_msa(msa:str, cleavage_site:int, seq_processed:str=None):
+    '''Modify the MSA so that it can be used with a processed sequence, i.e. a sequence with the signal peptide removed.'''
+    if np.isnan(cleavage_site):
+        return msa 
+
+    msa = FASTAFile.from_text(msa)
+    lengths = np.array([len(seq) for seq in msa.seqs])
+    assert np.all(lengths == lengths[0]), f'get_cleaved_msa: The alignments in the original MSA are not the same length.'
+
+    msa.seqs = [seq[int(cleavage_site):] for seq in msa.seqs]
+    lengths = np.array([len(seq) for seq in msa.seqs])
+    assert np.all(lengths == lengths[0]), f'get_cleaved_msa: The alignments in the new MSA are not the same length.'
+
+    if seq_processed is not None: # Just for checking that everything worked.
+        assert msa.seqs[0] == seq_processed, f'get_cleaved_msa: Expected the first MSA sequence to be equal to {seq_processed}.'
+    return str(msa)
+
+
+
+def get_msas_betazoid_genes(gene_ids:list,  dir_:str='../data/genes/custom_msa', return_df:bool=False, verbose:bool=True):
+    '''Scan the MSAs for the specified genes for genes either (1) found on one of the contigs used in the curated Betazoid genomes or (2) has an ID corresponding to one
+     of the Betazoid genes in the dataset, i.e. orfm.* This is useful in cases where initial Mmseqs-based clustering was insufficient to detect sequences with remote
+     sequence homology, but BLAST search was able to identify relationships.  
+    
+    :param gene_ids: The IDs of the genes to construct paired MSAs for. These should all be from the same genome.   
+    :param dir_: The path to the directory where the MSAs are stored. This function assumes the a3m files have names matching 
+        the gene ID of the query sequence. 
+    :param return_df
+    '''
+    get_contig_id = lambda id_ :  '_'.join(id_.split('_')[:-1])
+    # All contig IDs used to produce the curated Betazoid genomes.
+    contig_ids_ = ['SR-VP_05_06_2024_coassembly_scaffold_41898', 'Landfill_SRR22315504_scaffold_40513', 'Landfill_SRR22315504_scaffold_124901', 'Dalian_Groundwater_SRR22387926_scaffold_5929', 'Mangrove_60-80cm_incl_SRR17658263_scaffold_5020', 'Nantong_Groundwater_SRR22387873_scaffold_1350', 'Nantong_Groundwater_SRR22387873_scaffold_2044', 'RifSed_csp1_16ft_4_scaffold_2135', 'Shanghai_Industrial_Park_soil_SRR23875558_scaffold_1066', 'SRR17498766_aquifer_sediment_scaffold_1816', 'SRR17498766_aquifer_sediment_scaffold_47226', 'SRR17498766_aquifer_sediment_scaffold_61411', 'SRR17498766_aquifer_sediment_scaffold_6555', 'SRR17498766_aquifer_sediment_scaffold_7403', 'SRR17498766_aquifer_sediment_scaffold_93350', 'SR-VP_9_9_2021_56_4A_0_95m_scaffold_3886', 'SR-VP_9_9_2021_31_2B_1_5m_scaffold_14874', 'SR-VP_9_9_2021_72_4B_1_05m_2_scaffold_578826', 'SR-VP_9_9_2021_56_4A_0_95m_scaffold_5485', 'SR-VP_9_9_2021_72_4B_1_05m_2_METASPADES_scaffold_91666', 'Bodega_Bay_wetland_SRR22808026_scaffold_1073']
+
+    # Load the custom MSAs used to generate the AlphaFold structures, concatenate, and remove duplicate entries.
+    msas = get_msas(gene_ids, dir_=dir_)
+    msas = {gene_id:msa.replace('query', gene_id) for gene_id, msa in msas.items()}
+    msa_df = pd.concat([MSAFile.from_string(msa).to_df() for msa in msas.values()])
+
+    if verbose:
+        for gene_id, msa in msas.items():
+            print(f'get_msas_betazoid_genes: Number of sequences in the {gene_id} MSA:', msa.count('>'))
+        
+    contig_id_to_genome_id_map = {contig_id:genome_id for genome_id, contig_ids_ in contig_ids.items() for contig_id in contig_ids_}
+    contig_id_to_genome_id_map.update({f'orfm.bz_{i}.1':f'bz_{i}' for i in range(12)})
+
+    msa_df = msa_df[~msa_df.index.duplicated()].copy()
+    msa_df['contig_id'] = [get_contig_id(gene_id) for gene_id in msa_df.index]
+    msa_df['genome_id'] = msa_df.contig_id.map(contig_id_to_genome_id_map)
+
+    if verbose:
+        print('get_msas_betazoid_genes: Represented genomes:', msa_df.genome_id.dropna().unique().tolist())
+
+    filter_ = msa_df.contig_id.isin(contig_ids_) | msa_df.index.str.startswith('orfm')
+
+    if not return_df:
+        return np.unique(msa_df[filter_].index.values), np.unique(msa_df.index.values)
+    else:
+        return msa_df
 
 
 
@@ -126,6 +438,7 @@ def plot_entropy(msa:MSAFile, max_entropy=0.2, x_min=20, x_max=70, ax:plt.Axes=N
         for idx, aas in zip(conserved_idxs, conserved_aas):
             if (idx > x_max) or (idx < x_min):
                 continue
+            aas = [aa for aa in aas if (aa != '.')]
             ax.text(idx, ax.get_ylim()[-1] + 0.05, '/'.join(aas), ha='center', fontsize='xx-small', rotation=90)
             ax.axvline(idx, color='black', lw=0.5)
 
@@ -137,6 +450,7 @@ def plot_entropy(msa:MSAFile, max_entropy=0.2, x_min=20, x_max=70, ax:plt.Axes=N
 
 
 def plot_orfs(figure_df:pd.DataFrame, palette=dict(), color_by:str='cluster_id', ax=None):
+    ''''''
 
     figure_df = figure_df.sort_values('genome_id')
     figure_df['genome_num'] = pd.factorize(figure_df.genome_id)[0]
@@ -154,11 +468,38 @@ def plot_orfs(figure_df:pd.DataFrame, palette=dict(), color_by:str='cluster_id',
             ax.scatter([row.start], [row.genome_num], s=70, marker='<', color=color, zorder=z_order)
 
     ax.set_xlim(xmin=0, xmax=figure_df.genome_size.max())
-    ax.set_yticks(figure_df.genome_num.unique(), labels=figure_df.genome_id.unique())
+    y_tick_labels = [f"Bz-{genome_id.split('_')[1]}" for genome_id in figure_df.genome_id.unique()]
+    ax.set_yticks(figure_df.genome_num.unique(), labels=y_tick_labels)
     ax.set_xticks(np.arange(0, 22000, 1000), labels=np.arange(0, 22000, 1000), rotation=90)
     ax.set_xlabel('position')
 
+    for location, spine in ax.spines.items():
+        if location in ['top', 'right', 'left']:
+            spine.set_visible(False)
 
+
+def cif_to_pdb(path:str, output_path:str=None, output_dir:str=None, overwrite:bool=False):
+    '''Convert a CIF file to a PDB file. This is necessary for running the HOLE program, which only accepts
+    PDB files as input. 
+
+    :param path: A path to a CIF file. 
+    :param path: If specified, this is the path of the output PDB file. 
+    :param output_dir: If specified, and if output_path is not specified, this is the directory where the output PDB
+        file will be written.
+    :param overwrite: Whether or not to overwrite an existing PDB file.
+    '''
+    file_name, ext = os.path.splitext(os.path.basename(path))
+    assert ext == '.cif', f'cif_to_pdb: Expected the input file to have the .cif extension, but got {ext}.'
+
+    if output_path is None:
+        output_dir = os.path.dirname(path) if (output_dir is None) else output_dir
+        output_path = os.path.join(output_dir, file_name + '.pdb')
+
+    if (not os.path.exists(output_path)) or overwrite:
+        file = StructureFile.from_file(path, format='cif')
+        file.write(output_path)
+        
+    return output_path
 
 
 def plot_hydrophobicity(msa:MSAFile, window_size:int=5, step_size:int=1, x_min:int=0, x_max:int=100, ax:plt.Axes=None, legend:bool=False, palette=dict()):
@@ -196,28 +537,38 @@ def plot_hydrophobicity(msa:MSAFile, window_size:int=5, step_size:int=1, x_min:i
         ax.legend()
 
 
+# class DALIFile():
+#     fields = 'number target_id z_score rmsd lali target_length percent_identity description'.split()
 
+#     def __init__(self):
+#         pass 
 
- 
-def map_dssp_to_msa(msa, dssp_output_dir:str='../data/genes/dssp/'):
-    '''Read in the DSSP results and map the structure codes to the MSAFile object.
-    
-    :param msa: An MSAFile object loaded from an afa file.
-    :param dddp_output_dir: The directory where the DSSP output is written.
-    :returns: A new MSAFile object with the amino acids replaced by DSSP structure codes. 
-    '''
+#     @classmethod
+#     def from_file(cls, path:str):
 
-    ids, arr = list(), list()
-    for gene_id, map_idxs in msa.get_map_idxs().items():
-        path = os.path.join(dssp_output_dir, f'{gene_id}.dssp') # Expects the files to be named according to the gene ID. 
-        row = np.array(list(str(DSSPFile.from_file(path))) + ['.'])
-        arr.append(row[map_idxs])
-        ids.append(gene_id)
-        
-    return MSAFile.from_array(arr, ids)
+#         with open(path, 'r') as f:
+#             lines = f.readlines()
 
+#         df = list()
+#         for line in lines:
+#             print(line)
+#             if re.match(r'\s+', line): # Skip blank lines.
+#                 continue
+#             if line.startswith('#') or line.startswith('-matrix'):
+#                 continue 
+#             row = line.split(maxsplit=len(DALIFile.fields))
+#             row = dict(zip(DALIFile.fields, row))
+#             row['path'] = path
+#             df += [row]
 
-def get_fold_metadata(paths:str, output_path:str=None, parser=AlphaFoldOutput, include_plddts:bool=False) -> pd.DataFrame:
+#         obj = cls()
+#         obj.df = pd.DataFrame(df)
+#         return obj 
+
+#     def to_df(self):
+#         return self.df.copy()
+
+def get_fold_metadata(paths:list, output_path:str=None, parser=AlphaFoldOutput, include_plddts:bool=False) -> pd.DataFrame:
     '''Collect metadata about the AlphaFold or ColabFoldjobs stored at the given paths in a pandas DataFrame. 
 
     :param paths: A list of paths specifying the output location. For AlphaFoldOutputs, this is a directory name. For
@@ -237,24 +588,27 @@ def get_fold_metadata(paths:str, output_path:str=None, parser=AlphaFoldOutput, i
         output = parser(path)
 
         chain_to_chain_id_map = output.get_chain_to_chain_id_map(chain_types=['protein'])
-        assert len(chain_to_chain_id_map) == 1, f'get_fold_metadata: Expected 1 unique protein per structure, but got {output.get_num_proteins()} in {path}'
+        # assert len(chain_to_chain_id_map) == 1, f'get_fold_metadata: Expected 1 unique protein per structure, but got {output.get_num_proteins()} in {path}'
 
         row = dict()
         row['path'] = os.path.abspath(path)
         row['name'] = output.name 
-        row['msa_num_seqs'] = output.get_msas()[0].get('unpaired', '').count('>')
-        row['iptms'] = list(output.get_iptms(mean_pool=False).values())
-        row['ptms'] = list(output.get_ptms(mean_pool=False).values())
+        row['iptms'] = list(output.get_iptms().values())
+        row['ptms'] = list(output.get_ptms().values())
         row['best_model'] = output.best_model
-        row['iptm_best_model'] = output.get_iptms(best_model=True)
-        row['ptm_best_model'] = output.get_ptms(best_model=True)
+        row['iptm_best_model'] = list(output.get_iptms(best_model=True).values())[0]
+        row['ptm_best_model'] = list(output.get_ptms(best_model=True).values())[0]
         row['num_seeds'] = output.get_num_seeds()
         row['num_protein_chains'] = len(output.get_chain_ids(chain_types=['protein']))
         row['num_proteins'] = len(chain_to_chain_id_map)
 
+        # If there is only one type of protein in the structure, get the MSA information. 
+        if len(chain_to_chain_id_map) == 1:
+            row['msa_num_seqs'] = output.get_msas()[0].get('unpaired', '').count('>')
+
         if isinstance(output, ColabFoldOutput):
             row.update(output.get_msa_metadata()[0])
-            row['plddts_best_model'] = output.get_plddts(best_model=True)
+            row['plddts_best_model'] = list(output.get_plddts(best_model=True).values())[0]
             row['mean_plddt_best_model'] = np.mean(row['plddts_best_model'])
 
         # Loading the full data JSON file can be time-consuming, so only do this if the option is specified.
@@ -263,10 +617,9 @@ def get_fold_metadata(paths:str, output_path:str=None, parser=AlphaFoldOutput, i
             # AlphaFold3 outputs the per-atom pLDDT; splitting this array evenly into num_residues sections will probably not 
             # correspond perfectly to the per-residue pLDDT, but will be a reasonable approximation. 
             num_residues = len(list(chain_to_chain_id_map.keys())[0])
-            plddts_best_model = output.get_atom_plddts(best_model=True)
+            plddts_best_model = list(output.get_atom_plddts(best_model=True).values())[0]
 
             get_mean = lambda values : float(round(np.mean(values), 2))
-
             row['mean_plddt_best_model'] = get_mean(plddts_best_model) # Store the mean before merging sub-arrays.
             row['plddts_best_model'] = [get_mean(plddts) for plddts in np.array_split(plddts_best_model, num_residues)]
 
@@ -450,50 +803,3 @@ def get_pairwise_alignments(seqs, mode:str='global', metric='identities', normal
     return df
 
 
-
-# def load_bin_analysis(path:str, gene_name='rps3', drop=['SR-VP_05_06_2024_coassembly']):
-#     '''Convert bin analysis output from wide-form to long-form data. Note that an rps3 sequence observed in multiple samples is identified according to a 
-#     99 percent identity grouping.
-#     column 0 : Protein identifier in the form {gene_id} | {bin_id}. The gene ID specified here is repeated under the corresponding sample column, so this can be excluded.
-#     column 1 : Taxonomy, which is not very informative, as well as the confidence of the assignment.
-#     column 2+ : Column names are the ggKbase sample ID, and entries are of the form "{gene_id} in {bin_id} ({bin_coverage}x) with contig info - feature cnt: {num_genes} | size: {contig_length} | cov: {contig_coverage}x | gc: {contig_gc_percent}%
-#     '''
-#     df = pd.read_csv(path, sep='\t').drop(columns=drop)
-#     print(f'load_bin_analysis: Loaded {len(df)} entries from {path}.')
-#     df = df.iloc[:, 1:] # Ignore the first column.
-#     df = df.rename(columns={'phylogeny winner':'taxonomy'})
-#     sample_ids = [col for col in df.columns if (col != 'taxonomy')]
-    
-#     contig_info_pattern = r'feature cnt: (?P<num_genes>[\d]+) \| size: (?P<contig_length>[\d]+) \| cov: (?P<coverage>[^\s]+)x \| gc: (?P<gc_percent>[^\s]+)%'
-#     pattern = fr'(?P<ggkbase_gene_id>[^\s]+) in (?P<ggkbase_bin_id>[^\s]+) \((?P<bin_coverage>[^x]+)x\) with contig info - {contig_info_pattern}'
-    
-#     df_ = list()    
-#     for i, row in df.iterrows():
-#         for sample_id in sample_ids:
-#             row_ = {'gene_id':f'{gene_name}_{i}', 'sample_id':sample_id, 'taxonomy':row['taxonomy']}
-#             if type(row[sample_id]) == float: # Check if the value is empty. 
-#                 row_.update({'coverage':0, 'contig_info':None, 'ggkbase_gene_id':None}) 
-#             else:
-#                 row_.update(re.search(pattern, row[sample_id]).groupdict())
-#             df_.append(row_)
-#     df_ = pd.DataFrame(df_)
-#     df_['coverage'] = df_['coverage'].astype(float)
-#     return df_
-
-
-
-# def download_ncbi(ids, db='protein', output_dir='.'):
-#     for id_ in tqdm(ids, desc='download_ncbi: Downloading entries from NCBI.'):
-        
-#         output_path = os.path.join(output_dir, f'{id_}.gbk')
-#         if os.path.exists(output_path):
-#             continue 
-#         try:
-#             with entrez.efetch(id=id_, db=db, rettype='gb', retmode='text') as result:
-#                 content = result.read()
-#         except:
-#             print(f'download_ncbi: Failed to obtain data for {id_}.')
-#             continue 
-
-#         with open(output_path, 'w') as f:
-#             f.write(content)

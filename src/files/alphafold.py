@@ -50,18 +50,20 @@ class AlphaFoldInputFile():
         self.seq_types = dict()
         self.seq_types['protein'] = 'proteinChain' if (dialect == 'alphafoldserver') else 'protein'
         self.seq_types['dna'] = 'dnaSequence' if (dialect == 'alphafoldserver') else 'dna'
+        self.seq_types['rna'] = 'rnaSequence' if (dialect == 'alphafoldserver') else 'rna'
 
         self.ligand_types = dict()
         self.ligand_types['atp'] = ('ligand', 'CCD_ATP') if (dialect == 'alphafoldserver') else ('ligand', 'ATP')
         self.ligand_types['adp'] = ('ligand', 'CCD_ADP') if (dialect == 'alphafoldserver') else ('ligand', 'ADP')
         self.ligand_types['mg'] = ('ion', 'MG') if (dialect == 'alphafoldserver') else ('ligand', 'MG')
+        self.ligand_types['ca'] = ('ion', 'CA') if (dialect == 'alphafoldserver') else ('ligand', 'CA')
 
         self.ligands = {ligand_type:0 for ligand_type in self.ligand_types.keys()}
 
     def add_seq(self, seq:str, n:int=1, chain_type:str='protein', paired_msa:str=None, unpaired_msa:str=None, description:str=None, templates:list=None):
         ''' '''
         # ValueError: Protein chain A has unpaired MSA, paired MSA, or templates set only partially. If you want to run the pipeline with custom MSA/templates, you need to set all of them. You can set MSA to empty string and templates to empty list to signify that they should not be used and searched for.
-        assert chain_type in ['protein', 'dna'], f'AlphaFoldInputFile.add_seq: Sequence type must be either dna or protein.'
+        assert chain_type in ['protein', 'dna', 'rna'], f'AlphaFoldInputFile.add_seq: Sequence type must be either DNA, RNA, or protein.'
         assert not ((paired_msa is None) ^ (unpaired_msa is None)), f'AlphaFoldInputFile.add_seq: Both unpairedMsa and pairedMsa have to either be both set (i.e. non-null), or both unset (i.e. both null, explicitly or implicitly).'
 
         if n == 0:
@@ -117,6 +119,9 @@ class AlphaFoldInputFile():
 
     def add_mg(self, n:int=1):
         self._add_ligand(type_='mg', n=n)
+
+    def add_ca(self, n:int=1):
+        self._add_ligand(type_='ca', n=n)
         
     def write(self, path:str):
         info = [self.info] if (self.dialect == 'alphafoldserver') else self.info
@@ -181,33 +186,28 @@ class AlphaFoldOutput():
         seed, sample = df.iloc[0]['seed'], df.iloc[0]['sample']
         return f'seed-{int(seed)}_sample-{int(sample)}' # The name of the model corresponding to the highest score. 
 
-    def _get_confidences(self, patterns:dict=None):
+    def _get_data_paths(self, patterns:dict=None):
         '''Recursively search the AlphaFold output directory for the data paths containing the full and summary model confidence data.
-        These output files are then organized into models according to the sub-model they correspond to. 
-        The JSON file containing the full confidence data includes:
-        (1)
-        The JSON file containing the summary confidence data includes:
-        (1)
+        These output files are then organized into according to the sub-model they correspond to. 
         '''
-        # print(f'AlphaFoldOutput._get_confidences: Using file patterns:')
+        # print(f'AlphaFoldOutput._get_data_paths: Using file patterns:')
         # for file_type, pattern in self.patterns.items():
         #     print(f'\t{file_type}\t{pattern}')
 
-        confidences = dict()
+        data_paths = dict()
         for path in glob.glob(os.path.join(self.dir_, '**', '*'), recursive=True):
 
             for file_type, pattern in patterns.items():
-
                 if re.search(pattern, path) is None:
                     continue 
                 model = re.search(pattern, path).group(1)
 
-                if model in confidences:
-                    confidences[model][file_type] = os.path.abspath(path)
+                if model in data_paths:
+                    data_paths[model][file_type] = os.path.abspath(path)
                 else:
-                    confidences[model] = {file_type:os.path.abspath(path)}
-        assert len(confidences) > 0, f'AlphaFoldOutput._get_confidences: Was unable to find any confidence JSON files in {self.dir_}.'
-        return confidences 
+                    data_paths[model] = {file_type:os.path.abspath(path)}
+        assert len(data_paths) > 0, f'AlphaFoldOutput._get_data_paths: Was unable to find any confidence JSON files in {self.dir_}.'
+        return data_paths 
 
 
     def __init__(self, dir_=None, version:int=4):
@@ -220,101 +220,109 @@ class AlphaFoldOutput():
         self.dir_ = os.path.abspath(dir_)
         self.version = version 
         self.patterns = AlphaFoldOutput.patterns[version] # Make sure to set the correct paths first.
-        self.confidences = self._get_confidences(patterns=self.patterns)
+        self.data_paths = self._get_data_paths(patterns=self.patterns)
         self.name = os.path.basename(dir_)
 
         self.inputs = load_json(os.path.join(dir_, f'{self.name}_data.json'))
         assert self.inputs is not None, f'AlphaFoldOutput.__init__: Failed to load inputs file {os.path.join(dir_, f'{self.name}_data.json')}'
 
         get_chain_ids = lambda entry : list(entry.values())[0]['id'] # info['id'] is a list if there are multiple copies.
-        self.chain_ids = np.ravel([get_chain_ids(entry) for entry in self.inputs['sequences']]).tolist()
+        # self.chain_ids = np.concatenate([get_chain_ids(entry) for entry in self.inputs['sequences']], axis=0).tolist()
+        self.chain_ids = [chain_id for entry in self.inputs['sequences'] for chain_id in get_chain_ids(entry)]
 
         self.num_chains = len(self.chain_ids)
         self.best_model = self._get_best_model()
         self.best_model_path = self._get_model_path(self.best_model)
         self.model_paths = self._get_model_paths()
+        self.models = list(self.model_paths.keys())
+
+        self.data = {'full':dict(), 'summary':dict()}
+
 
     def get_num_seeds(self):
         '''Get the number of seeds used for a single AlphaFold prediction.'''
         return len(self.inputs['modelSeeds'])
     
+    
+    def _get_data(self, field:str='iptm', best_model:bool=True, key:str='full'):
+        '''Get the specified model data from the AlphaFold output. Data is loaded as-needed, and stored in the object
+        to avoid repeated calls to load_json (which is fairly time-consuming)
+        '''
+        data = dict()
+        models = [self.best_model] if best_model else self.models
+
+        for model in models:
+            if model not in self.data[key]:
+                self.data[key][model] = load_json(self.data_paths[model][key]) 
+
+            values = self.data[key][model][field]
+            values = np.array(values) if isinstance(values, list) else values # Convert the array-like data elements into numpy arrays.
+            data[model] = values
+
+        return data
+
+    def clear(self):
+        ''''''
+        self.data = {'full':dict(), 'summary':dict()}
+
+    def get_model_data(self, model:str, fields=['ptm', 'iptm', 'contact_probs', 'pae', 'chain_ptm']):
+        '''Get all specified data for the input model.'''
+        # Dictionary which specifies the data file where each field can be found. 
+        field_keys = dict()
+        field_keys['ptm'] = 'summary'
+        field_keys['iptm'] = 'summary'
+        field_keys['contact_probs'] = 'full'
+        field_keys['pae'] = 'full'
+        field_keys['chain_pair_iptm'] = 'full'
+        field_keys['atom_plddts'] = 'full'
+        field_keys['chain_ptm'] = 'summary'
+
+        data = dict()
+        for field in fields:
+            data[field] = self._get_data(field=field, key=field_keys[field], best_model=False)[model]
+        return data 
+
+
+    def get_ptms(self, best_model:bool=False):
+        return self._get_data(field='ptm', key='summary', best_model=best_model)
+
+    def get_iptms(self, best_model:bool=False):
+        return self._get_data(field='iptm', key='summary', best_model=best_model)
 
     def get_token_chain_ids(self):
-        '''Get the token chain IDs from the full data output. This is a list of strings indicating which chain each position in a matrix (e.g. 
-        the PAE matrix) belongs to.
-        
-        :param protein_chains: 
-        '''
-        # Load the full data for each model; these SHOULD be the same across models, but load them all just to be safe.
-        token_chain_ids = np.array([load_json(paths['full'])['token_chain_ids'] for paths in self.confidences.values()])
-        assert np.all(np.expand_dims(token_chain_ids[0], axis=0) == token_chain_ids), 'AlphaFoldOutput.get_token_chain_ids: Token chain IDs are inconsistent.'
-        token_chain_ids = token_chain_ids[0] # After confirming all are equal, just grab the first set. 
-
+        chain_ids = self._get_data(field='token_chain_ids', key='summary', best_model=True)
+        chain_ids = np.array(chain_ids[self.best_model])
+        return chain_ids
+    
+    def get_token_chain_ids(self):
+        token_chain_ids = self._get_data(field='token_chain_ids', key='full', best_model=True)
+        token_chain_ids = np.array(token_chain_ids[self.best_model])
         return token_chain_ids
+
+
+    def get_chain_ptms(self, best_model:bool=False):
+        return self._get_data(field='chain_ptm', key='summary', best_model=best_model)
+
+    def get_chain_pair_pae_mins(self, best_model:bool=False):
+        return self._get_data(field='chain_pair_pae_min', key='summary', best_model=best_model)
+
+    def get_chain_pair_iptms(self, best_model:bool=False):
+        return self._get_data(field='chain_pair_iptm', key='summary', best_model=best_model)
+
+    def get_atom_plddts(self, best_model:bool=False):
+        return self._get_data(field='atom_plddts', key='full', best_model=best_model)
+
+    def get_contact_probs(self, best_model:bool=False):
+        return self._get_data(field='contact_probs', key='full', best_model=best_model)   
     
-    def _get_summary_data(self, field:str='iptm', mean_pool:bool=False, models:list=None, best_model:bool=True):
-        '''
-        
-        '''
-        if best_model:
-            data = load_json(self.confidences[self.best_model]['summary'])[field]
-        else:
-            models = list(self.confidences.keys()) if (models is None) else models
-            data = {model:load_json(paths['summary'])[field] for model, paths in self.confidences.items() if (model in models)}
-            if mean_pool:
-                data = np.mean(list(data.values()))
-        return data
+    def get_paes(self, best_model:bool=False):
+        return self._get_data(field='pae', key='full', best_model=best_model)
 
+    def get_chain_ptms(self, best_model:bool=False):
+        return self._get_data(field='chain_ptm', key='summary', best_model=best_model)
 
-    def get_ptms(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('ptm', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_iptms(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('iptm', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_chain_ids(self):
-        ''''''
-        return np.array(self._get_summary_data('chain_ids', best_model=True))
-
-    def get_chain_ptms(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('chain_ptm', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_chain_pair_pae_mins(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('chain_pair_pae_min', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_chain_pair_iptms(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('chain_pair_iptm', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_atom_plddts(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_full_data('atom_plddts', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def _get_full_data(self, field:str='contact_probs', mean_pool:bool=False, models:list=None, best_model:bool=False):
-        '''
-        
-        '''
-
-        assert field in ['contact_probs', 'pae', 'atom_plddts'], f'AlphaFoldOutput._get_full_data: Input field {field} is not recognized.'
-        models = list(self.confidences.keys()) if (models is None) else models
-
-        if best_model:
-            data = np.array(load_json(self.confidences[self.best_model]['full'])[field])
-        else:
-            # Get the confidence data for the specified models (or all models if none are specified).
-            models = list(self.scores.keys()) if (models is None) else models
-            data = {model:np.array(load_json(paths['full'])[field]) for model, paths in self.confidences.items() if (model in models)}
-
-            if mean_pool:
-                data = np.mean(list(data.values()), axis=0)
-
-        return data
-
-
-    def get_contact_probs(self, mean_pool:bool=True, models:list=None, best_model:bool=False):
-        return self._get_full_data(field='contact_probs', mean_pool=mean_pool, models=models, best_model=best_model)   
-    
-    
-    def get_paes(self, mean_pool:bool=True, models:list=None, best_model:bool=False):
-        return self._get_full_data(field='pae', mean_pool=mean_pool, models=models, best_model=best_model)
+    def get_chain_ids(self, chain_types:str=['protein', 'proteinChain']):
+        return list(self.get_chain_id_to_chain_map(chain_types=chain_types).keys())
 
 
     def _parse_inputs(self):
@@ -346,12 +354,6 @@ class AlphaFoldOutput():
         if chain_types is not None:
             inputs_df = inputs_df[inputs_df.chain_type.isin(chain_types)].copy()
         return inputs_df.groupby('chain').chain_id.apply(list).to_dict()
-
-    def get_chain_ptms(self, mean_pool:bool=False, models:list=None, best_model:bool=False):
-        return self._get_summary_data('chain_ptm', mean_pool=mean_pool, models=models, best_model=best_model)
-
-    def get_chain_ids(self, chain_types:str=['protein', 'proteinChain']):
-        return list(self.get_chain_id_to_chain_map(chain_types=chain_types).keys())
 
 
     def get_msas(self) -> list:
@@ -386,7 +388,7 @@ class AlphaFoldServerOutput(AlphaFoldOutput):
         :returns: The name of the model with the highest ranking score, which is of the form seed-x-sample-y. 
         '''
         models, scores = list(), list()
-        for model, paths in self.confidences.items():
+        for model, paths in self.data_paths.items():
             score = load_json(paths['summary'])['ranking_score']
             scores.append(score)
             models.append(model)
@@ -406,7 +408,7 @@ class AlphaFoldServerOutput(AlphaFoldOutput):
     def __init__(self, dir_=None, name:str=None):
         # Paths to the confidence output for each model. 
         self.dir_ = dir_ 
-        self.confidences = self._get_confidences(patterns=self.patterns)
+        self.data_paths = self._get_data_paths(patterns=self.patterns)
         self.name = os.path.basename(dir_) if (name is None) else name
         self.dir_ = dir_
         self.inputs = load_json(os.path.join(dir_, f'{self.name}_job_request.json'))[0]
@@ -419,10 +421,14 @@ class AlphaFoldServerOutput(AlphaFoldOutput):
         self.best_model = self._get_best_model()
         self.best_model_path = os.path.join(dir_, f'{self.name}_model_{self.best_model}.cif')
         self.model_paths = self._get_model_paths()
+        self.models = list(self.model_paths.keys())
+
+        self.data = {'full':dict(), 'summary':dict()}
+
 
 
     def get_ranking_scores(self):
-        return self._get_summary_data('ranking_score', mean_pool=False)
+        return self._get_data('ranking_score', mean_pool=False)
 
     def _get_protein_inputs(self):
         '''Obtain the protein sequences stored in the AlphaFold job_request.json file.'''

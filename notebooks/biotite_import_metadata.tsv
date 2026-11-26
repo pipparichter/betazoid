@@ -1,0 +1,11 @@
+forward_reads_path	reverse_reads_path	project_name	notes
+PR00001_FKDN260528024-1A_252MCNLT4_L1_1.fq.gz	PR00001_FKDN260528024-1A_252MCNLT4_L1_2.fq.gz	srvp_bioreactor_ch4_no3_bottom_05_12_2026	Methane and nitrate-supplemented SR-VP bioreactor (bottom)
+PR00001_FKDN260528024-1A_253WY2LT4_L7_1.fq.gz	PR00001_FKDN260528024-1A_253WY2LT4_L7_2.fq.gz	srvp_bioreactor_ch4_no3_bottom_05_12_2026	Methane and nitrate-supplemented SR-VP bioreactor (bottom)
+PR00002_FKDN260528025-1A_252MCNLT4_L1_1.fq.gz	PR00002_FKDN260528025-1A_252MCNLT4_L1_2.fq.gz	srvp_bioreactor_ch4_no3_middle_05_12_2026	Methane and nitrate-supplemented SR-VP bioreactor (middle)
+PR00002_FKDN260528025-1A_253WY2LT4_L7_1.fq.gz	PR00002_FKDN260528025-1A_253WY2LT4_L7_2.fq.gz	srvp_bioreactor_ch4_no3_middle_05_12_2026	Methane and nitrate-supplemented SR-VP bioreactor (middle)
+PR00003_FKDN260528026-1A_253YGLLT4_L7_1.fq.gz	PR00003_FKDN260528026-1A_253YGLLT4_L7_2.fq.gz	srvp_bioreactor_ch4_no3_top_05_12_2026	Methane and nitrate-supplemented SR-VP bioreactor (top)
+PR00004_FKDN260528027-1A_253WY2LT4_L7_1.fq.gz	PR00004_FKDN260528027-1A_253WY2LT4_L7_2.fq.gz	srvp_bioreactor_ch4_bottom_05_12_2026	Methane-supplemented SR-VP bioreactor (bottom)
+PR00005_FKDN260528028-1A_252MCNLT4_L1_1.fq.gz	PR00005_FKDN260528028-1A_252MCNLT4_L1_2.fq.gz	srvp_bioreactor_ch4_middle_05_12_2026	Methane-supplemented SR-VP bioreactor (middle)
+PR00005_FKDN260528028-1A_253WY2LT4_L7_1.fq.gz	PR00005_FKDN260528028-1A_253WY2LT4_L7_2.fq.gz	srvp_bioreactor_ch4_middle_05_12_2026	Methane-supplemented SR-VP bioreactor (middle)
+PR00006_FKDN260528029-1A_252MCNLT4_L1_1.fq.gz	PR00006_FKDN260528029-1A_252MCNLT4_L1_2.fq.gz	srvp_bioreactor_ch4_top_05_12_2026	Methane-supplemented SR-VP bioreactor (top)
+PR00006_FKDN260528029-1A_253WY2LT4_L7_1.fq.gz	PR00006_FKDN260528029-1A_253WY2LT4_L7_2.fq.gz	srvp_bioreactor_ch4_top_05_12_2026	Methane-supplemented SR-VP bioreactor (top)

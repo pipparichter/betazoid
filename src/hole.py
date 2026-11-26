@@ -101,7 +101,7 @@ def hole_write_input(input_path, rad_path=HOLE_RAD_PATH, **kwargs):
         f.write(input)
 
 
-def hole_main(paths, output_dir:str='../data/genes/hole/output', overwrite:bool=False, chain_ids:list=None, start_residue_num:int=1, end_residue_num:int=220,):
+def hole_main(paths, output_dir:str='../data/genes/hole/output', overwrite:bool=False, chain_ids:list=None, start_residue_num:int=1, end_residue_num:int=220):
     '''
     
     :param paths: A list of PDB files to run HOLE on. 

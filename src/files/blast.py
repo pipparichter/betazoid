@@ -40,7 +40,10 @@ class BLASTFile():
 
         df = []
         for query in content['BlastOutput2']:
-            results = query['report']['results']['search']
+            try:
+                results = query['report']['results']['search']
+            except:
+                results = query['report']['results']['iterations'][0]['search']
             query_info = {field:value for field, value in results.items() if (field != 'hits')}
 
             if (len(results['hits']) == 0):
@@ -60,7 +63,7 @@ class BLASTFile():
         
 
     @staticmethod
-    def _from_ggkbase_text_file(path:str) -> pd.DataFrame:
+    def _parse_ggkbase_text_file(path:str) -> pd.DataFrame:
         '''For parsing BLAST output files from ggKbase.
         Example BLAST target entry looks like this. The first number after the > is the feature ID, which can be located :
 
@@ -137,7 +140,7 @@ class BLASTFile():
         format = format.replace('.', '').lower() # Remove any dots or capital letters in the file extension. 
         assert format in ['txt', 'json'], 'BLASTFile.from_file: File format {format} is not supported. Must be one of ' + str(['txt', 'json'])
 
-        parser = BLASTFile._from_ggkbase_text_file if (format == 'txt') else BLASTFile._from_json_file
+        parser = BLASTFile._parse_ggkbase_text_file if (format == 'txt') else BLASTFile._parse_json_file
         df = parser(path)
 
         obj = cls()
