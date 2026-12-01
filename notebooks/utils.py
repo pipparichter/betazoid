@@ -16,6 +16,7 @@ from files.bed import BEDFile
 from files.structure import StructureFile, cif_to_pdb, sph_to_pdb, ATOMS
 from ppi import PPI
 import orjson
+from phylo import Tree
 import ast
 
 import os 
@@ -117,6 +118,7 @@ REDUCED_ALPHABET = {'A':'A', 'V':'A', 'L':'A', 'I':'A', 'M':'A', 'F':'R', 'W':'R
 HYDROPHOBICITY_SCALE = {'I': 4.5, 'V': 4.2, 'L': 3.8, 'F': 2.8, 'C': 2.5,'M': 1.9, 'A': 1.8, 'G': -0.4, 'T': -0.7, 'S': -0.8,'W': -0.9, 'Y': -1.3, 'P': -1.6, 'H': -3.2, 'E': -3.5,'Q': -3.5, 'D': -3.5, 'N': -3.5, 'K': -3.9, 'R': -4.5}
 CHARGE_SCALE = {'D': -1, 'E': -1, 'K': 1, 'R': 1, 'H': 0, 'A': 0, 'C': 0, 'F': 0, 'G': 0, 'I': 0, 'L': 0, 'M': 0, 'N': 0, 'P': 0, 'Q': 0, 'S': 0, 'T': 0, 'V': 0, 'W': 0, 'Y': 0}
 
+CLUSTER_ID_TO_NAME_MAP = {18: "bzI", 25: "bzII", 8: "bzIII", 7: "bzIV", 0: "bzV", 20: "bzVI", 4: "bzVII", 24: "bzVIII", 5: "bzIX", 13: "bzX", 9: "bzXI", 10: "bzXII", 6: "bzXIII", 1: "bzXIV", 3: "bzXV", 2: "bzXVI"}
 
 contig_ids = dict()
 contig_ids['bz_0'] = ['SR-VP_05_06_2024_coassembly_scaffold_41898']
@@ -167,6 +169,38 @@ def get_ncbi_contig_data(ids:list, entrez_dir='../data/genes/entrez'):
         except Exception as err:
             print(f'get_ncbi_contig_data: Failed on {id_}: {err}')
 
+def plot_oligomerization(df:pd.DataFrame, cluster_id:int=None, legend:bool=False, path:str=None):
+    '''Plot the ipTM of different oligomeriztion states of a particular gene.
+
+    :param df: A DataFrame containing the data to plot. This is expected to be the output of get_fold_metadata. 
+    :param cluster_id: The cluster ID of the gene being plotted. 
+    :param legend: Whether or not to show a legend. 
+    :param path: The path to save the figure to. If None, the figure is just displayed.
+    '''
+    figure_df = df.copy()
+    figure_df = figure_df[['name', 'iptms', 'ptms']].copy()
+    figure_df['genome_id'] = figure_df.name.apply(get_genome_id)
+    figure_df['num_subunits'] = figure_df.name.apply(lambda name : int(re.search(r'(\d+)mer', name).group(1)))
+    figure_df = figure_df.explode('iptms').rename(columns={'iptms':'iptm'}).reset_index()
+    figure_df = figure_df[~figure_df.iptm.isnull()].copy()
+    figure_df['genome_id'] = figure_df.genome_id.str.replace('_', '-').str.capitalize()
+    figure_df = figure_df.sort_values(['genome_id', 'iptm'], ascending=False)
+
+    fig, ax = plt.subplots(figsize=(4, 3))
+
+    sns.lineplot(figure_df, x='num_subunits', y='iptm', hue='genome_id', lw=0.7, palette='Grays', zorder=-1,legend=False, err_style='bars', err_kws={"capsize": 3})
+    sns.scatterplot(figure_df.drop_duplicates('genome_id'), x='num_subunits', y='iptm', legend=legend, hue='genome_id', palette='Grays', s=50, zorder=10)
+
+    ax.set_ylabel('ipTM')
+    ax.set_xlabel('number of subunits')
+    ax.set_title(CLUSTER_ID_TO_NAME_MAP[cluster_id])
+    
+    if legend:
+        ax.legend().set_title('')
+        sns.move_legend(ax, loc='upper left')
+    if path is not None:
+        fig.savefig('../figures/1-clusters-cluster_9-figure_1.png', format='PNG', dpi=500)
+    plt.show()
 
 
 def get_ncbi_sample_data(ids:list, entrez_dir='../data/genes/entrez'):
@@ -258,7 +292,7 @@ def get_alphafold_metadata_table(gene_ids:list, alphafold_metadata_path:str='./0
 
 
 
-def get_foldseek_search(paths:list=glob.glob('../data/genes/foldseek/genes_prodigal-custom_msa*'), target_metadata_path:str='0-structures-bfvd-target_metadata.tsv', alphafold_metadata_path:str='0-structures-alphafold_metadata.csv'):
+def get_foldseek_search(gene_ids:list=None, filter_:bool=True, paths:list=glob.glob('../data/genes/foldseek/genes_prodigal-custom_msa*'), target_metadata_path:str='../data/genes/bfvd_target_metadata.tsv', alphafold_metadata_path:str='0-structures-alphafold_metadata.csv'):
     '''Load the Foldseek search results and incorporate additional target metadata stored at atarget_metadata_path.
     Also incorporate information about the query structure prediction quality.
     
@@ -270,6 +304,9 @@ def get_foldseek_search(paths:list=glob.glob('../data/genes/foldseek/genes_prodi
     target_metadata = pd.read_csv(target_metadata_path, usecols=['uniprotDescription', 'uniprotAccession']).set_index('uniprotAccession')['uniprotDescription'].to_dict()
 
     foldseek_search_df = pd.concat([pd.read_csv(path, sep='\t', names=FOLDSEEK_SEARCH_FIELDS).assign(path=path) for path in paths]).reset_index(drop=True)
+    if gene_ids is not None:
+        foldseek_search_df = foldseek_search_df[foldseek_search_df.query_id.isin(set(gene_ids))].copy()
+
     foldseek_search_df['query_mean_plddt'] = foldseek_search_df.query_id.map(alphafold_metadata_df.set_index('name').mean_plddt_best_model)
     foldseek_search_df['query_ptm'] = foldseek_search_df.query_id.map(alphafold_metadata_df.set_index('name').ptm_best_model)
     foldseek_search_df['genome_id'] = foldseek_search_df.query_id.apply(get_genome_id)
@@ -277,35 +314,66 @@ def get_foldseek_search(paths:list=glob.glob('../data/genes/foldseek/genes_prodi
     foldseek_search_df['target_header'] = np.where(foldseek_search_df.path.str.contains('bfvd'), foldseek_search_df.target_header.map(target_metadata), foldseek_search_df.target_header)
     foldseek_search_df['target_header'] = foldseek_search_df.target_header.fillna('uncharacterized')
 
+    if filter_:
+        filters = dict()
+        filters['low_alignment_tm_score'] = foldseek_search_df.alignment_tm_score < 0.5
+        filters['low_query_coverage'] = foldseek_search_df.query_coverage < 0.25
+        filters['low_lddt'] = foldseek_search_df.query_coverage < 0.5
+        foldseek_search_df = apply_filters(filters, foldseek_search_df)
+
     return foldseek_search_df.reset_index(drop=True)
 
+def plot_foldseek_search_panel_a(foldseek_search_df:pd.DataFrame, exclude_categories:list=['none', 'uncharacterized'], ax:plt.Axes=None):
+    ''''''
+    figure_df = foldseek_search_df[~foldseek_search_df.category.isin(set(exclude_categories))].copy()
+    figure_df = figure_df.sort_values(['alignment_tm_score', 'lddt'], ascending=False) #.drop_duplicates('target_id') # Keep the best hit to each target.
+    figure_df['genome_id'] = figure_df.query_id.apply(get_genome_id)
 
-def plot_tree(tree, label_colors:dict=None, label_func=None):
-    '''Plot a specific clade of a Bio.Phylo tree object.
+    sns.stripplot(figure_df, y='category', x='alignment_tm_score', ax=ax, hue='lddt', palette='Grays', edgecolor='black', linewidth=0.5)
+    ax.set_xlabel('alignment TM score')
+    ax.get_legend().set_title('lDDT')
+    ax.set_ylabel('')
+
+
+def plot_foldseek_search_panel_b(foldseek_search_df:pd.DataFrame, exclude_categories:list=['none', 'uncharacterized'], ax:plt.Axes=None):
+    ''''''
+    figure_df = foldseek_search_df[~foldseek_search_df.category.isin(set(exclude_categories))].copy()
+    figure_df = figure_df.sort_values(['alignment_tm_score', 'lddt'], ascending=False) #.drop_duplicates('target_id') # Keep the best hit to each target.
+    figure_df['genome_id'] = figure_df.query_id.apply(get_genome_id)
+
+    order = figure_df.category.unique()
+
+    figure_df = pd.crosstab(figure_df.genome_id, figure_df.category).T
+    figure_df = figure_df.loc[order]
+
+    sns.heatmap(figure_df, cbar=False, annot=True, cmap='Grays', fmt='d', ax=ax)
+    ax.set_ylabel('')
+    ax.set_xlabel('')
+    ax.set_yticklabels([])
+
+
+
+def plot_foldseek_search(foldseek_search_df:pd.DataFrame, path:str=None, title:str='', **kwargs):
+    '''Plot the results of Foldseek search, which is a figure consisting of two panels. The panel A displays the category of the Foldseek hits, with the
+    alignment TM score on the x-axis and the scatter points color-coded by lDDT. Panel B displays the number of hits for the corresponding query proteins.
     
-    :param tree: The tree or clade to plot.
-    :param label_colors: A dictionary mapping node names to colors. 
-    :param label_func: A function which takes a node name as input, and returns the label to show on the plot.
+    :param foldseek_search_df
+    :param exclude_categories
+    :param path 
     '''
-    # tree = Phylo.BaseTree.Tree(root=clade, rooted=True)
-    # tree.root_at_midpoint()
-    fig, ax = plt.subplots(figsize=(20, len(tree.get_terminals()) / 5))
 
-    for clade in tree.find_clades():
-        if clade.confidence is not None:
-            if clade.confidence < 70:
-                clade.color = 'gray'
-                clade.width = 0.6
-            else:
-                clade.color = 'black'
-                clade.width = 1.2
+    fig, axes = plt.subplots(ncols=2, figsize=(10, foldseek_search_df.category.nunique() / 4), sharey=False)
+    plot_foldseek_search_panel_a(foldseek_search_df, ax=axes[0], **kwargs)
+    plot_foldseek_search_panel_b(foldseek_search_df, ax=axes[1], **kwargs)
 
-    for text in ax.texts:
-        text.set_fontsize(8)
+    fig.tight_layout()
+    fig.suptitle(title)
 
-    Phylo.draw(tree, axes=ax, do_show=False, branch_labels=None, show_confidence=True, label_colors=label_colors, label_func=label_func)
-    ax.set_axis_off()
+    if path is not None:
+        fig.savefig(path, dpi=500, format='PNG')
+
     plt.show()
+
 
 
 def chimerax(name:str, dir_=alphafold_dir, path:str=None):
@@ -449,7 +517,7 @@ def plot_entropy(msa:MSAFile, max_entropy=0.2, x_min=20, x_max=70, ax:plt.Axes=N
     ax.set_xlabel('position')
 
 
-def plot_orfs(figure_df:pd.DataFrame, palette=dict(), color_by:str='cluster_id', ax=None):
+def plot_orfs(figure_df:pd.DataFrame, palette=dict(), color_by:str='cluster_id', ax=None, legend:bool=True):
     ''''''
 
     figure_df = figure_df.sort_values('genome_id')
